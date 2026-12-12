@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO title and description -->
+  <title>Electricity Bill Calculator Pakistan – Estimate Your Bill | MaazCalc</title>
+  <meta name="description" content="Estimate your Pakistan electricity bill with 2026 NEPRA domestic slabs, protected and lifeline rates, fixed charges, FPA, FC surcharge and GST. Free tool.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/electricity-bill-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Electricity Bill Calculator Pakistan – Estimate Your Bill">
+  <meta property="og:description" content="Estimate your Pakistan electricity bill with 2026 NEPRA domestic slabs, protected and lifeline rates, fixed charges, FPA, FC surcharge and GST. Free tool.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/electricity-bill-calculator.html">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
+  <meta name="theme-color" content="#4f46e5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MaazCalc Electricity Bill Calculator Pakistan",
+  "url": "https://maazgul.github.io/Percentage-Calculator/electricity-bill-calculator.html",
+  "description": "Free electricity bill calculator for Pakistan using NEPRA 2026 domestic slabs, protected and lifeline rates, fixed charges, FPA, FC surcharge and GST.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Maaz Gul"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is an electricity bill calculated in Pakistan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your bill is mainly the energy charge (units used multiplied by your slab rate), plus a fixed charge based on your sanctioned load, plus fuel price adjustment and FC surcharge per unit, plus GST on that subtotal. Small items such as a TV fee are then added. This calculator follows the same order and shows each line separately so you can compare it with your printed bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a protected consumer in Pakistan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A protected domestic consumer is one whose monthly consumption stayed at 200 units or less in each of the previous six months. Protected consumers pay lower rates and get the previous-slab benefit: the first 100 units are charged at the lower rate and only the units above 100 at the higher protected rate. If you use more than 200 units in even one month, you become non-protected for the next six bills."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between protected and non-protected rates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Protected consumers pay Rs10.54 per unit for the first 100 units and Rs13.01 per unit for units 101 to 200, charged step by step. Non-protected consumers pay one slab rate on every unit: for example, 201 units are all charged at Rs33.10 per unit, with no cheaper first units. That is why the same number of units can cost much more for a non-protected consumer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my bill jump so much after crossing 200 units?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crossing 200 units can move you out of the protected category for the next six bills. At 200 units as a protected consumer, the estimated total in our example is about Rs3,470. At 201 units as a non-protected consumer, it is about Rs9,030. The jump is not the price of one extra unit; it is the loss of the protected rates on all of your units, plus a higher fixed charge and surcharge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is FPA in an electricity bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FPA means fuel price adjustment. It is a per-unit amount that can go up or down depending on fuel costs, so it changes from month to month and can sometimes be negative, which reduces your bill. Read the FPA rate from your last bill and type it into the calculator. If you are estimating a future bill and do not know the FPA yet, leave it at 0 and treat the result as a rough estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the FC surcharge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The FC surcharge, also called the financing cost surcharge, is charged per unit on top of the energy rate. In this calculator it is prefilled at Rs3.23 per unit, and Rs1.43 per unit when the protected category is selected. Always check the FC surcharge line on your own bill, because the rate can change, and edit the value here if your bill shows a different figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GST apply to the whole electricity bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this calculator, GST at 18% is applied to the energy charge, fixed charge, fuel price adjustment and FC surcharge added together. Other charges that you type in, such as a TV fee, are added after GST. Your actual bill may show extra lines, so use the other-charges box for those amounts and compare each line with your printed bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the slab rates in this calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every slab rate and fixed charge is editable, because tariffs change and reported rates for the higher slabs can vary slightly between sources. The prefilled figures are the NEPRA uniform domestic tariff for calendar year 2026, last checked in December 2026. If your DISCO or K-Electric bill shows different rates, type those rates in and the estimate will use your figures."
+      }
+    }
+  ]
+}
+  </script>
+
+  <!-- Google Tag Manager / Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+<style>
+    :root{
+      --primary:#4f46e5; --primary-dark:#4338ca; --primary-light:#eef2ff;
+      --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b;
+      --border:#e2e8f0; --success:#059669; --danger:#dc2626;
+      --shadow:0 14px 40px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    button,input{font:inherit;}
+    a{color:var(--primary);text-decoration:none;}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:24px 18px 80px;}
+    .nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;}
+    .logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;}
+    .nav-tag{font-size:13px;opacity:.9;}
+    .hero{max-width:900px;margin:50px auto 0;text-align:center;}
+    .hero h1{font-size:clamp(28px,5vw,48px);margin-bottom:12px;letter-spacing:-1px;}
+    .hero p{max-width:680px;margin:0 auto;color:#e9e7ff;font-size:17px;}
+
+    /* Layout */
+    .container{max-width:900px;margin:-40px auto 40px;padding:0 16px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px;}
+
+    /* Calculator */
+    .calc-title{font-size:24px;margin-bottom:8px;}
+    .calc-desc{color:var(--muted);margin-bottom:24px;font-size:15px;}
+
+    .field { margin-bottom: 18px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+    
+    input[type="number"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size: 16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    input:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    input::placeholder{color:#94a3b8;}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+    .btn{border:0;border-radius:11px;padding:14px 18px;cursor:pointer;font-weight:800;transition:background .15s;font-size: 16px;}
+    .btn-primary{background:var(--primary);color:#fff;flex:1;}
+    .btn-primary:hover{background:var(--primary-dark);}
+    .btn-secondary{background:#eef2f7;color:#334155;}
+    .btn-secondary:hover{background:#e2e8f0;}
+
+    .result{
+      margin-top:22px;padding:22px;border-radius:14px;
+      background:var(--primary-light);border:1px solid #c7d2fe;
+      border-left:4px solid var(--primary);display:none;
+    }
+    .result.show{display:block;}
+    .result-main{font-size:26px;font-weight:800;color:#3730a3;display:block;margin-bottom:8px;}
+    .result-meta{color:var(--muted);font-size:15px;line-height:1.8;}
+    .result-meta b{color:var(--text);}
+
+    /* SEO content */
+    .seo{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .seo h2{font-size:22px;margin:22px 0 10px;}
+    .seo h2:first-child{margin-top:0;}
+    .seo p{margin-bottom:12px;color:#334155;}
+    .formula{
+      background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;
+      padding:12px;font-weight:700;margin:12px 0;color:#1e293b;
+      font-family:ui-monospace,monospace;
+    }
+    
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .faq-item{padding:16px 0;border-bottom:1px solid var(--border);}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{font-size:17px;margin-bottom:6px;}
+    .faq-item p{color:var(--muted);font-size:15px;}
+
+    /* Links grid */
+    .links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+    .links-grid a{
+      padding:11px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;
+      text-align:center;font-weight:600;font-size:14px;color:var(--primary);
+    }
+    .links-grid a:hover{background:var(--primary-light);}
+
+    /* Footer */
+    .footer{
+      text-align:center;color:var(--muted);font-size:13px;
+      padding:20px 16px 40px;max-width:900px;margin:0 auto;
+    }
+    .footer a{margin:0 2px;}
+    .footer .sep{color:#cbd5e1;}
+
+    @media(max-width:650px){
+      .card{padding:20px;}
+      .actions .btn{width:100%;}
+      .links-grid{grid-template-columns:1fr;}
+    }
+  
+    /* Page-specific: select, date inputs, rows, tariff editor */
+    select,input[type="date"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size:16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    select:focus,input[type="date"]:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    .hint{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.6;}
+    .seo ul,.seo ol{margin:0 0 14px 22px;color:#334155;}
+    .seo li{margin-bottom:6px;}
+    fieldset{border:1px solid var(--border);border-radius:14px;padding:18px;margin-top:22px;}
+    legend{font-weight:800;font-size:15px;padding:0 8px;}
+    .tariff-head,.tariff-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;align-items:end;margin-bottom:10px;}
+    .tariff-head{font-weight:700;font-size:13px;color:var(--muted);}
+    .tariff-row span{font-size:14px;font-weight:600;padding-bottom:10px;}
+    .tariff-row label{font-size:12px;margin-bottom:4px;color:var(--muted);}
+    .tariff-row input[type="number"]{padding:9px;font-size:14px;}
+    @media(max-width:650px){
+      .row{grid-template-columns:1fr;}
+      .tariff-head{display:none;}
+      .tariff-row{grid-template-columns:1fr 1fr;}
+      .tariff-row span{grid-column:1/-1;padding-bottom:0;}
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <div class="brand"><div class="logo">⚡</div><span>MaazCalc</span></div>
+    <div class="nav-tag">Electricity Bill Calculator Pakistan</div>
+  </nav>
+  <div class="hero">
+    <h1>Electricity Bill Calculator Pakistan</h1>
+    <p>Estimate your monthly electricity bill in PKR with lifeline, protected and non-protected slabs, fixed charges, fuel price adjustment, FC surcharge and GST.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2 class="calc-title">Estimate Your Electricity Bill</h2>
+    <p class="calc-desc">Enter your units and category to estimate your monthly bill in PKR. This is an <strong>estimate only</strong>, based on the NEPRA uniform domestic tariff for calendar year 2026, last checked December 2026. Your actual DISCO or K-Electric bill is final.</p>
+
+    <div class="row">
+      <div class="field">
+        <label for="units">Units Consumed (kWh)</label>
+        <input id="units" type="number" step="any" min="0" placeholder="e.g. 200">
+        <p class="hint">One unit means one kilowatt-hour (kWh), as shown on your meter and bill.</p>
+      </div>
+      <div class="field">
+        <label for="loadKw">Sanctioned Load (kW)</label>
+        <input id="loadKw" type="number" step="any" min="0" value="1">
+        <p class="hint">Printed on your bill as sanctioned load. The fixed charge is multiplied by this load.</p>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="category">Consumer Category</label>
+      <select id="category">
+        <option value="lifeline">Lifeline (up to 100 units)</option>
+        <option value="protected">Protected (up to 200 units, previous 6 months also within 200)</option>
+        <option value="nonprotected" selected>Non-protected</option>
+      </select>
+      <p class="hint" id="categoryHint">Non-protected: one slab rate is charged on all units. Choose this if you used more than 200 units in any of the last six months.</p>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="fpa">Fuel Price Adjustment — FPA (Rs/unit)</label>
+        <input id="fpa" type="number" step="any" value="0">
+        <p class="hint">Changes every month and can be negative. Copy it from your last bill if you know it.</p>
+      </div>
+      <div class="field">
+        <label for="fcSurcharge">FC Surcharge (Rs/unit)</label>
+        <input id="fcSurcharge" type="number" step="any" min="0" value="3.23">
+        <p class="hint">Prefilled at Rs3.23, or Rs1.43 for protected consumers. Edit it if your bill shows a different rate.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="gstPct">GST (%)</label>
+        <input id="gstPct" type="number" step="any" min="0" max="100" value="18">
+      </div>
+      <div class="field">
+        <label for="otherCharges">Other Charges (Rs)</label>
+        <input id="otherCharges" type="number" step="any" min="0" value="0">
+        <p class="hint">TV fee and any other fixed lines. Added after GST.</p>
+      </div>
+    </div>
+
+    <fieldset>
+      <legend>Slab Rates and Fixed Charges (editable)</legend>
+      <p class="hint" style="margin-bottom:14px">These figures are prefilled from the NEPRA uniform domestic tariff for calendar year 2026, last checked December 2026. Tariffs change, and reported higher-slab rates can vary slightly by source, so edit any rate to match your own bill before calculating.</p>
+      <div class="tariff-head"><span>Slab</span><span>Energy rate</span><span>Fixed charge</span></div>
+        <div class="tariff-row">
+          <span>Lifeline up to 50 units</span>
+          <div><label for="rate-lifeline50">Rate (Rs/unit)</label><input id="rate-lifeline50" type="number" step="any" min="0" value="3.95"></div>
+          <div><label for="fixed-lifeline50">Fixed (Rs/kW/month)</label><input id="fixed-lifeline50" type="number" step="any" min="0" value="0"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Lifeline 51–100 units</span>
+          <div><label for="rate-lifeline100">Rate (Rs/unit)</label><input id="rate-lifeline100" type="number" step="any" min="0" value="7.74"></div>
+          <div><label for="fixed-lifeline100">Fixed (Rs/kW/month)</label><input id="fixed-lifeline100" type="number" step="any" min="0" value="0"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Protected 1–100 units</span>
+          <div><label for="rate-protected100">Rate (Rs/unit)</label><input id="rate-protected100" type="number" step="any" min="0" value="10.54"></div>
+          <div><label for="fixed-protected100">Fixed (Rs/kW/month)</label><input id="fixed-protected100" type="number" step="any" min="0" value="200"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Protected 101–200 units</span>
+          <div><label for="rate-protected200">Rate (Rs/unit)</label><input id="rate-protected200" type="number" step="any" min="0" value="13.01"></div>
+          <div><label for="fixed-protected200">Fixed (Rs/kW/month)</label><input id="fixed-protected200" type="number" step="any" min="0" value="300"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 1–100 units</span>
+          <div><label for="rate-np100">Rate (Rs/unit)</label><input id="rate-np100" type="number" step="any" min="0" value="22.44"></div>
+          <div><label for="fixed-np100">Fixed (Rs/kW/month)</label><input id="fixed-np100" type="number" step="any" min="0" value="275"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 101–200 units</span>
+          <div><label for="rate-np200">Rate (Rs/unit)</label><input id="rate-np200" type="number" step="any" min="0" value="28.91"></div>
+          <div><label for="fixed-np200">Fixed (Rs/kW/month)</label><input id="fixed-np200" type="number" step="any" min="0" value="300"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 201–300 units</span>
+          <div><label for="rate-np300">Rate (Rs/unit)</label><input id="rate-np300" type="number" step="any" min="0" value="33.10"></div>
+          <div><label for="fixed-np300">Fixed (Rs/kW/month)</label><input id="fixed-np300" type="number" step="any" min="0" value="350"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 301–400 units</span>
+          <div><label for="rate-np400">Rate (Rs/unit)</label><input id="rate-np400" type="number" step="any" min="0" value="36.46"></div>
+          <div><label for="fixed-np400">Fixed (Rs/kW/month)</label><input id="fixed-np400" type="number" step="any" min="0" value="400"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 401–500 units</span>
+          <div><label for="rate-np500">Rate (Rs/unit)</label><input id="rate-np500" type="number" step="any" min="0" value="38.95"></div>
+          <div><label for="fixed-np500">Fixed (Rs/kW/month)</label><input id="fixed-np500" type="number" step="any" min="0" value="500"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 501–600 units</span>
+          <div><label for="rate-np600">Rate (Rs/unit)</label><input id="rate-np600" type="number" step="any" min="0" value="40.22"></div>
+          <div><label for="fixed-np600">Fixed (Rs/kW/month)</label><input id="fixed-np600" type="number" step="any" min="0" value="675"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected 601–700 units</span>
+          <div><label for="rate-np700">Rate (Rs/unit)</label><input id="rate-np700" type="number" step="any" min="0" value="41.85"></div>
+          <div><label for="fixed-np700">Fixed (Rs/kW/month)</label><input id="fixed-np700" type="number" step="any" min="0" value="675"></div>
+        </div>
+        <div class="tariff-row">
+          <span>Non-protected above 700 units</span>
+          <div><label for="rate-npAbove700">Rate (Rs/unit)</label><input id="rate-npAbove700" type="number" step="any" min="0" value="47.20"></div>
+          <div><label for="fixed-npAbove700">Fixed (Rs/kW/month)</label><input id="fixed-npAbove700" type="number" step="any" min="0" value="675"></div>
+        </div>
+    </fieldset>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="calcElectricity()">Calculate Bill</button>
+      <button class="btn btn-secondary" onclick="clearCalculator()">Clear</button>
+    </div>
+
+    <div id="billResult" class="result"></div>
+  </section>
+</main>
+
+<section class="seo">
+  <div class="card">
+    <h2>Electricity Bill Calculator for Pakistan (Estimate)</h2>
+    <p>MaazCalc provides a free <strong>Electricity Bill Calculator for Pakistan</strong> to help domestic consumers estimate a monthly bill before it arrives, or check a bill they have already received. It uses the NEPRA uniform domestic tariff for calendar year 2026, which applies from 1 January 2026 and was notified via S.R.O. 279(I)/2026 as reported, last checked December 2026. You can read a news report about the tariff decision here: <a href="https://tribune.com.pk/story/2586812/nepra-leaves-end-consumer-tariff-unchanged?amp=1">NEPRA leaves end-consumer tariff unchanged</a>. Please remember that this page gives an <strong>estimate</strong>. The bill issued by your DISCO (such as LESCO, IESCO, MEPCO, FESCO, GEPCO, HESCO, PESCO or QESCO) or by K-Electric is the final amount you must pay.</p>
+    <p>Electricity bills in Pakistan confuse many people because one number, the units consumed, does not decide the whole bill. Your category (lifeline, protected or non-protected), your sanctioned load, the monthly fuel price adjustment, the FC surcharge and GST all change the final total. Two homes using the same 200 units can receive very different bills if one home is protected and the other is not. This calculator shows every line separately, so you can see where the money goes and compare each line with your printed bill.</p>
+
+    <h2>How to Use This Electricity Bill Calculator</h2>
+    <ol>
+      <li>Enter the <strong>units consumed</strong>. You can read this from your bill, or estimate it from your meter reading: current reading minus previous reading.</li>
+      <li>Enter your <strong>sanctioned load in kW</strong>, printed on your bill. Many small homes have a 1 kW sanctioned load, but yours may be higher.</li>
+      <li>Select your <strong>category</strong>: lifeline, protected or non-protected. The guidance under the category box explains each one. If you are not sure, check the category or consumer type printed on your bill.</li>
+      <li>Enter the <strong>fuel price adjustment (FPA)</strong> per unit if you know it. It changes monthly, so for a future estimate you may leave it at 0.</li>
+      <li>Check the <strong>FC surcharge</strong>. It is prefilled for you, but you should edit it if your bill shows a different rate.</li>
+      <li>Keep GST at 18% unless your bill shows otherwise, and add any <strong>other charges</strong> such as the TV fee.</li>
+      <li>Press <strong>Calculate Bill</strong> and compare each line of the result with your bill.</li>
+    </ol>
+
+    <h2>Electricity Bill Formula</h2>
+    <div class="formula">Energy Charge = Units × Slab Rate (protected: step by step)</div>
+    <div class="formula">Fixed Charge = Fixed Rate (Rs/kW) × Sanctioned Load (kW)</div>
+    <div class="formula">Subtotal = Energy + Fixed + (FPA × Units) + (FC Surcharge × Units)</div>
+    <div class="formula">Estimated Total = Subtotal + 18% GST on Subtotal + Other Charges</div>
+    <p>GST in this calculator is charged on the energy charge, fixed charge, fuel price adjustment and FC surcharge together. Other charges that you enter, such as a TV fee, are added after GST. The result also shows your <strong>effective rate per unit</strong>, which is the estimated total divided by your units. This effective rate is useful for comparing months, because it includes taxes and fixed charges, not only the slab rate. If you want to understand the percentage part in more detail, our <a href="percentage-calculator.html">Percentage Calculator</a> and <a href="gst-calculator.html">GST Calculator</a> explain percentage and tax calculations step by step.</p>
+
+    <h2>Domestic Tariff Slabs for 2026 (NEPRA, Last Checked December 2026)</h2>
+    <p>The table below lists the prefilled rates used by this calculator. Fixed charges are per kilowatt of sanctioned load per month, so a home with a 2 kW sanctioned load pays double the fixed charge of a 1 kW home in the same slab.</p>
+    <table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Category and units</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Energy rate (Rs/unit)</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Fixed charge (Rs/kW/month)</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">How units are charged</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Lifeline up to 50 units</td><td style="border:1px solid #e2e8f0;padding:8px">3.95</td><td style="border:1px solid #e2e8f0;padding:8px">0</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Lifeline 51–100 units</td><td style="border:1px solid #e2e8f0;padding:8px">7.74</td><td style="border:1px solid #e2e8f0;padding:8px">0</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Protected 1–100 units</td><td style="border:1px solid #e2e8f0;padding:8px">10.54</td><td style="border:1px solid #e2e8f0;padding:8px">200</td><td style="border:1px solid #e2e8f0;padding:8px">Step by step (previous-slab benefit)</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Protected 101–200 units</td><td style="border:1px solid #e2e8f0;padding:8px">13.01</td><td style="border:1px solid #e2e8f0;padding:8px">300</td><td style="border:1px solid #e2e8f0;padding:8px">First 100 at lower rate, rest at this rate</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 1–100 units</td><td style="border:1px solid #e2e8f0;padding:8px">22.44</td><td style="border:1px solid #e2e8f0;padding:8px">275</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 101–200 units</td><td style="border:1px solid #e2e8f0;padding:8px">28.91</td><td style="border:1px solid #e2e8f0;padding:8px">300</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 201–300 units</td><td style="border:1px solid #e2e8f0;padding:8px">33.10</td><td style="border:1px solid #e2e8f0;padding:8px">350</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 301–400 units</td><td style="border:1px solid #e2e8f0;padding:8px">36.46</td><td style="border:1px solid #e2e8f0;padding:8px">400</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 401–500 units</td><td style="border:1px solid #e2e8f0;padding:8px">38.95</td><td style="border:1px solid #e2e8f0;padding:8px">500</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 501–600 units</td><td style="border:1px solid #e2e8f0;padding:8px">40.22</td><td style="border:1px solid #e2e8f0;padding:8px">675</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected 601–700 units</td><td style="border:1px solid #e2e8f0;padding:8px">41.85</td><td style="border:1px solid #e2e8f0;padding:8px">675</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Non-protected above 700 units</td><td style="border:1px solid #e2e8f0;padding:8px">47.20</td><td style="border:1px solid #e2e8f0;padding:8px">675</td><td style="border:1px solid #e2e8f0;padding:8px">Slab rate on all units</td></tr>
+    </table>
+
+    <p>Notice the big gap between protected and non-protected rates. A protected consumer pays Rs10.54 and Rs13.01 per unit, while a non-protected consumer starts at Rs22.44 per unit and rises to Rs47.20 per unit above 700 units. This gap is the main reason bills feel so different from home to home, and from month to month when a family crosses the 200-unit line in summer.</p>
+  </div>
+</section>
+
+<section class="seo">
+  <div class="card">
+    <h2>Lifeline, Protected and Non-Protected: What Is the Difference?</h2>
+    <p><strong>Lifeline</strong> consumers use very little electricity. Up to 50 units, the rate is Rs3.95 per unit with no fixed charge. From 51 to 100 units, the rate is Rs7.74 per unit, again with no fixed charge. Lifeline consumers pay the slab rate on <strong>all</strong> units. For example, at 80 units the energy charge is 80 × 7.74 = <strong>Rs619.20</strong>, not a mix of the two lifeline rates.</p>
+    <p><strong>Protected</strong> consumers are those who used 200 units or less in <strong>each</strong> of the previous six months. They receive the previous-slab benefit, which means units are charged step by step: the first 100 units at Rs10.54 and the next 100 units at Rs13.01. At 150 units, the energy charge is 100 × 10.54 + 50 × 13.01 = Rs1,054 + Rs650.50 = <strong>Rs1,704.50</strong>. Only the units above 100 pay the higher rate.</p>
+    <p><strong>Non-protected</strong> consumers pay one slab rate on <strong>every</strong> unit, with no cheaper first units. At 201 units, the energy charge is 201 × 33.10 = <strong>Rs6,653.10</strong>. At 350 units, it is 350 × 36.46 = <strong>Rs12,761</strong>. This single rule explains most bill shocks: when you move to a higher slab, the higher rate applies to all of your units, not only to the extra units.</p>
+
+    <h2>The 200-Unit Cliff: Why One Extra Unit Can Cost Thousands</h2>
+    <p>The most important number in a domestic electricity bill is 200 units. Stay at or below 200 units every month and you can remain protected. Use 201 units in even one month and you become non-protected for the next six bills, even if your later months are small again. Let us compare two bills with a 1 kW sanctioned load, no fuel price adjustment, no other charges and 18% GST.</p>
+    <p><strong>200 units, protected:</strong> energy is 100 × 10.54 + 100 × 13.01 = Rs1,054 + Rs1,301 = Rs2,355. The fixed charge is Rs300. The FC surcharge is 200 × 1.43 = Rs286. The subtotal is 2,355 + 300 + 286 = Rs2,941. GST at 18% is Rs529.38. The estimated total is <strong>Rs3,470.38</strong>, an effective rate of about Rs17.35 per unit.</p>
+    <p><strong>201 units, non-protected:</strong> energy is 201 × 33.10 = Rs6,653.10. The fixed charge is Rs350. The FC surcharge is 201 × 3.23 = Rs649.23. The subtotal is 6,653.10 + 350 + 649.23 = Rs7,652.33. GST at 18% is about Rs1,377.42. The estimated total is about <strong>Rs9,029.75</strong>, an effective rate of about Rs44.92 per unit.</p>
+    <p>One extra unit has raised the estimated bill by about <strong>Rs5,559.37</strong>. The extra unit itself is not expensive; the real cost is losing the protected rates on all 201 units. Even a consumer who is already non-protected feels a jump: 200 non-protected units give energy of 200 × 28.91 = Rs5,782, fixed charge Rs300, FC surcharge Rs646, subtotal Rs6,728, GST Rs1,211.04 and a total of <strong>Rs7,939.04</strong>. Moving to 201 units raises that to about Rs9,029.75, a jump of about Rs1,090.71, because every unit moves from Rs28.91 to Rs33.10.</p>
+
+    <h2>Worked Examples</h2>
+    <p><strong>Example 1 — Small home, 50 units, lifeline, 1 kW load.</strong> Energy is 50 × 3.95 = Rs197.50 and the fixed charge is Rs0. With the prefilled FC surcharge of Rs3.23, the surcharge is 50 × 3.23 = Rs161.50, giving a subtotal of Rs359. GST at 18% is Rs64.62, so the estimated total is <strong>Rs423.62</strong>, about Rs8.47 per unit. If your bill does not charge the FC surcharge, set it to 0 in the calculator and the estimate will fall.</p>
+    <p><strong>Example 2 — Protected home, 150 units, 1 kW load.</strong> Energy is Rs1,704.50 as calculated above. The fixed charge is Rs300 and the FC surcharge is 150 × 1.43 = Rs214.50. The subtotal is 1,704.50 + 300 + 214.50 = Rs2,219. GST at 18% is Rs399.42, so the estimated total is <strong>Rs2,618.42</strong>, about Rs17.46 per unit.</p>
+    <p><strong>Example 3 — Non-protected home, 350 units, 1 kW load.</strong> Energy is 350 × 36.46 = Rs12,761. The fixed charge is Rs400 and the FC surcharge is 350 × 3.23 = Rs1,130.50. The subtotal is 12,761 + 400 + 1,130.50 = Rs14,291.50. GST at 18% is Rs2,572.47, so the estimated total is <strong>Rs16,863.97</strong>, about Rs48.18 per unit. Notice how the effective rate is well above the slab rate of Rs36.46 once the fixed charge, surcharge and GST are included.</p>
+    <p><strong>Example 4 — Adding FPA and other charges.</strong> Take the 150-unit protected example and add a fuel price adjustment of Rs2 per unit and a TV fee of Rs35. The FPA amount is 150 × 2 = Rs300, so the subtotal becomes 2,219 + 300 = Rs2,519. GST at 18% is Rs453.42. Adding the Rs35 TV fee after GST gives 2,519 + 453.42 + 35 = <strong>Rs3,007.42</strong>. This shows why two months with the same units can still have different bills when the FPA changes.</p>
+
+    <h2>How to Read Your Electricity Bill</h2>
+    <ul>
+      <li><strong>Units consumed:</strong> look for the current and previous meter readings and the units charged. The difference between the readings should match the units, unless the bill is estimated or adjusted.</li>
+      <li><strong>Sanctioned load:</strong> printed in kW on the bill. The fixed charge is this load multiplied by the fixed rate for your slab.</li>
+      <li><strong>Category:</strong> the bill usually shows whether you are lifeline, protected or non-protected, or shows the tariff code from which this can be understood.</li>
+      <li><strong>FPA line:</strong> the fuel price adjustment is shown as a rate per unit and an amount. It can be positive or negative.</li>
+      <li><strong>FC surcharge line:</strong> shown per unit, like the FPA. Compare the rate with the prefilled value here and edit it if needed.</li>
+      <li><strong>GST and other lines:</strong> GST, TV fee, electricity duty or other small lines may appear. Add lines that this calculator does not model into the other-charges box.</li>
+      <li><strong>Arrears and adjustments:</strong> unpaid amounts from earlier months, late payment surcharge or corrections are not part of a normal monthly estimate. Leave them out when comparing, then add them separately.</li>
+    </ul>
+
+    <h2>How to Stay Protected and Keep Your Bill Lower</h2>
+    <p>Staying protected is mainly about keeping every month at or below 200 units, because one high month affects the next six bills. Read your meter during the month instead of waiting for the bill: if you are near 180 units with a week left, that is the time to reduce use. Fans, lights and a refrigerator usually form the base load, while air conditioners, electric heaters, geysers and water motors push a home over the line quickly. Running heavy appliances for fewer hours, fixing a leaking water tank so the motor runs less, and using LED bulbs all help, but the meter reading is what matters, so check it weekly in summer.</p>
+    <p>Also check your sanctioned load. If your bill shows a sanctioned load much higher than your real need, the fixed charge is higher every month. Any change to sanctioned load must be done through your DISCO or K-Electric office; do not change wiring or load yourself. Finally, remember that the fixed charge applies even in a low month for protected and non-protected consumers, so a month with very few units will still have a bill.</p>
+
+    <h2>Common Mistakes When Estimating a Bill</h2>
+    <ul>
+      <li><strong>Using the slab rate on extra units only:</strong> for non-protected consumers, the slab rate applies to all units. At 201 units, all 201 units are charged at Rs33.10.</li>
+      <li><strong>Forgetting the six-month rule:</strong> one month above 200 units makes you non-protected for the next six bills, even if the following months are below 200.</li>
+      <li><strong>Ignoring the fixed charge and sanctioned load:</strong> a higher sanctioned load means a higher fixed charge every month.</li>
+      <li><strong>Forgetting FPA, FC surcharge and GST:</strong> the slab rate is only the starting point. The effective rate per unit is usually much higher.</li>
+      <li><strong>Using old rates:</strong> tariffs change. Check the rates on your latest bill and edit the slab table in this calculator if they differ.</li>
+      <li><strong>Comparing with arrears included:</strong> arrears and late payment charges make a bill look higher than the current month's usage. Compare the current charges first.</li>
+    </ul>
+    <p>For related calculations, see the <a href="gst-calculator.html">GST Calculator</a> for tax amounts, the <a href="percentage-calculator.html">Percentage Calculator</a> for percentage increases in your bill, the <a href="discount-calculator.html">Discount Calculator</a> for sale prices, the <a href="age-calculator.html">Age Calculator</a>, or return to <a href="index.html">all MaazCalc calculators</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>How is an electricity bill calculated in Pakistan?</h3>
+      <p>Your bill is mainly the energy charge (units used multiplied by your slab rate), plus a fixed charge based on your sanctioned load, plus fuel price adjustment and FC surcharge per unit, plus GST on that subtotal. Small items such as a TV fee are then added. This calculator follows the same order and shows each line separately so you can compare it with your printed bill.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is a protected consumer in Pakistan?</h3>
+      <p>A protected domestic consumer is one whose monthly consumption stayed at 200 units or less in each of the previous six months. Protected consumers pay lower rates and get the previous-slab benefit: the first 100 units are charged at the lower rate and only the units above 100 at the higher protected rate. If you use more than 200 units in even one month, you become non-protected for the next six bills.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the difference between protected and non-protected rates?</h3>
+      <p>Protected consumers pay Rs10.54 per unit for the first 100 units and Rs13.01 per unit for units 101 to 200, charged step by step. Non-protected consumers pay one slab rate on every unit: for example, 201 units are all charged at Rs33.10 per unit, with no cheaper first units. That is why the same number of units can cost much more for a non-protected consumer.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why did my bill jump so much after crossing 200 units?</h3>
+      <p>Crossing 200 units can move you out of the protected category for the next six bills. At 200 units as a protected consumer, the estimated total in our example is about Rs3,470. At 201 units as a non-protected consumer, it is about Rs9,030. The jump is not the price of one extra unit; it is the loss of the protected rates on all of your units, plus a higher fixed charge and surcharge.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is FPA in an electricity bill?</h3>
+      <p>FPA means fuel price adjustment. It is a per-unit amount that can go up or down depending on fuel costs, so it changes from month to month and can sometimes be negative, which reduces your bill. Read the FPA rate from your last bill and type it into the calculator. If you are estimating a future bill and do not know the FPA yet, leave it at 0 and treat the result as a rough estimate.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the FC surcharge?</h3>
+      <p>The FC surcharge, also called the financing cost surcharge, is charged per unit on top of the energy rate. In this calculator it is prefilled at Rs3.23 per unit, and Rs1.43 per unit when the protected category is selected. Always check the FC surcharge line on your own bill, because the rate can change, and edit the value here if your bill shows a different figure.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does GST apply to the whole electricity bill?</h3>
+      <p>In this calculator, GST at 18% is applied to the energy charge, fixed charge, fuel price adjustment and FC surcharge added together. Other charges that you type in, such as a TV fee, are added after GST. Your actual bill may show extra lines, so use the other-charges box for those amounts and compare each line with your printed bill.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I change the slab rates in this calculator?</h3>
+      <p>Yes. Every slab rate and fixed charge is editable, because tariffs change and reported rates for the higher slabs can vary slightly between sources. The prefilled figures are the NEPRA uniform domestic tariff for calendar year 2026, last checked in December 2026. If your DISCO or K-Electric bill shows different rates, type those rates in and the estimate will use your figures.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seo"><div class="card"><h2>Important note</h2><p>This calculator gives an <strong>estimate only</strong>. Rates are prefilled from the NEPRA uniform domestic tariff for calendar year 2026, last checked December 2026, and every rate is editable because tariffs change. Your actual bill from your DISCO or K-Electric is final and may include lines not modelled here, such as electricity duty, arrears, late payment surcharge or adjustments. Always confirm the category, sanctioned load, FPA and surcharge rates from your own bill.</p></div></section>
+
+<section class="seo">
+  <div class="card">
+    <h2>Explore Other Free Calculators</h2>
+    <div class="links-grid">
+      <a href="index.html">🏠 All Calculators</a>
+      <a href="percentage-calculator.html">📊 Percentage Calculator</a>
+      <a href="gst-calculator.html">🧾 GST Calculator</a>
+      <a href="discount-calculator.html">🏷️ Discount Calculator</a>
+      <a href="age-calculator.html">🎂 Age Calculator</a>
+      <a href="date-difference-calculator.html">📅 Date Difference Calculator</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
+</footer>
+
+<script>
+  var fcEdited = false;
+
+  function defaultTariff(){
+    return {
+      lifeline: [ {upTo:50, rate:3.95, fixed:0}, {upTo:100, rate:7.74, fixed:0} ],
+      protected: [ {upTo:100, rate:10.54, fixed:200}, {upTo:200, rate:13.01, fixed:300} ],
+      nonprotected: [
+        {upTo:100, rate:22.44, fixed:275}, {upTo:200, rate:28.91, fixed:300},
+        {upTo:300, rate:33.10, fixed:350}, {upTo:400, rate:36.46, fixed:400},
+        {upTo:500, rate:38.95, fixed:500}, {upTo:600, rate:40.22, fixed:675},
+        {upTo:700, rate:41.85, fixed:675}, {upTo:Infinity, rate:47.20, fixed:675}
+      ]
+    };
+  }
+
+  function computeBill(input){
+    var units = input.units, loadKw = input.loadKw, category = input.category;
+    var fpa = input.fpa, fc = input.fc, gstPct = input.gstPct, other = input.other;
+    var tariff = input.tariff;
+    var nums = [units, loadKw, fpa, fc, gstPct, other];
+    for (var i = 0; i < nums.length; i++){
+      if (!Number.isFinite(nums[i])) return {error:'Please fill in every box with a valid number.'};
+    }
+    if (units < 0) return {error:'Units consumed cannot be negative. Please enter 0 or more units.'};
+    if (units > 1000000) return {error:'That number of units is too large for a domestic bill. Please check the units and try again.'};
+    if (loadKw <= 0) return {error:'Sanctioned load must be more than 0 kW. Please check the sanctioned load on your bill.'};
+    if (loadKw > 1000) return {error:'That sanctioned load is too large. Please enter the sanctioned load in kW from your bill.'};
+    if (fc < 0) return {error:'FC surcharge cannot be negative. Please enter 0 or more.'};
+    if (gstPct < 0 || gstPct > 100) return {error:'GST must be between 0% and 100%.'};
+    if (other < 0) return {error:'Other charges cannot be negative. Please enter 0 or more.'};
+    if (Math.abs(fpa) > 1000) return {error:'That fuel price adjustment looks too large. Please enter the FPA rate per unit from your bill.'};
+    var slabs = tariff[category];
+    if (!slabs) return {error:'Please select a consumer category.'};
+    for (var s = 0; s < slabs.length; s++){
+      if (!Number.isFinite(slabs[s].rate) || !Number.isFinite(slabs[s].fixed) || slabs[s].rate < 0 || slabs[s].fixed < 0){
+        return {error:'Please check the slab rates and fixed charges. Every rate must be 0 or more.'};
+      }
+    }
+    if (category === 'protected' && units > 200){
+      return {error:'Protected rates do not apply above 200 units. If you used more than 200 units, please select Non-protected and calculate again.'};
+    }
+    if (category === 'lifeline' && units > 100){
+      return {error:'Lifeline rates do not apply above 100 units. Please select Protected or Non-protected and calculate again.'};
+    }
+    var energy = 0, fixedRate = 0, slabLabel = '';
+    if (category === 'protected'){
+      var firstUnits = Math.min(units, 100);
+      var nextUnits = Math.max(0, units - 100);
+      energy = firstUnits * slabs[0].rate + nextUnits * slabs[1].rate;
+      fixedRate = units <= 100 ? slabs[0].fixed : slabs[1].fixed;
+      slabLabel = units <= 100 ? 'Protected 1–100' : 'Protected 101–200';
+    } else {
+      var slab = null;
+      for (var j = 0; j < slabs.length; j++){
+        if (units <= slabs[j].upTo){ slab = slabs[j]; break; }
+      }
+      if (!slab) slab = slabs[slabs.length - 1];
+      energy = units * slab.rate;
+      fixedRate = slab.fixed;
+      slabLabel = category === 'lifeline'
+        ? (units <= 50 ? 'Lifeline up to 50' : 'Lifeline 51–100')
+        : (slab.upTo === Infinity ? 'Non-protected above 700' : 'Non-protected up to ' + slab.upTo);
+    }
+    var fixedCharge = fixedRate * loadKw;
+    var fpaAmount = units * fpa;
+    var fcAmount = units * fc;
+    var subtotal = energy + fixedCharge + fpaAmount + fcAmount;
+    if (!Number.isFinite(subtotal)) return {error:'Those figures are too large to calculate. Please check the values and try again.'};
+    if (subtotal < 0) return {error:'The subtotal is negative, which usually means the fuel price adjustment is too large. Please check the FPA value.'};
+    var gstAmount = subtotal * gstPct / 100;
+    var total = subtotal + gstAmount + other;
+    if (!Number.isFinite(total)) return {error:'Those figures are too large to calculate. Please check the values and try again.'};
+    return {
+      energy: energy, fixedCharge: fixedCharge, fpaAmount: fpaAmount, fcAmount: fcAmount,
+      subtotal: subtotal, gstAmount: gstAmount, other: other, total: total,
+      effectivePerUnit: units > 0 ? total / units : null, slabLabel: slabLabel
+    };
+  }
+
+  function formatNumber(value){
+    return Number(value).toLocaleString(undefined,{ maximumFractionDigits:2 });
+  }
+  function formatMoney(value){
+    return Number(value).toLocaleString(undefined,{ minimumFractionDigits:2, maximumFractionDigits:2 });
+  }
+
+  var TARIFF_IDS = {
+    lifeline: ['lifeline50','lifeline100'],
+    protected: ['protected100','protected200'],
+    nonprotected: ['np100','np200','np300','np400','np500','np600','np700','npAbove700']
+  };
+
+  function readTariff(){
+    var tariff = defaultTariff();
+    Object.keys(TARIFF_IDS).forEach(function(cat){
+      TARIFF_IDS[cat].forEach(function(id, idx){
+        tariff[cat][idx].rate = parseFloat(document.getElementById('rate-' + id).value);
+        tariff[cat][idx].fixed = parseFloat(document.getElementById('fixed-' + id).value);
+      });
+    });
+    return tariff;
+  }
+
+  function calcElectricity(){
+    var result = document.getElementById('billResult');
+    var r = computeBill({
+      units: parseFloat(document.getElementById('units').value),
+      loadKw: parseFloat(document.getElementById('loadKw').value),
+      category: document.getElementById('category').value,
+      fpa: parseFloat(document.getElementById('fpa').value),
+      fc: parseFloat(document.getElementById('fcSurcharge').value),
+      gstPct: parseFloat(document.getElementById('gstPct').value),
+      other: parseFloat(document.getElementById('otherCharges').value),
+      tariff: readTariff()
+    });
+    if (r.error){
+      result.innerHTML = r.error;
+      result.classList.add('show');
+      return;
+    }
+    var gstPct = parseFloat(document.getElementById('gstPct').value);
+    result.innerHTML =
+      '<span class="result-main">Estimated Total: Rs' + formatMoney(r.total) + '</span>' +
+      '<div class="result-meta">' +
+      'Slab applied: <b>' + r.slabLabel + '</b><br>' +
+      'Energy charge: <b>Rs' + formatMoney(r.energy) + '</b><br>' +
+      'Fixed charge: <b>Rs' + formatMoney(r.fixedCharge) + '</b><br>' +
+      'Fuel price adjustment (FPA): <b>Rs' + formatMoney(r.fpaAmount) + '</b><br>' +
+      'FC surcharge: <b>Rs' + formatMoney(r.fcAmount) + '</b><br>' +
+      'Subtotal: <b>Rs' + formatMoney(r.subtotal) + '</b><br>' +
+      'GST (' + formatNumber(gstPct) + '%): <b>Rs' + formatMoney(r.gstAmount) + '</b><br>' +
+      'Other charges: <b>Rs' + formatMoney(r.other) + '</b><br>' +
+      (r.effectivePerUnit === null
+        ? 'Effective rate per unit: <b>not applicable for 0 units</b><br>'
+        : 'Effective rate per unit: <b>Rs' + formatMoney(r.effectivePerUnit) + '</b><br>') +
+      '<span style="color:var(--success);font-weight:bold;">Estimate only — your DISCO or K-Electric bill is final.</span>' +
+      '</div>';
+    result.classList.add('show');
+  }
+
+  function onCategoryChange(){
+    var category = document.getElementById('category').value;
+    var hint = document.getElementById('categoryHint');
+    if (category === 'lifeline'){
+      hint.textContent = 'Lifeline: for very low use, up to 100 units, with no fixed charge. The slab rate is charged on all units.';
+    } else if (category === 'protected'){
+      hint.textContent = 'Protected: you used 200 units or less in each of the previous six months. First 100 units are charged at the lower rate.';
+    } else {
+      hint.textContent = 'Non-protected: one slab rate is charged on all units. Choose this if you used more than 200 units in any of the last six months.';
+    }
+    if (!fcEdited){
+      document.getElementById('fcSurcharge').value = category === 'protected' ? '1.43' : '3.23';
+    }
+  }
+
+  function clearCalculator(){
+    document.getElementById('units').value = '';
+    document.getElementById('loadKw').value = '1';
+    document.getElementById('category').value = 'nonprotected';
+    document.getElementById('fpa').value = '0';
+    document.getElementById('fcSurcharge').value = '3.23';
+    document.getElementById('gstPct').value = '18';
+    document.getElementById('otherCharges').value = '0';
+    fcEdited = false;
+    var defaults = defaultTariff();
+    Object.keys(TARIFF_IDS).forEach(function(cat){
+      TARIFF_IDS[cat].forEach(function(id, idx){
+        document.getElementById('rate-' + id).value = defaults[cat][idx].rate.toFixed(2);
+        document.getElementById('fixed-' + id).value = defaults[cat][idx].fixed;
+      });
+    });
+    onCategoryChange();
+    document.getElementById('billResult').classList.remove('show');
+  }
+
+  if (typeof document !== 'undefined'){
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('category').addEventListener('change', onCategoryChange);
+    document.getElementById('fcSurcharge').addEventListener('input', function(){ fcEdited = true; });
+  }
+  if (typeof module !== 'undefined' && module.exports){
+    module.exports = { computeBill: computeBill, defaultTariff: defaultTariff, formatNumber: formatNumber };
+  }
+</script>
+
+</body>
+</html>

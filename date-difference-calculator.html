@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO title and description -->
+  <title>Date Difference Calculator – Days Between Dates | MaazCalc</title>
+  <meta name="description" content="Calculate days between two dates with years, months and weeks, or add and subtract days from a date. Free date difference calculator with leap year guide.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/date-difference-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Date Difference Calculator – Days Between Dates">
+  <meta property="og:description" content="Calculate days between two dates with years, months and weeks, or add and subtract days from a date. Free date difference calculator with leap year guide.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/date-difference-calculator.html">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
+  <meta name="theme-color" content="#4f46e5">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MaazCalc Date Difference Calculator Pakistan",
+  "url": "https://maazgul.github.io/Percentage-Calculator/date-difference-calculator.html",
+  "description": "Free date difference calculator to find days, weeks, months and years between two dates, or add and subtract days from a date, with leap years handled.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Maaz Gul"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many days are there between two dates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter the start date and end date in the first calculator and press Calculate Difference. It counts elapsed days, so from Monday to Tuesday is 1 day, and the same date entered twice gives 0 days. The result also shows the calendar breakdown in years, months and days, plus total weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator count both the first and last day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This tool counts elapsed days between the two dates, which is the usual method for deadlines, age in days and waiting periods. If you need to count both endpoints, for example for a hotel stay or a leave application that includes the first and last day, add 1 to the total days shown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I add 30 days to a date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the second calculator. Enter the start date, type 30 in the number of days box, keep Add days selected, and press Calculate Date. For example, adding 30 days to 13 December 2026 gives Tuesday, 12 January 2027. The calculator handles month ends and leap years for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I subtract days from a date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the second calculator, enter the date, type the number of days, select Subtract days, and press Calculate Date. For example, subtracting 1 day from 1 March 2026 gives 28 February 2026, because 2026 is not a leap year. Subtracting 1 day from 1 March 2024 would give 29 February 2024."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a leap year and which years are leap years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A leap year has 366 days because February has 29 days instead of 28. A year is a leap year if it is divisible by 4, except century years, which must be divisible by 400. So 2024 and 2000 are leap years, while 2026 and 2100 are not leap years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is one month not always 30 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Calendar months have 28, 29, 30 or 31 days, so a month is not a fixed number of days. From 31 January to 1 March is 29 days in a non-leap year, while from 31 July to 1 September is 32 days. This calculator uses real calendar months, which is why the years, months and days breakdown can differ from a simple 30-day estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if the end date is before the start date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator swaps the two dates, works out the difference, and shows a note telling you that the dates were swapped. This avoids a negative answer and is useful when you only want to know how far apart two dates are, whichever order you typed them in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from an age calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A date difference calculator measures the gap between any two dates, or adds and subtracts days from a date. An age calculator is made for date of birth and shows age in years, months and days, often with the next birthday. For age, use the MaazCalc Age Calculator linked on this page."
+      }
+    }
+  ]
+}
+  </script>
+
+  <!-- Google Tag Manager / Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+<style>
+    :root{
+      --primary:#4f46e5; --primary-dark:#4338ca; --primary-light:#eef2ff;
+      --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b;
+      --border:#e2e8f0; --success:#059669; --danger:#dc2626;
+      --shadow:0 14px 40px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    button,input{font:inherit;}
+    a{color:var(--primary);text-decoration:none;}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:24px 18px 80px;}
+    .nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;}
+    .logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;}
+    .nav-tag{font-size:13px;opacity:.9;}
+    .hero{max-width:900px;margin:50px auto 0;text-align:center;}
+    .hero h1{font-size:clamp(28px,5vw,48px);margin-bottom:12px;letter-spacing:-1px;}
+    .hero p{max-width:680px;margin:0 auto;color:#e9e7ff;font-size:17px;}
+
+    /* Layout */
+    .container{max-width:900px;margin:-40px auto 40px;padding:0 16px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px;}
+
+    /* Calculator */
+    .calc-title{font-size:24px;margin-bottom:8px;}
+    .calc-desc{color:var(--muted);margin-bottom:24px;font-size:15px;}
+
+    .field { margin-bottom: 18px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+    
+    input[type="number"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size: 16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    input:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    input::placeholder{color:#94a3b8;}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+    .btn{border:0;border-radius:11px;padding:14px 18px;cursor:pointer;font-weight:800;transition:background .15s;font-size: 16px;}
+    .btn-primary{background:var(--primary);color:#fff;flex:1;}
+    .btn-primary:hover{background:var(--primary-dark);}
+    .btn-secondary{background:#eef2f7;color:#334155;}
+    .btn-secondary:hover{background:#e2e8f0;}
+
+    .result{
+      margin-top:22px;padding:22px;border-radius:14px;
+      background:var(--primary-light);border:1px solid #c7d2fe;
+      border-left:4px solid var(--primary);display:none;
+    }
+    .result.show{display:block;}
+    .result-main{font-size:26px;font-weight:800;color:#3730a3;display:block;margin-bottom:8px;}
+    .result-meta{color:var(--muted);font-size:15px;line-height:1.8;}
+    .result-meta b{color:var(--text);}
+
+    /* SEO content */
+    .seo{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .seo h2{font-size:22px;margin:22px 0 10px;}
+    .seo h2:first-child{margin-top:0;}
+    .seo p{margin-bottom:12px;color:#334155;}
+    .formula{
+      background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;
+      padding:12px;font-weight:700;margin:12px 0;color:#1e293b;
+      font-family:ui-monospace,monospace;
+    }
+    
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .faq-item{padding:16px 0;border-bottom:1px solid var(--border);}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{font-size:17px;margin-bottom:6px;}
+    .faq-item p{color:var(--muted);font-size:15px;}
+
+    /* Links grid */
+    .links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+    .links-grid a{
+      padding:11px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;
+      text-align:center;font-weight:600;font-size:14px;color:var(--primary);
+    }
+    .links-grid a:hover{background:var(--primary-light);}
+
+    /* Footer */
+    .footer{
+      text-align:center;color:var(--muted);font-size:13px;
+      padding:20px 16px 40px;max-width:900px;margin:0 auto;
+    }
+    .footer a{margin:0 2px;}
+    .footer .sep{color:#cbd5e1;}
+
+    @media(max-width:650px){
+      .card{padding:20px;}
+      .actions .btn{width:100%;}
+      .links-grid{grid-template-columns:1fr;}
+    }
+  
+    /* Page-specific: select, date inputs, rows, tariff editor */
+    select,input[type="date"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size:16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    select:focus,input[type="date"]:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    .hint{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.6;}
+    .seo ul,.seo ol{margin:0 0 14px 22px;color:#334155;}
+    .seo li{margin-bottom:6px;}
+    fieldset{border:1px solid var(--border);border-radius:14px;padding:18px;margin-top:22px;}
+    legend{font-weight:800;font-size:15px;padding:0 8px;}
+    .tariff-head,.tariff-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;align-items:end;margin-bottom:10px;}
+    .tariff-head{font-weight:700;font-size:13px;color:var(--muted);}
+    .tariff-row span{font-size:14px;font-weight:600;padding-bottom:10px;}
+    .tariff-row label{font-size:12px;margin-bottom:4px;color:var(--muted);}
+    .tariff-row input[type="number"]{padding:9px;font-size:14px;}
+    @media(max-width:650px){
+      .row{grid-template-columns:1fr;}
+      .tariff-head{display:none;}
+      .tariff-row{grid-template-columns:1fr 1fr;}
+      .tariff-row span{grid-column:1/-1;padding-bottom:0;}
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <div class="brand"><div class="logo">📅</div><span>MaazCalc</span></div>
+    <div class="nav-tag">Date Difference Calculator</div>
+  </nav>
+  <div class="hero">
+    <h1>Date Difference Calculator</h1>
+    <p>Find the days, weeks, months and years between two dates, or add and subtract days from any date. Leap years and month ends are handled for you.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2 class="calc-title">Days Between Two Dates</h2>
+    <p class="calc-desc">Enter a start date and an end date to find the difference in years, months and days, plus total days and total weeks. This tool counts elapsed days, so the same date twice gives 0 days.</p>
+
+    <div class="row">
+      <div class="field">
+        <label for="startDate">Start Date</label>
+        <input id="startDate" type="date">
+      </div>
+      <div class="field">
+        <label for="endDate">End Date</label>
+        <input id="endDate" type="date">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="calcDifference()">Calculate Difference</button>
+      <button class="btn btn-secondary" onclick="clearDifference()">Clear</button>
+    </div>
+
+    <div id="differenceResult" class="result"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="calc-title">Add or Subtract Days</h2>
+    <p class="calc-desc">Enter a date and a number of days to find the date before or after it. Useful for deadlines, delivery dates, visa validity and payment due dates.</p>
+
+    <div class="row">
+      <div class="field">
+        <label for="baseDate">Start Date</label>
+        <input id="baseDate" type="date">
+      </div>
+      <div class="field">
+        <label for="daysCount">Number of Days</label>
+        <input id="daysCount" type="number" step="1" min="0" placeholder="e.g. 30">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="operation">Add or Subtract?</label>
+      <select id="operation">
+        <option value="add" selected>Add days</option>
+        <option value="subtract">Subtract days</option>
+      </select>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="calcAddSubtract()">Calculate Date</button>
+      <button class="btn btn-secondary" onclick="clearAddSubtract()">Clear</button>
+    </div>
+
+    <div id="addSubtractResult" class="result"></div>
+  </section>
+</main>
+
+<section class="seo">
+  <div class="card">
+    <h2>Free Date Difference Calculator</h2>
+    <p>MaazCalc provides a free <strong>Date Difference Calculator</strong> with two tools in one page. The first tool finds the difference between two dates and shows it as years, months and days, together with the total number of days and weeks. The second tool adds or subtracts a number of days from a date and tells you the resulting date with its day of the week. Both tools use real calendar months and leap years, so February, month ends and year ends are handled correctly.</p>
+    <p>People in Pakistan use date calculations for many everyday tasks: counting days until Eid or another holiday, checking a project or assignment deadline, working out how long a visa or passport is still valid, finding a payment due date 30 or 45 days after an invoice, or checking how many days are left in a warranty. Counting these days on a calendar by hand is slow and easy to get wrong, especially across February. This calculator does the counting in your browser, and nothing you enter is stored.</p>
+
+    <h2>How to Calculate the Difference Between Two Dates</h2>
+    <ol>
+      <li>Enter the <strong>start date</strong> in the first calculator.</li>
+      <li>Enter the <strong>end date</strong>.</li>
+      <li>Press <strong>Calculate Difference</strong>.</li>
+      <li>Read the result: total days, the years, months and days breakdown, and total weeks with remaining days.</li>
+    </ol>
+    <p>If you enter the later date first, the calculator swaps the two dates, calculates the difference, and shows a note that the dates were swapped. You will never see a negative answer from the difference tool. If either date is empty or invalid, you will see a clear message asking you to enter both dates.</p>
+
+    <h2>How to Add or Subtract Days From a Date</h2>
+    <ol>
+      <li>Enter the <strong>start date</strong> in the second calculator.</li>
+      <li>Type the <strong>number of days</strong>, for example 30.</li>
+      <li>Select <strong>Add days</strong> or <strong>Subtract days</strong>.</li>
+      <li>Press <strong>Calculate Date</strong> to see the resulting date, for example Tuesday, 12 January 2027.</li>
+    </ol>
+
+    <h2>How Days Are Counted: Elapsed Days vs Counting Both Endpoints</h2>
+    <p>This tool counts <strong>elapsed days</strong>: the number of midnights you cross going from the start date to the end date. From 13 December to 14 December is 1 day. From 13 December to 13 December is 0 days. This is the right method for deadlines, waiting periods, age in days and most official counting, because it matches simple subtraction of dates.</p>
+    <p>Sometimes people count <strong>both endpoints</strong>. A leave application from Monday to Friday is often described as 5 days of leave, while the elapsed difference is 4 days. A hotel stay from 10 January to 12 January is 2 nights but 3 calendar dates. If your purpose includes both the first and the last day, <strong>add 1</strong> to the total days shown by this calculator. Deciding which method your office, school or travel booking uses is the single most common source of one-day mistakes.</p>
+    <div class="formula">Elapsed Days = End Date − Start Date</div>
+    <div class="formula">Inclusive Days (both endpoints) = Elapsed Days + 1</div>
+    <div class="formula">Total Weeks = Total Days ÷ 7, with the remainder shown as days</div>
+
+    <h2>How the Years, Months and Days Breakdown Works</h2>
+    <p>Total days is exact, but a breakdown into years, months and days needs a rule, because months have different lengths. This calculator uses the following method, in order. First, it counts <strong>full years</strong> from the start date. Then it counts <strong>full months</strong> from that point. Finally, the <strong>remaining days</strong> are counted. When adding a month or a year would land on a day that does not exist, the day is clamped to the last day of that month. For example, one month after 31 January is 28 February in a non-leap year.</p>
+    <p>Take 31 January 2023 to 1 March 2023. The total is 29 days. One full month after 31 January is 28 February, which is within the range, and two full months would be 31 March, which is past the end date. So the breakdown is <strong>0 years, 1 month and 1 day</strong>: 31 January plus 1 month is 28 February, plus 1 more day is 1 March. This clamp method is the same idea used by age calculators, and it keeps month-end dates sensible instead of skipping into the next month.</p>
+    <p>The result also shows an <strong>approximate</strong> total in months, worked out by dividing total days by 30.44, the average length of a calendar month. This is only an approximation for quick comparison. For anything official, use the exact total days or the years, months and days breakdown. If you are calculating age from a date of birth, use our <a href="age-calculator.html">Age Calculator</a>, which is built for that purpose.</p>
+
+    <h2>Leap Years Explained</h2>
+    <p>A normal year has 365 days. A leap year has 366 days because February gains a 29th day. The rule is: a year is a leap year if it is <strong>divisible by 4</strong>, except century years, which are leap years only if they are <strong>divisible by 400</strong>. So 2024 is a leap year, 2026 is not, 2000 was a leap year, and 2100 will not be a leap year even though it is divisible by 4.</p>
+    <p>This matters for short date ranges. From 28 February 2024 to 1 March 2024 is <strong>2 days</strong>, because 29 February 2024 exists. From 28 February 2023 to 1 March 2023 is only <strong>1 day</strong>, because 2023 has no 29 February. Over a full year, 1 January 2024 to 1 January 2025 is <strong>366 days</strong>, while 1 January 2026 to 1 January 2027 is <strong>365 days</strong>. The calculator applies the leap year rule automatically for every year in your range.</p>
+
+    <h2>Days in Each Month</h2>
+    <p>Use this table when you want to check a result by hand. Only February changes between normal years and leap years.</p>
+    <table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Month</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Days in a normal year</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Days in a leap year</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">January</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">February</td><td style="border:1px solid #e2e8f0;padding:8px">28</td><td style="border:1px solid #e2e8f0;padding:8px">29</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">March</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">April</td><td style="border:1px solid #e2e8f0;padding:8px">30</td><td style="border:1px solid #e2e8f0;padding:8px">30</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">May</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">June</td><td style="border:1px solid #e2e8f0;padding:8px">30</td><td style="border:1px solid #e2e8f0;padding:8px">30</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">July</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">August</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">September</td><td style="border:1px solid #e2e8f0;padding:8px">30</td><td style="border:1px solid #e2e8f0;padding:8px">30</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">October</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">November</td><td style="border:1px solid #e2e8f0;padding:8px">30</td><td style="border:1px solid #e2e8f0;padding:8px">30</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">December</td><td style="border:1px solid #e2e8f0;padding:8px">31</td><td style="border:1px solid #e2e8f0;padding:8px">31</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Full year</td><td style="border:1px solid #e2e8f0;padding:8px">365</td><td style="border:1px solid #e2e8f0;padding:8px">366</td></tr>
+    </table>
+
+    <p>A simple memory aid is the knuckle method: months landing on a knuckle have 31 days, and months in the gaps have 30 days, with February as the special case. However you remember it, never assume every month has 30 days when a deadline or expiry date depends on the answer.</p>
+  </div>
+</section>
+
+<section class="seo">
+  <div class="card">
+    <h2>Worked Examples</h2>
+    <p><strong>Example 1 — Counting down to a holiday.</strong> Suppose today is 13 December 2026 and a holiday falls on 20 March 2027. The difference is <strong>97 days</strong>, which is 13 weeks and 6 days, with a calendar breakdown of 3 months and 7 days. If you count both today and the holiday itself, that is 98 calendar dates. Use the elapsed figure, 97, when someone asks how many days are left.</p>
+    <p><strong>Example 2 — Project deadline.</strong> A project starts on 13 December 2026 and you have 30 days to finish it. Adding 30 days gives <strong>Tuesday, 12 January 2027</strong>. December has 31 days, so 18 days take you to 31 December and the remaining 12 days land on 12 January. Working backwards is just as easy: if a deadline is 12 January 2027 and you need 30 days, subtract 30 days to find the latest start date, 13 December 2026.</p>
+    <p><strong>Example 3 — Visa or passport validity.</strong> Suppose a visa is valid for 90 days from 1 March 2026. Adding 90 days gives <strong>30 May 2026</strong>: 30 days reach 31 March, 60 days reach 30 April, and 90 days reach 30 May. Always check whether the issuing authority counts the issue date itself, because inclusive counting would make the last day one day earlier. For a passport expiry date, enter today as the start date and the expiry date as the end date to see exactly how many days of validity remain.</p>
+    <p><strong>Example 4 — February in a leap year.</strong> From 28 February 2024 to 1 March 2024 is <strong>2 days</strong> because 2024 is a leap year and 29 February sits between them. Subtracting 1 day from 1 March 2024 gives 29 February 2024, while subtracting 1 day from 1 March 2026 gives 28 February 2026.</p>
+    <p><strong>Example 5 — A full year.</strong> From 1 January 2026 to 1 January 2027 is <strong>365 days</strong>, which is 52 weeks and 1 day, and a breakdown of exactly 1 year. This is why a weekly event moves one weekday later each normal year, and two weekdays later after a leap year.</p>
+    <p><strong>Example 6 — Month-end start date.</strong> From 31 January 2023 to 1 March 2023 is <strong>29 total days</strong> with a breakdown of 1 month and 1 day, using the clamp method explained above. A rough 30-day-month estimate would give the wrong total, which is why real calendar counting matters at month ends.</p>
+
+    <h2>Common Mistakes in Date Calculations</h2>
+    <ul>
+      <li><strong>Assuming every month has 30 days:</strong> months have 28 to 31 days. Twelve 30-day months make only 360 days, five or six days short of a real year.</li>
+      <li><strong>Counting both endpoints by accident:</strong> decide whether you need elapsed days or inclusive days, and add 1 only when both the first and last day should count.</li>
+      <li><strong>Forgetting leap years:</strong> any range that includes 29 February is one day longer. Check February carefully for ranges crossing the start of a leap year.</li>
+      <li><strong>Mixing up day and month order:</strong> in Pakistan dates are usually written day, month, year, so 05/06/2026 means 5 June, not 6 May. The date boxes on this page remove that confusion.</li>
+      <li><strong>Treating weeks as months:</strong> 4 weeks are 28 days, not a calendar month. A 12-week course is 84 days, which is shorter than 3 calendar months.</li>
+      <li><strong>Ignoring the time of day:</strong> this calculator works with whole calendar days. If a deadline is at a specific time, such as 5 pm, allow for the hours separately.</li>
+    </ul>
+    <p>For related tools, try the <a href="age-calculator.html">Age Calculator</a> for date of birth calculations, the <a href="percentage-calculator.html">Percentage Calculator</a> for percentage change, the <a href="discount-calculator.html">Discount Calculator</a> for sale prices, the <a href="electricity-bill-calculator.html">Electricity Bill Calculator</a> for monthly bills, or return to <a href="index.html">all MaazCalc calculators</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>How many days are there between two dates?</h3>
+      <p>Enter the start date and end date in the first calculator and press Calculate Difference. It counts elapsed days, so from Monday to Tuesday is 1 day, and the same date entered twice gives 0 days. The result also shows the calendar breakdown in years, months and days, plus total weeks.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does this calculator count both the first and last day?</h3>
+      <p>No. This tool counts elapsed days between the two dates, which is the usual method for deadlines, age in days and waiting periods. If you need to count both endpoints, for example for a hotel stay or a leave application that includes the first and last day, add 1 to the total days shown.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I add 30 days to a date?</h3>
+      <p>Use the second calculator. Enter the start date, type 30 in the number of days box, keep Add days selected, and press Calculate Date. For example, adding 30 days to 13 December 2026 gives Tuesday, 12 January 2027. The calculator handles month ends and leap years for you.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I subtract days from a date?</h3>
+      <p>Use the second calculator, enter the date, type the number of days, select Subtract days, and press Calculate Date. For example, subtracting 1 day from 1 March 2026 gives 28 February 2026, because 2026 is not a leap year. Subtracting 1 day from 1 March 2024 would give 29 February 2024.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is a leap year and which years are leap years?</h3>
+      <p>A leap year has 366 days because February has 29 days instead of 28. A year is a leap year if it is divisible by 4, except century years, which must be divisible by 400. So 2024 and 2000 are leap years, while 2026 and 2100 are not leap years.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why is one month not always 30 days?</h3>
+      <p>Calendar months have 28, 29, 30 or 31 days, so a month is not a fixed number of days. From 31 January to 1 March is 29 days in a non-leap year, while from 31 July to 1 September is 32 days. This calculator uses real calendar months, which is why the years, months and days breakdown can differ from a simple 30-day estimate.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What happens if the end date is before the start date?</h3>
+      <p>The calculator swaps the two dates, works out the difference, and shows a note telling you that the dates were swapped. This avoids a negative answer and is useful when you only want to know how far apart two dates are, whichever order you typed them in.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How is this different from an age calculator?</h3>
+      <p>A date difference calculator measures the gap between any two dates, or adds and subtracts days from a date. An age calculator is made for date of birth and shows age in years, months and days, often with the next birthday. For age, use the MaazCalc Age Calculator linked on this page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seo"><div class="card"><h2>Important note</h2><p>This calculator counts whole calendar days using the Gregorian calendar. It does not include hours, time zones or public holidays. For official deadlines, visa validity or legal dates, confirm the counting method with the relevant office, because some authorities count both the first and last day.</p></div></section>
+
+<section class="seo">
+  <div class="card">
+    <h2>Explore Other Free Calculators</h2>
+    <div class="links-grid">
+      <a href="index.html">🏠 All Calculators</a>
+      <a href="age-calculator.html">🎂 Age Calculator</a>
+      <a href="percentage-calculator.html">📊 Percentage Calculator</a>
+      <a href="discount-calculator.html">🏷️ Discount Calculator</a>
+      <a href="gst-calculator.html">🧾 GST Calculator</a>
+      <a href="electricity-bill-calculator.html">⚡ Electricity Bill Calculator</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
+</footer>
+
+<script>
+  var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var MS_PER_DAY = 86400000;
+
+  function isLeapYear(year){
+    return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
+  }
+  function daysInMonth(year, month){ // month 1-12
+    var lengths = [31, isLeapYear(year) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    return lengths[month - 1];
+  }
+  function parseISODate(value){
+    if (typeof value !== 'string') return null;
+    var parts = value.split('-');
+    if (parts.length !== 3) return null;
+    var year = Number(parts[0]), month = Number(parts[1]), day = Number(parts[2]);
+    if (!Number.isInteger(year) || !Number.isInteger(month) || !Number.isInteger(day)) return null;
+    if (year < 1 || year > 9999 || month < 1 || month > 12) return null;
+    if (day < 1 || day > daysInMonth(year, month)) return null;
+    return {year: year, month: month, day: day};
+  }
+  function toUTCMs(date){
+    var d = new Date(Date.UTC(2000, date.month - 1, date.day));
+    d.setUTCFullYear(date.year);
+    return d.getTime();
+  }
+  function fromUTCMs(ms){
+    var d = new Date(ms);
+    return {year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate()};
+  }
+  function totalDaysBetween(start, end){
+    return Math.round((toUTCMs(end) - toUTCMs(start)) / MS_PER_DAY);
+  }
+  function addMonthsClamped(date, months){
+    var total = (date.year * 12 + (date.month - 1)) + months;
+    var year = Math.floor(total / 12);
+    var month = (total % 12) + 1;
+    var day = Math.min(date.day, daysInMonth(year, month));
+    return {year: year, month: month, day: day};
+  }
+  function calendarBreakdown(start, end){
+    // Assumes start <= end. Full years, then full months (day clamped
+    // to month length), then remaining days.
+    var years = 0;
+    while (totalDaysBetween(addMonthsClamped(start, (years + 1) * 12), end) >= 0) years++;
+    var afterYears = addMonthsClamped(start, years * 12);
+    var months = 0;
+    while (months < 11 && totalDaysBetween(addMonthsClamped(afterYears, months + 1), end) >= 0) months++;
+    var afterMonths = addMonthsClamped(afterYears, months);
+    var days = totalDaysBetween(afterMonths, end);
+    return {years: years, months: months, days: days};
+  }
+  function computeDifference(startValue, endValue){
+    var start = parseISODate(startValue);
+    var end = parseISODate(endValue);
+    if (!start || !end) return {error:'Please enter both a valid start date and a valid end date.'};
+    var swapped = false;
+    if (totalDaysBetween(start, end) < 0){
+      var tmp = start; start = end; end = tmp; swapped = true;
+    }
+    var totalDays = totalDaysBetween(start, end);
+    var breakdown = calendarBreakdown(start, end);
+    return {
+      start: start, end: end, swapped: swapped, totalDays: totalDays,
+      years: breakdown.years, months: breakdown.months, days: breakdown.days,
+      totalWeeks: Math.floor(totalDays / 7), weekRemainderDays: totalDays % 7,
+      approxMonths: totalDays / 30.44
+    };
+  }
+  function addDaysToDate(date, days){
+    return fromUTCMs(toUTCMs(date) + days * MS_PER_DAY);
+  }
+  function computeAddSubtract(baseValue, days, operation){
+    var base = parseISODate(baseValue);
+    if (!base) return {error:'Please enter a valid start date.'};
+    if (!Number.isFinite(days) || !Number.isInteger(days) || days < 0){
+      return {error:'Please enter a whole number of days, 0 or more.'};
+    }
+    if (days > 365000) return {error:'That number of days is too large. Please enter 365,000 days or fewer.'};
+    var signed = operation === 'subtract' ? -days : days;
+    var result = addDaysToDate(base, signed);
+    if (result.year < 1 || result.year > 9999){
+      return {error:'That result is outside the supported year range. Please choose a smaller number of days.'};
+    }
+    return {base: base, days: days, operation: operation, result: result};
+  }
+  function formatLongDate(date){
+    var weekday = DAY_NAMES[new Date(toUTCMs(date)).getUTCDay()];
+    return weekday + ', ' + date.day + ' ' + MONTH_NAMES[date.month - 1] + ' ' + date.year;
+  }
+  function formatNumber(value){
+    return Number(value).toLocaleString(undefined,{ maximumFractionDigits:2 });
+  }
+  function plural(n, word){
+    return formatNumber(n) + ' ' + word + (n === 1 ? '' : 's');
+  }
+
+  function calcDifference(){
+    var result = document.getElementById('differenceResult');
+    var r = computeDifference(
+      document.getElementById('startDate').value,
+      document.getElementById('endDate').value);
+    if (r.error){
+      result.innerHTML = r.error;
+      result.classList.add('show');
+      return;
+    }
+    result.innerHTML =
+      '<span class="result-main">' + plural(r.totalDays, 'day') + ' between the dates</span>' +
+      '<div class="result-meta">' +
+      (r.swapped ? 'Note: the end date was before the start date, so the dates were swapped.<br>' : '') +
+      'From <b>' + formatLongDate(r.start) + '</b> to <b>' + formatLongDate(r.end) + '</b><br>' +
+      'Calendar breakdown: <b>' + plural(r.years, 'year') + ', ' + plural(r.months, 'month') + ' and ' + plural(r.days, 'day') + '</b><br>' +
+      'Total days: <b>' + formatNumber(r.totalDays) + '</b><br>' +
+      'Total weeks: <b>' + plural(r.totalWeeks, 'week') + ' and ' + plural(r.weekRemainderDays, 'day') + '</b><br>' +
+      'Approximate total months: <b>' + r.approxMonths.toFixed(1) + ' months (approx.)</b><br>' +
+      'Counting both endpoints: <b>' + plural(r.totalDays + 1, 'day') + '</b>' +
+      '</div>';
+    result.classList.add('show');
+  }
+
+  function calcAddSubtract(){
+    var result = document.getElementById('addSubtractResult');
+    var r = computeAddSubtract(
+      document.getElementById('baseDate').value,
+      parseFloat(document.getElementById('daysCount').value),
+      document.getElementById('operation').value);
+    if (r.error){
+      result.innerHTML = r.error;
+      result.classList.add('show');
+      return;
+    }
+    result.innerHTML =
+      '<span class="result-main">' + formatLongDate(r.result) + '</span>' +
+      '<div class="result-meta">' +
+      plural(r.days, 'day') + ' ' + (r.operation === 'subtract' ? 'before' : 'after') +
+      ' <b>' + formatLongDate(r.base) + '</b> is <b>' + formatLongDate(r.result) + '</b>.' +
+      '</div>';
+    result.classList.add('show');
+  }
+
+  function clearDifference(){
+    document.getElementById('startDate').value = '';
+    document.getElementById('endDate').value = '';
+    document.getElementById('differenceResult').classList.remove('show');
+  }
+  function clearAddSubtract(){
+    document.getElementById('baseDate').value = '';
+    document.getElementById('daysCount').value = '';
+    document.getElementById('operation').value = 'add';
+    document.getElementById('addSubtractResult').classList.remove('show');
+  }
+
+  if (typeof document !== 'undefined'){
+    document.getElementById('year').textContent = new Date().getFullYear();
+  }
+  if (typeof module !== 'undefined' && module.exports){
+    module.exports = {
+      isLeapYear: isLeapYear, daysInMonth: daysInMonth, parseISODate: parseISODate,
+      totalDaysBetween: totalDaysBetween, addMonthsClamped: addMonthsClamped,
+      calendarBreakdown: calendarBreakdown, computeDifference: computeDifference,
+      computeAddSubtract: computeAddSubtract, formatLongDate: formatLongDate,
+      formatNumber: formatNumber
+    };
+  }
+</script>
+
+</body>
+</html>

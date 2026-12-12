@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator Online Pakistan – Sin Cos Tan Log | MaazCalc</title>
+  <meta name="description" content="Free scientific calculator for students in Pakistan. Calculate sin, cos, tan, log, ln, square root, powers and factorial in DEG or RAD mode with examples.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/scientific-calculator.html">
+  <meta property="og:title" content="Scientific Calculator Online Pakistan – Sin Cos Tan Log">
+  <meta property="og:description" content="Free scientific calculator for students in Pakistan. Calculate sin, cos, tan, log, ln, square root, powers and factorial in DEG or RAD mode with examples.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/scientific-calculator.html">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MaazCalc Scientific Calculator Pakistan",
+  "url": "https://maazgul.github.io/Percentage-Calculator/scientific-calculator.html",
+  "description": "Free online scientific calculator for students in Pakistan with trigonometry, logarithms, roots, powers and factorial in DEG and RAD modes.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Maaz Gul"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between DEG and RAD mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DEG mode measures angles in degrees, where a full circle is 360 degrees, so sin(90) equals 1. RAD mode measures angles in radians, where a full circle is 2 pi radians, so sin(pi/2) equals 1. School and college trigonometry in Pakistan usually uses degrees, while calculus and many physics formulas use radians. Always check the mode shown on the DEG/RAD button before you press equals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate sin, cos and tan on this calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose DEG or RAD first, then press sin, cos or tan, type the angle, close the bracket and press equals. For example, in DEG mode sin(30) gives 0.5, cos(60) gives 0.5 and tan(45) gives 1. You can also type the whole expression with your keyboard, such as 3sin(30), and press Enter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between log and ln?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Log means logarithm base 10, so log(100) equals 2 because 10 to the power 2 is 100. Ln means natural logarithm base e, so ln(e) equals 1. Use log for pH, decibels and powers of ten, and ln for growth, decay and calculus problems. The number inside log or ln must be greater than zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does -3^2 give -9 and not 9?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The power is calculated before the minus sign is applied, so -3^2 means -(3^2), which is -9. If you want the square of negative three, write it with brackets as (-3)^2, which gives 9. This follows the standard order of operations used in mathematics textbooks and on most scientific calculators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the factorial button x! do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Factorial multiplies a whole number by every smaller whole number down to 1. For example, 5! equals 5 x 4 x 3 x 2 x 1, which is 120, and 0! is defined as 1. This calculator accepts whole numbers from 0 to 170. Larger values are too big to show, and decimals or negative numbers give a clear error message."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the percent button work here?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Percent is a postfix button that divides the number before it by 100, so 10% equals 0.1 and 25% equals 0.25. It also works inside a longer expression: 200 x 10% equals 20. For percentage increase, decrease and marks percentage problems, the MaazCalc Percentage Calculator and Marks Percentage Calculator are easier to use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I type with my keyboard instead of the keypad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Click or tap the display and type numbers, brackets and operators such as + - * / ^ directly. Press Enter for equals and Escape to clear everything. You can also type function names such as sin(30), sqrt(2) and log(100), and use pi for the pi constant. Implicit multiplication such as 2pi and 2(3+4) is supported."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I get an error message instead of a result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some calculations have no real-number answer, so the calculator explains the problem instead of showing a confusing value. Division by zero, the square root of a negative number, log of zero or a negative number, and asin or acos of a number outside -1 to 1 are all undefined. Check the message, fix the expression and try again."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+<style>
+    :root{
+      --primary:#4f46e5; --primary-dark:#4338ca; --primary-light:#eef2ff;
+      --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b;
+      --border:#e2e8f0; --success:#059669; --danger:#dc2626;
+      --shadow:0 14px 40px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    button,input{font:inherit;}
+    a{color:var(--primary);text-decoration:none;}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:24px 18px 80px;}
+    .nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;}
+    .logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;}
+    .nav-tag{font-size:13px;opacity:.9;}
+    .hero{max-width:900px;margin:50px auto 0;text-align:center;}
+    .hero h1{font-size:clamp(28px,5vw,48px);margin-bottom:12px;letter-spacing:-1px;}
+    .hero p{max-width:680px;margin:0 auto;color:#e9e7ff;font-size:17px;}
+
+    /* Layout */
+    .container{max-width:900px;margin:-40px auto 40px;padding:0 16px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px;}
+
+    /* Calculator */
+    .calc-title{font-size:24px;margin-bottom:8px;}
+    .calc-desc{color:var(--muted);margin-bottom:24px;font-size:15px;}
+
+    .field { margin-bottom: 18px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+    
+    input[type="number"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size: 16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    input:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    input::placeholder{color:#94a3b8;}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+    .btn{border:0;border-radius:11px;padding:14px 18px;cursor:pointer;font-weight:800;transition:background .15s;font-size: 16px;}
+    .btn-primary{background:var(--primary);color:#fff;flex:1;}
+    .btn-primary:hover{background:var(--primary-dark);}
+    .btn-secondary{background:#eef2f7;color:#334155;}
+    .btn-secondary:hover{background:#e2e8f0;}
+
+    .result{
+      margin-top:22px;padding:22px;border-radius:14px;
+      background:var(--primary-light);border:1px solid #c7d2fe;
+      border-left:4px solid var(--primary);display:none;
+    }
+    .result.show{display:block;}
+    .result-main{font-size:26px;font-weight:800;color:#3730a3;display:block;margin-bottom:8px;}
+    .result-meta{color:var(--muted);font-size:15px;line-height:1.8;}
+    .result-meta b{color:var(--text);}
+
+    /* SEO content */
+    .seo{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .seo h2{font-size:22px;margin:22px 0 10px;}
+    .seo h2:first-child{margin-top:0;}
+    .seo p{margin-bottom:12px;color:#334155;}
+    .formula{
+      background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;
+      padding:12px;font-weight:700;margin:12px 0;color:#1e293b;
+      font-family:ui-monospace,monospace;
+    }
+    
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .faq-item{padding:16px 0;border-bottom:1px solid var(--border);}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{font-size:17px;margin-bottom:6px;}
+    .faq-item p{color:var(--muted);font-size:15px;}
+
+    /* Links grid */
+    .links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+    .links-grid a{
+      padding:11px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;
+      text-align:center;font-weight:600;font-size:14px;color:var(--primary);
+    }
+    .links-grid a:hover{background:var(--primary-light);}
+
+    /* Footer */
+    .footer{
+      text-align:center;color:var(--muted);font-size:13px;
+      padding:20px 16px 40px;max-width:900px;margin:0 auto;
+    }
+    .footer a{margin:0 2px;}
+    .footer .sep{color:#cbd5e1;}
+
+    @media(max-width:650px){
+      .card{padding:20px;}
+      .actions .btn{width:100%;}
+      .links-grid{grid-template-columns:1fr;}
+    }
+  
+    /* Scientific keypad (page-specific) */
+    .display{width:100%;border:1px solid var(--border);border-radius:11px;padding:16px;background:#fff;color:var(--text);font-size:22px;font-weight:700;text-align:right;outline:none;}
+    .display:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    .mode-row{display:flex;align-items:center;gap:10px;margin:14px 0;flex-wrap:wrap;}
+    .mode-btn{border:1px solid var(--border);background:var(--primary-light);color:var(--primary-dark);border-radius:9px;padding:9px 16px;font-weight:800;cursor:pointer;}
+    .mode-note{color:var(--muted);font-size:14px;}
+    .keypad{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px;}
+    .key{border:1px solid var(--border);background:#f8fafc;color:var(--text);border-radius:10px;padding:13px 4px;font-weight:700;cursor:pointer;font-size:15px;}
+    .key:hover{background:var(--primary-light);}
+    .key-fn{background:#eef2f7;color:#334155;font-size:14px;}
+    .key-op{background:var(--primary-light);color:var(--primary-dark);}
+    .key-eq{background:var(--primary);color:#fff;font-size:18px;}
+    .key-eq:hover{background:var(--primary-dark);}
+    .key-danger{background:#fef2f2;color:var(--danger);}
+    select{width:100%;border:1px solid var(--border);border-radius:11px;padding:14px;background:#fff;color:var(--text);font-size:16px;outline:none;}
+    .ref-table{width:100%;border-collapse:collapse;margin:12px 0;}
+    .ref-table th,.ref-table td{border:1px solid var(--border);padding:8px;text-align:left;font-size:15px;}
+    .ref-table th{background:#f1f5f9;}
+    @media(max-width:650px){.keypad{gap:6px;}.key{padding:11px 2px;font-size:14px;}.display{font-size:19px;}}
+
+</style>
+</head>
+<body>
+<header class="header">
+  <nav class="nav">
+    <div class="brand"><div class="logo">√x</div><span>MaazCalc</span></div>
+    <div class="nav-tag">Scientific Calculator Online</div>
+  </nav>
+  <div class="hero">
+    <h1>Scientific Calculator Online</h1>
+    <p>Calculate sin, cos, tan, log, ln, roots, powers and factorials in DEG or RAD mode. Type a full expression or use the keypad.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2 class="calc-title">Scientific Calculator Online</h2>
+    <p class="calc-desc">Type an expression or use the keypad. Press Enter or = for the answer, and Escape or C to clear. Check DEG or RAD before trigonometry.</p>
+    <div class="field">
+      <label for="display">Expression</label>
+      <input id="display" class="display" type="text" inputmode="text" autocomplete="off" aria-label="Calculator expression display" placeholder="e.g. sin(30) + sqrt(16)">
+    </div>
+    <div class="mode-row">
+      <button type="button" id="modeBtn" class="mode-btn" aria-label="Toggle angle mode between degrees and radians" onclick="toggleMode()">DEG</button>
+      <span class="mode-note" id="modeNote">Angles in degrees. Tap DEG/RAD to switch.</span>
+    </div>
+    <div class="keypad" role="group" aria-label="Scientific calculator keypad">
+        <button type="button" class="key key-fn" aria-label="sine" onclick="pressKey('sin(')">sin</button>
+        <button type="button" class="key key-fn" aria-label="cosine" onclick="pressKey('cos(')">cos</button>
+        <button type="button" class="key key-fn" aria-label="tangent" onclick="pressKey('tan(')">tan</button>
+        <button type="button" class="key key-fn" aria-label="inverse sine" onclick="pressKey('asin(')">asin</button>
+        <button type="button" class="key key-fn" aria-label="inverse cosine" onclick="pressKey('acos(')">acos</button>
+        <button type="button" class="key key-fn" aria-label="inverse tangent" onclick="pressKey('atan(')">atan</button>
+        <button type="button" class="key key-fn" aria-label="logarithm base 10" onclick="pressKey('log(')">log</button>
+        <button type="button" class="key key-fn" aria-label="natural logarithm" onclick="pressKey('ln(')">ln</button>
+        <button type="button" class="key key-fn" aria-label="square root" onclick="pressKey('sqrt(')">√</button>
+        <button type="button" class="key key-fn" aria-label="cube root" onclick="pressKey('cbrt(')">∛</button>
+        <button type="button" class="key key-fn" aria-label="square" onclick="pressKey('^2')">x²</button>
+        <button type="button" class="key key-fn" aria-label="power" onclick="pressKey('^')">x^y</button>
+        <button type="button" class="key key-fn" aria-label="ten to the power" onclick="pressKey('10^')">10^x</button>
+        <button type="button" class="key key-fn" aria-label="e to the power" onclick="pressKey('e^')">e^x</button>
+        <button type="button" class="key key-fn" aria-label="factorial" onclick="pressKey('!')">x!</button>
+        <button type="button" class="key key-fn" aria-label="pi constant" onclick="pressKey('π')">π</button>
+        <button type="button" class="key key-fn" aria-label="e constant" onclick="pressKey('e')">e</button>
+        <button type="button" class="key key-fn" aria-label="absolute value" onclick="pressKey('abs(')">|x|</button>
+        <button type="button" class="key key-fn" aria-label="percent" onclick="pressKey('%')">%</button>
+        <button type="button" class="key key-danger" aria-label="backspace" onclick="backspaceKey()">⌫</button>
+        <button type="button" class="key key-danger" aria-label="clear all" onclick="clearCalculator()">C</button>
+        <button type="button" class="key key-op" aria-label="open bracket" onclick="pressKey('(')">(</button>
+        <button type="button" class="key key-op" aria-label="close bracket" onclick="pressKey(')')">)</button>
+        <button type="button" class="key key-op" aria-label="divide" onclick="pressKey('÷')">÷</button>
+        <button type="button" class="key key-op" aria-label="multiply" onclick="pressKey('×')">×</button>
+        <button type="button" class="key" aria-label="seven" onclick="pressKey('7')">7</button>
+        <button type="button" class="key" aria-label="eight" onclick="pressKey('8')">8</button>
+        <button type="button" class="key" aria-label="nine" onclick="pressKey('9')">9</button>
+        <button type="button" class="key key-op" aria-label="minus" onclick="pressKey('−')">−</button>
+        <button type="button" class="key key-op" aria-label="plus" onclick="pressKey('+')">+</button>
+        <button type="button" class="key" aria-label="four" onclick="pressKey('4')">4</button>
+        <button type="button" class="key" aria-label="five" onclick="pressKey('5')">5</button>
+        <button type="button" class="key" aria-label="six" onclick="pressKey('6')">6</button>
+        <button type="button" class="key" aria-label="decimal point" onclick="pressKey('.')">.</button>
+        <button type="button" class="key" aria-label="zero" onclick="pressKey('0')">0</button>
+        <button type="button" class="key" aria-label="one" onclick="pressKey('1')">1</button>
+        <button type="button" class="key" aria-label="two" onclick="pressKey('2')">2</button>
+        <button type="button" class="key" aria-label="three" onclick="pressKey('3')">3</button>
+        <button type="button" class="key key-eq" aria-label="equals" onclick="calculateScientific()">=</button>
+    </div>
+    <div id="sciResult" class="result" aria-live="polite"></div>
+  </section>
+</main>
+
+<section class="seo">
+  <div class="card">
+    <h2>Free Scientific Calculator for Students in Pakistan</h2>
+    <p>This free online <strong>scientific calculator</strong> helps students in Pakistan with school, college and university mathematics, physics and engineering homework. It works in your browser on a phone or computer, so you can check trigonometry, logarithms, roots, powers and factorials without buying a separate calculator for practice at home. It is useful for matric and intermediate classes, entry test preparation, and everyday calculations where a basic calculator is not enough. For marks and percentage questions, use the <a href="marks-percentage-calculator.html">Marks Percentage Calculator</a> and the <a href="percentage-calculator.html">Percentage Calculator</a> instead.</p>
+    <p>The calculator reads a full expression, not just one operation at a time. You can write <strong>2 + 3 × 4</strong>, <strong>sqrt(3^2 + 4^2)</strong> or <strong>3sin(30)</strong> and get one answer that follows the correct order of operations. Brackets, powers, roots, functions and percentages can all be combined in a single line, which makes it easy to check a long textbook question step by step.</p>
+
+    <h2>How to Use This Scientific Calculator</h2>
+    <p>First, check the angle mode. The button above the keypad shows <strong>DEG</strong> for degrees or <strong>RAD</strong> for radians, and tapping it switches the mode. Next, type your expression in the display or tap the keypad buttons. Function buttons such as sin, log and sqrt insert the function name with an opening bracket, so you only need to type the number and close the bracket. Finally, press the equals button or the Enter key. The answer appears below the keypad, and the display shows the result so you can continue calculating with it.</p>
+    <p>The <strong>C</strong> button clears the whole expression and the result. The backspace button <strong>⌫</strong> removes only the last character, which is handy when you type one wrong digit. On a keyboard, Escape clears everything. Multiplication can be written with ×, with *, or by placing values next to each other: <strong>2π</strong>, <strong>2(3+4)</strong>, <strong>(1+2)(3+4)</strong> and <strong>3sin(30)</strong> are all understood as multiplication. This is called implicit multiplication, and it works the same way as in algebra, where 2x means 2 multiplied by x.</p>
+
+    <h2>DEG vs RAD: Degrees and Radians Explained</h2>
+    <p>Angles can be measured in two common units. In <strong>degrees</strong>, a full circle is divided into 360 equal parts, so a right angle is 90 degrees. In <strong>radians</strong>, a full circle is 2π radians, so a right angle is π/2 radians, which is about 1.5708. Most school and college trigonometry in Pakistan, including height and distance problems, uses degrees. Calculus, circular motion and many physics formulas use radians, because the mathematics becomes simpler in that unit.</p>
+    <p>The mode changes the answer completely, so it is the first thing to check. In DEG mode, <strong>sin(90) = 1</strong> because the sine of a right angle is 1. In RAD mode, sin(90) means the sine of 90 radians, which is about <strong>0.894</strong>, while <strong>sin(π/2) = 1</strong>. If a trigonometry answer looks wrong, a DEG/RAD mix-up is the most common reason. Inverse functions follow the same mode: in DEG mode asin(0.5) gives 30, meaning 30 degrees, while in RAD mode it gives about 0.5236 radians.</p>
+
+    <h2>Function Guide: What Each Button Does</h2>
+    <p>The table below explains every scientific button with a worked example. Angles in these examples use DEG mode unless the example says otherwise. Try each example on the calculator to see the result for yourself.</p>
+    <table class="ref-table">
+      <tr><th>Button</th><th>Meaning</th><th>Example</th><th>Result</th></tr>
+      <tr><td>sin</td><td>Sine of an angle</td><td>sin(30)</td><td>0.5</td></tr>
+      <tr><td>cos</td><td>Cosine of an angle</td><td>cos(60)</td><td>0.5</td></tr>
+      <tr><td>tan</td><td>Tangent of an angle</td><td>tan(45)</td><td>1</td></tr>
+      <tr><td>asin</td><td>Inverse sine: angle whose sine is the value</td><td>asin(0.5)</td><td>30 (degrees)</td></tr>
+      <tr><td>acos</td><td>Inverse cosine: angle whose cosine is the value</td><td>acos(0.5)</td><td>60 (degrees)</td></tr>
+      <tr><td>atan</td><td>Inverse tangent: angle whose tangent is the value</td><td>atan(1)</td><td>45 (degrees)</td></tr>
+      <tr><td>log</td><td>Logarithm base 10</td><td>log(1000)</td><td>3</td></tr>
+      <tr><td>ln</td><td>Natural logarithm base e</td><td>ln(e)</td><td>1</td></tr>
+      <tr><td>√ (sqrt)</td><td>Square root</td><td>sqrt(144)</td><td>12</td></tr>
+      <tr><td>∛ (cbrt)</td><td>Cube root, also works for negatives</td><td>cbrt(-8)</td><td>-2</td></tr>
+      <tr><td>x²</td><td>Square of a number</td><td>5^2</td><td>25</td></tr>
+      <tr><td>x^y</td><td>Power: x raised to y</td><td>2^10</td><td>1024</td></tr>
+      <tr><td>10^x</td><td>Ten raised to a power</td><td>10^3</td><td>1000</td></tr>
+      <tr><td>e^x</td><td>e raised to a power</td><td>e^0</td><td>1</td></tr>
+      <tr><td>x!</td><td>Factorial</td><td>6!</td><td>720</td></tr>
+      <tr><td>π</td><td>Pi constant, about 3.14159265</td><td>2π</td><td>about 6.28318531</td></tr>
+      <tr><td>e</td><td>Euler number, about 2.71828183</td><td>e^1</td><td>about 2.71828183</td></tr>
+      <tr><td>|x| (abs)</td><td>Absolute value, distance from zero</td><td>abs(-7)</td><td>7</td></tr>
+      <tr><td>%</td><td>Percent: divide by 100</td><td>25%</td><td>0.25</td></tr>
+    </table>
+
+    <h2>Order of Operations (BODMAS / PEMDAS)</h2>
+    <p>When an expression has several operations, they are not all done from left to right. The order is: <strong>brackets</strong> first, then <strong>powers and roots</strong> (orders), then <strong>division and multiplication</strong> from left to right, and finally <strong>addition and subtraction</strong> from left to right. In Pakistan this is often taught as BODMAS, and in some books as PEMDAS. Both names describe the same order.</p>
+    <div class="formula">2 + 3 × 4 = 2 + 12 = 14 (multiplication before addition)</div>
+    <div class="formula">(2 + 3) × 4 = 5 × 4 = 20 (brackets first)</div>
+    <div class="formula">10 − 2^3 = 10 − 8 = 2 (power before subtraction)</div>
+    <div class="formula">18 ÷ 3 × 2 = 6 × 2 = 12 (division and multiplication left to right)</div>
+    <p>Powers group from the right: <strong>2^3^2 = 2^(3^2) = 2^9 = 512</strong>, not (2^3)^2. A minus sign in front of a power is applied after the power, so <strong>−3^2 = −9</strong>, while brackets change the meaning: <strong>(−3)^2 = 9</strong>. Factorial and percent attach to the value just before them, so 3! + 1 = 7 and 200 × 10% = 20. Writing clear brackets is the safest way to make a long expression mean exactly what you intend.</p>
+
+    <h2>Worked Examples</h2>
+    <p><strong>Example 1: Hypotenuse.</strong> A right triangle has sides 3 and 4. The hypotenuse is sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = <strong>5</strong>. Type the whole expression in one line and the brackets keep the order correct.</p>
+    <p><strong>Example 2: Height of a building.</strong> Standing 20 metres from a building, the angle of elevation to the top is 35 degrees. The height above eye level is 20 × tan(35). In DEG mode tan(35) is about 0.7002, so the height is about <strong>14.0 metres</strong>. Add eye height separately if the question asks for the full building height.</p>
+    <p><strong>Example 3: Logarithm.</strong> log(100) = <strong>2</strong> because 10^2 = 100. In the same way log(1000) = 3 and log(10) = 1. The 10^x button does the reverse: 10^2 = 100.</p>
+    <p><strong>Example 4: Combinations.</strong> The number of ways to arrange 5 different books on a shelf is 5! = 5 × 4 × 3 × 2 × 1 = <strong>120</strong>. Factorial grows very fast, which is why this calculator stops at 170! and shows a message for larger values instead of an unusable huge number.</p>
+    <p><strong>Example 5: Circle area.</strong> A circle with radius 7 cm has area π × 7^2 = π × 49, which is about <strong>153.94 square centimetres</strong>. Using the π button keeps more accuracy than typing 3.14.</p>
+
+    <h2>Common Mistakes to Avoid</h2>
+    <ul>
+      <li><strong>DEG/RAD mix-up:</strong> sin(90) is 1 in degrees but about 0.894 in radians. Check the mode button before every trigonometry question.</li>
+      <li><strong>Missing brackets:</strong> sqrt(9+16) is 5, but sqrt(9)+16 is 19. Close every bracket you open, and put brackets around the full value inside a function.</li>
+      <li><strong>Log vs ln:</strong> log is base 10 and ln is base e. log(100) is 2, but ln(100) is about 4.6052. Using the wrong one is a common exam mistake.</li>
+      <li><strong>Negative squares:</strong> −3^2 is −9, while (−3)^2 is 9. The brackets decide whether the minus sign is squared.</li>
+      <li><strong>Impossible values:</strong> division by zero, sqrt of a negative number, log of zero and asin(2) have no real answer. The calculator shows a clear message for these instead of a wrong number.</li>
+      <li><strong>Tan at 90 degrees:</strong> tan(90) in DEG mode is undefined because the tangent grows without limit near a right angle, so the calculator reports an error rather than a huge misleading value.</li>
+      <li><strong>Rounding too early:</strong> keep full values through the middle steps and round only the final answer, as your teacher or exam board requires. This calculator trims tiny floating point noise, so 0.1 + 0.2 correctly shows 0.3.</li>
+    </ul>
+    <p>Students who also need grade calculations can use the <a href="gpa-cgpa-calculator.html">GPA CGPA Calculator</a>, and health related division and square calculations are covered by the <a href="bmi-calculator.html">BMI Calculator</a>. For Zakat on savings and gold, see the <a href="zakat-calculator.html">Zakat Calculator</a>. All tools are listed on the <a href="index.html">MaazCalc home page</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><h3>What is the difference between DEG and RAD mode?</h3><p>DEG mode measures angles in degrees, where a full circle is 360 degrees, so sin(90) equals 1. RAD mode measures angles in radians, where a full circle is 2 pi radians, so sin(pi/2) equals 1. School and college trigonometry in Pakistan usually uses degrees, while calculus and many physics formulas use radians. Always check the mode shown on the DEG/RAD button before you press equals.</p></div>
+    <div class="faq-item"><h3>How do I calculate sin, cos and tan on this calculator?</h3><p>Choose DEG or RAD first, then press sin, cos or tan, type the angle, close the bracket and press equals. For example, in DEG mode sin(30) gives 0.5, cos(60) gives 0.5 and tan(45) gives 1. You can also type the whole expression with your keyboard, such as 3sin(30), and press Enter.</p></div>
+    <div class="faq-item"><h3>What is the difference between log and ln?</h3><p>Log means logarithm base 10, so log(100) equals 2 because 10 to the power 2 is 100. Ln means natural logarithm base e, so ln(e) equals 1. Use log for pH, decibels and powers of ten, and ln for growth, decay and calculus problems. The number inside log or ln must be greater than zero.</p></div>
+    <div class="faq-item"><h3>Why does -3^2 give -9 and not 9?</h3><p>The power is calculated before the minus sign is applied, so -3^2 means -(3^2), which is -9. If you want the square of negative three, write it with brackets as (-3)^2, which gives 9. This follows the standard order of operations used in mathematics textbooks and on most scientific calculators.</p></div>
+    <div class="faq-item"><h3>What does the factorial button x! do?</h3><p>Factorial multiplies a whole number by every smaller whole number down to 1. For example, 5! equals 5 x 4 x 3 x 2 x 1, which is 120, and 0! is defined as 1. This calculator accepts whole numbers from 0 to 170. Larger values are too big to show, and decimals or negative numbers give a clear error message.</p></div>
+    <div class="faq-item"><h3>How does the percent button work here?</h3><p>Percent is a postfix button that divides the number before it by 100, so 10% equals 0.1 and 25% equals 0.25. It also works inside a longer expression: 200 x 10% equals 20. For percentage increase, decrease and marks percentage problems, the MaazCalc Percentage Calculator and Marks Percentage Calculator are easier to use.</p></div>
+    <div class="faq-item"><h3>Can I type with my keyboard instead of the keypad?</h3><p>Yes. Click or tap the display and type numbers, brackets and operators such as + - * / ^ directly. Press Enter for equals and Escape to clear everything. You can also type function names such as sin(30), sqrt(2) and log(100), and use pi for the pi constant. Implicit multiplication such as 2pi and 2(3+4) is supported.</p></div>
+    <div class="faq-item"><h3>Why do I get an error message instead of a result?</h3><p>Some calculations have no real-number answer, so the calculator explains the problem instead of showing a confusing value. Division by zero, the square root of a negative number, log of zero or a negative number, and asin or acos of a number outside -1 to 1 are all undefined. Check the message, fix the expression and try again.</p></div>
+  </div>
+</section>
+
+<section class="seo"><div class="card"><h2>Important note</h2><p>This calculator is for study and general use. Results are rounded for display, and exam answers should follow the rounding and method required by your teacher or exam board. Always check DEG or RAD mode before trigonometry.</p></div></section>
+
+<section class="seo">
+  <div class="card">
+    <h2>Explore Other Free Calculators</h2>
+    <div class="links-grid">
+      <a href="index.html">🏠 All Calculators</a>
+      <a href="percentage-calculator.html">📊 Percentage Calculator</a>
+      <a href="marks-percentage-calculator.html">📝 Marks Percentage</a>
+      <a href="gpa-cgpa-calculator.html">🎓 GPA CGPA Calculator</a>
+      <a href="bmi-calculator.html">🧮 BMI Calculator</a>
+      <a href="zakat-calculator.html">☪️ Zakat Calculator</a>
+      <a href="mdcat-aggregate-calculator.html">🩺 MDCAT Aggregate Calculator</a>
+      <a href="ecat-aggregate-calculator.html">⚙️ ECAT Aggregate Calculator</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
+</footer>
+
+<script>
+  var angleMode = 'DEG';
+  function calcError(message){ var e = new Error(message); e.isCalcError = true; return e; }
+  function checkFinite(value){
+    if(typeof value !== 'number' || isNaN(value)) throw calcError('That calculation has no real-number answer. Please check the expression.');
+    if(!isFinite(value)) throw calcError('Result too large. Please use smaller numbers.');
+    return value;
+  }
+  function tokenizeScientific(input){
+    var text = String(input).replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/–/g,'-');
+    var tokens = [], i = 0;
+    while(i < text.length){
+      var ch = text[i];
+      if(ch === ' ' || ch === '\t'){ i++; continue; }
+      if(/[0-9.]/.test(ch)){
+        var numMatch = /^[0-9]*\.?[0-9]+([eE][+-]?[0-9]+)?|^[0-9]+\.?([eE][+-]?[0-9]+)?/.exec(text.slice(i));
+        if(!numMatch) throw calcError('Please check the numbers in your expression.');
+        tokens.push({type:'number', value:parseFloat(numMatch[0])});
+        i += numMatch[0].length; continue;
+      }
+      if(ch === 'π'){ tokens.push({type:'constant', value:Math.PI}); i++; continue; }
+      if(/[a-zA-Z]/.test(ch)){
+        var wordMatch = /^[a-zA-Z]+/.exec(text.slice(i));
+        var word = wordMatch[0].toLowerCase();
+        if(word === 'pi'){ tokens.push({type:'constant', value:Math.PI}); }
+        else if(word === 'e'){ tokens.push({type:'constant', value:Math.E}); }
+        else if(['sin','cos','tan','asin','acos','atan','log','ln','sqrt','cbrt','abs'].indexOf(word) !== -1){
+          tokens.push({type:'function', value:word});
+        } else {
+          throw calcError('Unknown name "' + wordMatch[0] + '". Use sin, cos, tan, log, ln, sqrt, pi or e.');
+        }
+        i += wordMatch[0].length; continue;
+      }
+      if('+-*/^!%()'.indexOf(ch) !== -1){ tokens.push({type:ch}); i++; continue; }
+      throw calcError('Unexpected character "' + ch + '". Please check the expression.');
+    }
+    return tokens;
+  }
+  function factorialValue(n){
+    if(!Number.isInteger(n) || n < 0) throw calcError('Factorial needs a whole number that is 0 or more, such as 5!.');
+    if(n > 170) throw calcError('Factorial is too large. The largest allowed value is 170!.');
+    var result = 1;
+    for(var i = 2; i <= n; i++) result *= i;
+    return checkFinite(result);
+  }
+  function applyFunction(name, x, mode){
+    var deg = (mode === 'DEG');
+    var toRad = function(a){ return deg ? a * Math.PI / 180 : a; };
+    var fromRad = function(a){ return deg ? a * 180 / Math.PI : a; };
+    var result;
+    if(name === 'sin') result = Math.sin(toRad(x));
+    else if(name === 'cos') result = Math.cos(toRad(x));
+    else if(name === 'tan'){
+      var reduced = deg ? ((x % 180) + 180) % 180 : ((x % Math.PI) + Math.PI) % Math.PI;
+      var singular = deg ? 90 : Math.PI / 2;
+      if(Math.abs(reduced - singular) < 1e-10) throw calcError('tan is undefined at ' + (deg ? '90 degrees' : 'pi/2 radians') + '. Please use a different angle.');
+      result = Math.tan(toRad(x));
+    }
+    else if(name === 'asin' || name === 'acos'){
+      if(x < -1 || x > 1) throw calcError(name + ' only works for values from -1 to 1.');
+      result = fromRad(name === 'asin' ? Math.asin(x) : Math.acos(x));
+    }
+    else if(name === 'atan') result = fromRad(Math.atan(x));
+    else if(name === 'log'){
+      if(x <= 0) throw calcError('log only works for numbers greater than 0.');
+      result = Math.log10(x);
+    }
+    else if(name === 'ln'){
+      if(x <= 0) throw calcError('ln only works for numbers greater than 0.');
+      result = Math.log(x);
+    }
+    else if(name === 'sqrt'){
+      if(x < 0) throw calcError('Square root of a negative number has no real answer.');
+      result = Math.sqrt(x);
+    }
+    else if(name === 'cbrt') result = Math.cbrt(x);
+    else if(name === 'abs') result = Math.abs(x);
+    else throw calcError('Unknown function "' + name + '".');
+    return checkFinite(result);
+  }
+  function evaluateScientific(input, mode){
+    if(input === null || input === undefined || String(input).trim() === '')
+      throw calcError('Please enter an expression first, for example 2+3×4.');
+    var tokens = tokenizeScientific(input);
+    if(tokens.length === 0) throw calcError('Please enter an expression first, for example 2+3×4.');
+    var pos = 0;
+    function peek(){ return tokens[pos]; }
+    function next(){ return tokens[pos++]; }
+    function startsPrimary(t){
+      return t && (t.type === 'number' || t.type === 'constant' || t.type === 'function' || t.type === '(');
+    }
+    function parseExpression(){
+      var value = parseTerm();
+      while(peek() && (peek().type === '+' || peek().type === '-')){
+        var op = next().type, rhs = parseTerm();
+        value = checkFinite(op === '+' ? value + rhs : value - rhs);
+      }
+      return value;
+    }
+    function parseTerm(){
+      var value = parseUnary();
+      while(peek()){
+        var t = peek();
+        if(t.type === '*' || t.type === '/'){
+          next();
+          var rhs = parseUnary();
+          if(t.type === '/'){
+            if(rhs === 0) throw calcError('Division by zero is not possible. Please change the divisor.');
+            value = checkFinite(value / rhs);
+          } else value = checkFinite(value * rhs);
+        } else if(startsPrimary(t)){
+          value = checkFinite(value * parseUnary());
+        } else break;
+      }
+      return value;
+    }
+    function parseUnary(){
+      if(peek() && peek().type === '-'){ next(); return checkFinite(-parseUnary()); }
+      if(peek() && peek().type === '+'){ next(); return parseUnary(); }
+      return parsePower();
+    }
+    function parsePower(){
+      var base = parsePostfix();
+      if(peek() && peek().type === '^'){
+        next();
+        var exponent = parseUnary();
+        if(base === 0 && exponent < 0) throw calcError('Zero cannot be raised to a negative power.');
+        if(base < 0 && !Number.isInteger(exponent)) throw calcError('A negative number with a fractional power has no real answer.');
+        return checkFinite(Math.pow(base, exponent));
+      }
+      return base;
+    }
+    function parsePostfix(){
+      var value = parsePrimary();
+      while(peek() && (peek().type === '!' || peek().type === '%')){
+        var op = next().type;
+        value = (op === '!') ? factorialValue(value) : checkFinite(value / 100);
+      }
+      return value;
+    }
+    function parsePrimary(){
+      var t = next();
+      if(!t) throw calcError('The expression is incomplete. Please check the end of the expression.');
+      if(t.type === 'number' || t.type === 'constant') return checkFinite(t.value);
+      if(t.type === 'function'){
+        if(!peek() || peek().type !== '(') throw calcError('Please write ' + t.value + ' with brackets, for example ' + t.value + '(30).');
+        next();
+        var arg = parseExpression();
+        if(!peek() || peek().type !== ')') throw calcError('Missing closing bracket ). Please check the brackets.');
+        next();
+        return applyFunction(t.value, arg, mode || 'DEG');
+      }
+      if(t.type === '('){
+        var inner = parseExpression();
+        if(!peek() || peek().type !== ')') throw calcError('Missing closing bracket ). Please check the brackets.');
+        next();
+        return inner;
+      }
+      throw calcError('Please check the expression near "' + t.type + '".');
+    }
+    var result = parseExpression();
+    if(pos < tokens.length) throw calcError('Please check the expression. There is an extra "' + tokens[pos].type + '" that does not fit.');
+    return checkFinite(result);
+  }
+  function formatScientific(value){
+    checkFinite(value);
+    if(value === 0) return '0';
+    var abs = Math.abs(value);
+    if(abs >= 1e12 || abs < 1e-9){
+      var parts = value.toExponential(10).split('e');
+      var mantissa = String(parseFloat(parts[0]));
+      return mantissa + 'e' + (parseInt(parts[1], 10) >= 0 ? '+' : '') + parseInt(parts[1], 10);
+    }
+    return String(parseFloat(value.toPrecision(12)));
+  }
+  function pressKey(text){
+    var display = document.getElementById('display');
+    display.value += text;
+    display.focus();
+  }
+  function backspaceKey(){
+    var display = document.getElementById('display');
+    display.value = display.value.slice(0, -1);
+    display.focus();
+  }
+  function toggleMode(){
+    angleMode = (angleMode === 'DEG') ? 'RAD' : 'DEG';
+    document.getElementById('modeBtn').textContent = angleMode;
+    document.getElementById('modeNote').textContent = angleMode === 'DEG'
+      ? 'Angles in degrees. Tap DEG/RAD to switch.'
+      : 'Angles in radians. Tap DEG/RAD to switch.';
+  }
+  function calculateScientific(){
+    var display = document.getElementById('display');
+    var resultBox = document.getElementById('sciResult');
+    var expression = display.value;
+    try{
+      var value = evaluateScientific(expression, angleMode);
+      var formatted = formatScientific(value);
+      resultBox.innerHTML = '<span class="result-main">' + formatted + '</span>' +
+        '<div class="result-meta">' + expression.replace(/</g,'&lt;') + ' = <b>' + formatted + '</b> (' + angleMode + ' mode)</div>';
+      display.value = formatted;
+    }catch(err){
+      resultBox.innerHTML = '<div class="result-meta">' + (err && err.message ? err.message : 'Please check the expression and try again.') + '</div>';
+    }
+    resultBox.classList.add('show');
+  }
+  function clearCalculator(){
+    document.getElementById('display').value = '';
+    document.getElementById('sciResult').classList.remove('show');
+    document.getElementById('display').focus();
+  }
+  if(typeof document !== 'undefined'){
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('display').addEventListener('keydown', function(event){
+      if(event.key === 'Enter'){ event.preventDefault(); calculateScientific(); }
+      else if(event.key === 'Escape'){ event.preventDefault(); clearCalculator(); }
+    });
+  }
+</script>
+
+</body>
+</html>

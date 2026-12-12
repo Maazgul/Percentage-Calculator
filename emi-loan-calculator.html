@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO title and description -->
+  <title>EMI / Loan Calculator Pakistan – Monthly Installment in PKR | MaazCalc</title>
+  <meta name="description" content="Free EMI loan calculator for Pakistan in PKR. Find monthly installment, total interest and total payable on reducing balance, with a year-by-year breakdown.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/emi-loan-calculator.html">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="EMI / Loan Calculator Pakistan – Monthly Installment in PKR">
+  <meta property="og:description" content="Free EMI loan calculator for Pakistan in PKR. Find monthly installment, total interest and total payable on reducing balance, with a year-by-year breakdown.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/emi-loan-calculator.html">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Google Tag Manager / Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MaazCalc EMI Loan Calculator Pakistan",
+  "url": "https://maazgul.github.io/Percentage-Calculator/emi-loan-calculator.html",
+  "description": "Free online EMI loan calculator for Pakistan to calculate monthly installment, total interest and total payable in PKR on the reducing-balance method.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Maaz Gul"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is EMI and how is it calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EMI means Equated Monthly Installment. It is the fixed amount you pay every month for a loan. This calculator uses the reducing-balance method: each month, interest is charged only on the balance still remaining, and the rest of your installment reduces the loan amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the monthly installment on a Rs1,000,000 loan at 12% for 5 years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At an illustrative 12% annual reducing-balance rate over 60 months, the monthly EMI is about Rs22,244. Total interest is about Rs334,667 and the total payable is about Rs1,334,667. Your bank's actual rate and fees may be different."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between flat rate and reducing balance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With a flat rate, interest is charged on the full original loan amount for the whole period, even after you have repaid much of it. With reducing balance, interest is charged only on what you still owe. A flat rate that looks lower can cost more, so always compare the total payable, not only the quoted rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a longer loan tenure reduce the total cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A longer tenure reduces the monthly installment, but you pay interest for more months, so the total interest usually increases. For example, Rs1,000,000 at an illustrative 12% costs about Rs195,715 in interest over 3 years, but about Rs721,651 over 10 years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I reduce interest by paying extra every month?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if your loan terms allow extra payments without a heavy penalty. Paying extra reduces the remaining balance faster, so less interest is charged later. Ask your bank about prepayment charges and whether the extra amount reduces the tenure or the installment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What extra charges should I add to the EMI result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add processing fees, documentation charges, insurance, valuation fees and any taxes that apply to your loan. This calculator has an optional fee field so you can include a one-time fee in the total cost. Always read the bank's sanction letter for the full list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this calculator suitable for car loans and home loans in Pakistan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the same reducing-balance formula is used for many car, home and personal loans. Enter the financed amount, the annual rate from your offer letter and the tenure. The rates in our examples are illustrative only and are not current bank rates."
+      }
+    }
+  ]
+}
+  </script>
+<style>
+    :root{
+      --primary:#4f46e5; --primary-dark:#4338ca; --primary-light:#eef2ff;
+      --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b;
+      --border:#e2e8f0; --success:#059669; --danger:#dc2626;
+      --shadow:0 14px 40px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    button,input{font:inherit;}
+    a{color:var(--primary);text-decoration:none;}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:24px 18px 80px;}
+    .nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;}
+    .logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;}
+    .nav-tag{font-size:13px;opacity:.9;}
+    .hero{max-width:900px;margin:50px auto 0;text-align:center;}
+    .hero h1{font-size:clamp(28px,5vw,48px);margin-bottom:12px;letter-spacing:-1px;}
+    .hero p{max-width:680px;margin:0 auto;color:#e9e7ff;font-size:17px;}
+
+    /* Layout */
+    .container{max-width:900px;margin:-40px auto 40px;padding:0 16px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px;}
+
+    /* Calculator */
+    .calc-title{font-size:24px;margin-bottom:8px;}
+    .calc-desc{color:var(--muted);margin-bottom:24px;font-size:15px;}
+
+    .field { margin-bottom: 18px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+    
+    input[type="number"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size: 16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    input:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    input::placeholder{color:#94a3b8;}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+    .btn{border:0;border-radius:11px;padding:14px 18px;cursor:pointer;font-weight:800;transition:background .15s;font-size: 16px;}
+    .btn-primary{background:var(--primary);color:#fff;flex:1;}
+    .btn-primary:hover{background:var(--primary-dark);}
+    .btn-secondary{background:#eef2f7;color:#334155;}
+    .btn-secondary:hover{background:#e2e8f0;}
+
+    .result{
+      margin-top:22px;padding:22px;border-radius:14px;
+      background:var(--primary-light);border:1px solid #c7d2fe;
+      border-left:4px solid var(--primary);display:none;
+    }
+    .result.show{display:block;}
+    .result-main{font-size:26px;font-weight:800;color:#3730a3;display:block;margin-bottom:8px;}
+    .result-meta{color:var(--muted);font-size:15px;line-height:1.8;}
+    .result-meta b{color:var(--text);}
+
+    /* SEO content */
+    .seo{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .seo h2{font-size:22px;margin:22px 0 10px;}
+    .seo h2:first-child{margin-top:0;}
+    .seo p{margin-bottom:12px;color:#334155;}
+    .formula{
+      background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;
+      padding:12px;font-weight:700;margin:12px 0;color:#1e293b;
+      font-family:ui-monospace,monospace;
+    }
+    
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .faq-item{padding:16px 0;border-bottom:1px solid var(--border);}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{font-size:17px;margin-bottom:6px;}
+    .faq-item p{color:var(--muted);font-size:15px;}
+
+    /* Links grid */
+    .links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+    .links-grid a{
+      padding:11px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;
+      text-align:center;font-weight:600;font-size:14px;color:var(--primary);
+    }
+    .links-grid a:hover{background:var(--primary-light);}
+
+    /* Footer */
+    .footer{
+      text-align:center;color:var(--muted);font-size:13px;
+      padding:20px 16px 40px;max-width:900px;margin:0 auto;
+    }
+    .footer a{margin:0 2px;}
+    .footer .sep{color:#cbd5e1;}
+
+    @media(max-width:650px){
+      .card{padding:20px;}
+      .actions .btn{width:100%;}
+      .links-grid{grid-template-columns:1fr;}
+    }
+  
+    /* Page-specific: selects, two-column fields and data tables */
+    button,input,select{font:inherit;}
+    select{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size:16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    select:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    .table-wrap{overflow-x:auto;margin:12px 0;}
+    .data-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;}
+    .data-table th,.data-table td{border:1px solid var(--border);padding:8px;text-align:left;}
+    .data-table th{background:var(--primary-light);}
+    .result .table-wrap{margin-top:14px;}
+    .seo ul,.seo ol{margin:0 0 12px 20px;color:#334155;}
+    .seo li{margin-bottom:6px;}
+    @media(max-width:650px){ .row{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <div class="brand"><div class="logo">🏦</div><span>MaazCalc</span></div>
+    <div class="nav-tag">EMI / Loan Calculator Pakistan</div>
+  </nav>
+  <div class="hero">
+    <h1>EMI / Loan Calculator Pakistan</h1>
+    <p>Calculate your monthly loan installment in PKR on the reducing-balance method. See total interest, total payable and a year-by-year repayment breakdown before you sign with a bank.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2 class="calc-title">Calculate Your Monthly Installment (EMI)</h2>
+    <p class="calc-desc">Enter the loan amount, the annual interest rate from your offer letter, and the tenure. Add an optional one-time fee if your bank charges one.</p>
+
+    <div class="field">
+      <label for="loanAmount">Loan Amount (PKR)</label>
+      <input id="loanAmount" type="number" step="any" min="0" placeholder="e.g. 1000000">
+    </div>
+
+    <div class="field">
+      <label for="annualRate">Annual Interest Rate (%)</label>
+      <input id="annualRate" type="number" step="any" min="0" max="100" placeholder="e.g. 12">
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="tenureYears">Tenure (Years)</label>
+        <input id="tenureYears" type="number" step="1" min="0" max="50" placeholder="e.g. 5">
+      </div>
+      <div class="field">
+        <label for="tenureMonths">Extra Months</label>
+        <input id="tenureMonths" type="number" step="1" min="0" max="11" placeholder="e.g. 0">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="processingFee">Processing / Other One-Time Fee (PKR, optional)</label>
+      <input id="processingFee" type="number" step="any" min="0" placeholder="e.g. 10000">
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="calcEmi()">Calculate EMI</button>
+      <button class="btn btn-secondary" onclick="clearCalculator()">Clear</button>
+    </div>
+
+    <div id="emiResult" class="result"></div>
+  </section>
+</main>
+
+<section class="seo">
+  <div class="card">
+    <h2>Free EMI Loan Calculator for Pakistan (PKR)</h2>
+    <p>MaazCalc provides a free online <strong>EMI / Loan Calculator</strong> for people in Pakistan who are planning a car loan, home loan, personal loan or any other installment plan. EMI stands for <strong>Equated Monthly Installment</strong> — the fixed amount you pay to the bank every month until the loan finishes. Before you visit a bank branch in Karachi, Lahore, Islamabad or any other city, you can use this tool to estimate the monthly installment and, more importantly, the <strong>total cost</strong> of borrowing. Many borrowers only ask, “What is my monthly installment?” A better question is, “How much will I pay in total, including interest and fees?” This calculator answers both.</p>
+    <p>The calculator uses the <strong>reducing-balance method</strong>, which is the method used for most bank loans. Every month, interest is calculated on the balance you still owe. In the early months, a bigger part of your installment goes towards interest. As the balance falls, the interest part becomes smaller and more of each installment repays the actual loan amount, which is called the principal.</p>
+
+    <h2>How to Use This EMI Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong> in rupees. For a car or home, enter only the financed amount, not the full price. If a car costs Rs3,000,000 and you pay Rs1,000,000 as down payment, enter Rs2,000,000.</li>
+      <li>Enter the <strong>annual interest rate</strong> from your offer or sanction letter. If the rate is linked to a benchmark such as KIBOR plus a spread, enter the total annual rate you expect to pay.</li>
+      <li>Enter the <strong>tenure</strong> in years and any extra months. For example, a loan of 4 years and 6 months is 4 in the years box and 6 in the months box.</li>
+      <li>Add an optional <strong>one-time fee</strong>, such as a processing fee, so the total cost includes it.</li>
+      <li>Press <strong>Calculate EMI</strong> to see the monthly installment, total interest, total payable and a year-by-year breakdown table.</li>
+    </ol>
+
+    <h2>EMI Formula (Reducing Balance)</h2>
+    <p>The standard reducing-balance formula is:</p>
+    <div class="formula">EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)</div>
+    <p>Here <strong>P</strong> is the loan amount, <strong>r</strong> is the monthly interest rate (annual rate ÷ 1200), and <strong>n</strong> is the total number of monthly installments. If the interest rate is 0%, the formula is simpler: EMI = P ÷ n. For example, an interest-free loan of Rs500,000 repaid in 10 months has an EMI of Rs50,000. If you want to check a percentage increase or decrease in your installment when rates change, our <a href="percentage-calculator.html">Percentage Calculator</a> can help.</p>
+
+    <h2>Worked Example: Rs1,000,000 Loan at 12% for 5 Years</h2>
+    <p>Suppose you borrow <strong>Rs1,000,000</strong> at an illustrative annual rate of <strong>12%</strong> for <strong>5 years (60 months)</strong>. The monthly rate is 12 ÷ 1200 = 0.01. Using the formula, the EMI is about <strong>Rs22,244.45 per month</strong>. Over 60 months you pay about Rs1,334,667 in total, of which about <strong>Rs334,667 is interest</strong>. This rate is only an example for learning; it is not a current bank rate.</p>
+    <p>The table below shows how the balance falls year by year. Notice that interest is highest in year 1 (about Rs111,643) and lowest in year 5 (about Rs16,570), while the principal repaid each year keeps rising.</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Year</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Principal paid</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Interest paid</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Remaining balance</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">1</td><td style="border:1px solid #e2e8f0;padding:8px">Rs155,290</td><td style="border:1px solid #e2e8f0;padding:8px">Rs111,643</td><td style="border:1px solid #e2e8f0;padding:8px">Rs844,710</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">2</td><td style="border:1px solid #e2e8f0;padding:8px">Rs174,985</td><td style="border:1px solid #e2e8f0;padding:8px">Rs91,948</td><td style="border:1px solid #e2e8f0;padding:8px">Rs669,725</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">3</td><td style="border:1px solid #e2e8f0;padding:8px">Rs197,177</td><td style="border:1px solid #e2e8f0;padding:8px">Rs69,756</td><td style="border:1px solid #e2e8f0;padding:8px">Rs472,547</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">4</td><td style="border:1px solid #e2e8f0;padding:8px">Rs222,184</td><td style="border:1px solid #e2e8f0;padding:8px">Rs44,749</td><td style="border:1px solid #e2e8f0;padding:8px">Rs250,363</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">5</td><td style="border:1px solid #e2e8f0;padding:8px">Rs250,363</td><td style="border:1px solid #e2e8f0;padding:8px">Rs16,570</td><td style="border:1px solid #e2e8f0;padding:8px">Rs0</td></tr>
+      </table></div>
+    <h2>Reducing Balance vs Flat Rate: Read Carefully</h2>
+    <p>Some installment offers, especially for electronics, bikes and informal financing, quote a <strong>flat rate</strong>. With a flat rate, interest is charged on the full original amount for the entire period, even though you keep repaying it. This makes a flat rate look cheaper than it really is.</p>
+    <p>Compare two offers on Rs1,000,000 for 5 years. A flat rate of 7% per year means interest of Rs1,000,000 × 7% × 5 = <strong>Rs350,000</strong>, and a monthly payment of Rs1,350,000 ÷ 60 = <strong>Rs22,500</strong>. A reducing-balance rate of 12% gives an EMI of about Rs22,244 and total interest of about Rs334,667. So the “7%” flat offer actually costs more than the “12%” reducing-balance loan. At the same 10% number, the difference is even clearer: flat interest is Rs500,000, while reducing-balance interest is about Rs274,823. Always compare the <strong>total payable</strong> and ask which method is being used.</p>
+
+    <h2>Car Loan Example (Illustrative)</h2>
+    <p>Imagine you finance <strong>Rs2,000,000</strong> for a car over <strong>5 years</strong> at an illustrative <strong>18%</strong> annual reducing-balance rate. The EMI is about <strong>Rs50,787 per month</strong>. Total interest comes to about Rs1,047,211, so the total payable is about Rs3,047,211. In other words, the interest alone is more than half of the amount financed. Car loans may also include insurance and tracker charges, so add those separately or in the fee field. This example uses an illustrative rate only; check current offers directly with banks.</p>
+
+    <h2>Home Loan Example (Illustrative)</h2>
+    <p>For a home loan of <strong>Rs5,000,000</strong> at an illustrative <strong>14%</strong> annual rate, tenure makes a very big difference. Over <strong>20 years</strong>, the EMI is about Rs62,176, but total interest is about Rs9,922,250 — almost double the loan amount. Over <strong>10 years</strong>, the EMI rises to about Rs77,633 (about Rs15,457 more per month), but total interest falls to about Rs4,315,986. Choosing the shorter tenure saves about Rs5,606,264 in interest in this example. This is why you should never choose tenure only by looking at the monthly installment.</p>
+
+    <h2>How Rate and Tenure Change Your EMI</h2>
+    <p>The table below shows the approximate monthly EMI for a Rs1,000,000 loan at different illustrative rates and tenures. Read across to see the effect of a longer tenure, and read down to see the effect of a higher rate.</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Annual rate (illustrative)</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">3 years (36 months)</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">5 years (60 months)</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">10 years (120 months)</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">10%</td><td style="border:1px solid #e2e8f0;padding:8px">Rs32,267</td><td style="border:1px solid #e2e8f0;padding:8px">Rs21,247</td><td style="border:1px solid #e2e8f0;padding:8px">Rs13,215</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">12%</td><td style="border:1px solid #e2e8f0;padding:8px">Rs33,214</td><td style="border:1px solid #e2e8f0;padding:8px">Rs22,244</td><td style="border:1px solid #e2e8f0;padding:8px">Rs14,347</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">15%</td><td style="border:1px solid #e2e8f0;padding:8px">Rs34,665</td><td style="border:1px solid #e2e8f0;padding:8px">Rs23,790</td><td style="border:1px solid #e2e8f0;padding:8px">Rs16,133</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">18%</td><td style="border:1px solid #e2e8f0;padding:8px">Rs36,152</td><td style="border:1px solid #e2e8f0;padding:8px">Rs25,393</td><td style="border:1px solid #e2e8f0;padding:8px">Rs18,019</td></tr>
+      </table></div>
+    <p>For example, at 12% the EMI falls from about Rs33,214 over 3 years to about Rs14,347 over 10 years. But total interest rises from about Rs195,715 to about Rs721,651. A smaller installment is not the same as a cheaper loan. If you are comparing a loan with paying cash at a discount, our <a href="discount-calculator.html">Discount Calculator</a> shows the cash saving, and the <a href="profit-loss-calculator.html">Profit and Loss Calculator</a> helps if the loan is for a business.</p>
+
+    <h2>Prepayment: Paying Extra Can Save a Lot</h2>
+    <p>If your loan allows extra payments, paying a little more each month reduces the balance faster and cuts future interest. In the Rs1,000,000 at 12% for 5 years example, paying an extra Rs5,000 every month (about Rs27,244 in total) finishes the loan in about 46 months instead of 60, and reduces total interest from about Rs334,667 to about Rs252,275 — a saving of about Rs82,392. Before prepaying, ask the bank about early-settlement or prepayment charges, and confirm that the extra amount is applied to principal. Some loans charge a penalty that can reduce the benefit.</p>
+
+    <h2>Fees, Insurance and Other Charges</h2>
+    <p>The EMI is not the only cost of a loan. Banks may charge a processing fee, documentation charges, property valuation fees for home loans, and insurance premiums. For example, a 1% processing fee on Rs1,000,000 is Rs10,000, paid at the start. If insurance of, say, Rs30,000 per year is added for 5 years, that is another Rs150,000. Use the optional fee field for one-time charges, and add yearly charges separately. Also check whether your rate is fixed or floating: with a floating rate, your EMI or tenure can change when the benchmark rate changes. For salary planning, you can check your take-home pay with the <a href="salary-tax-calculator.html">Salary Tax Calculator</a> before deciding how much EMI you can afford, and use the <a href="gst-calculator.html">GST Calculator</a> if taxes are added to a purchase price.</p>
+
+    <h2>Common Mistakes When Taking a Loan</h2>
+    <ul>
+      <li><strong>Comparing a flat rate with a reducing-balance rate</strong> as if they were the same. They are not; compare total payable.</li>
+      <li><strong>Choosing the longest tenure</strong> only to get a small EMI, without checking the total interest.</li>
+      <li><strong>Ignoring fees and insurance.</strong> Processing fees, valuation, tracker and insurance can add a large amount.</li>
+      <li><strong>Not checking if the rate is fixed or floating.</strong> A floating rate can increase your installment later.</li>
+      <li><strong>Borrowing the maximum the bank allows</strong> instead of what your monthly budget can safely handle after rent, bills and family expenses.</li>
+      <li><strong>Forgetting prepayment charges</strong> when planning to settle the loan early.</li>
+      <li><strong>Missing installments.</strong> Late payments can add penalties and harm your credit history, which affects future loans.</li>
+    </ul>
+    <p>A simple safety check: keep total monthly installments well within your regular monthly income, and keep some savings aside for emergencies instead of putting every rupee into a down payment. If you also save regularly, see how savings grow with our <a href="compound-interest-calculator.html">Compound Interest Calculator</a>, and remember that savings above the nisab may be zakatable — check with the <a href="zakat-calculator.html">Zakat Calculator</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>What is EMI and how is it calculated?</h3>
+      <p>EMI means Equated Monthly Installment. It is the fixed amount you pay every month for a loan. This calculator uses the reducing-balance method: each month, interest is charged only on the balance still remaining, and the rest of your installment reduces the loan amount.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the monthly installment on a Rs1,000,000 loan at 12% for 5 years?</h3>
+      <p>At an illustrative 12% annual reducing-balance rate over 60 months, the monthly EMI is about Rs22,244. Total interest is about Rs334,667 and the total payable is about Rs1,334,667. Your bank's actual rate and fees may be different.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the difference between flat rate and reducing balance?</h3>
+      <p>With a flat rate, interest is charged on the full original loan amount for the whole period, even after you have repaid much of it. With reducing balance, interest is charged only on what you still owe. A flat rate that looks lower can cost more, so always compare the total payable, not only the quoted rate.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does a longer loan tenure reduce the total cost?</h3>
+      <p>No. A longer tenure reduces the monthly installment, but you pay interest for more months, so the total interest usually increases. For example, Rs1,000,000 at an illustrative 12% costs about Rs195,715 in interest over 3 years, but about Rs721,651 over 10 years.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I reduce interest by paying extra every month?</h3>
+      <p>Yes, if your loan terms allow extra payments without a heavy penalty. Paying extra reduces the remaining balance faster, so less interest is charged later. Ask your bank about prepayment charges and whether the extra amount reduces the tenure or the installment.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What extra charges should I add to the EMI result?</h3>
+      <p>Add processing fees, documentation charges, insurance, valuation fees and any taxes that apply to your loan. This calculator has an optional fee field so you can include a one-time fee in the total cost. Always read the bank's sanction letter for the full list.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is this calculator suitable for car loans and home loans in Pakistan?</h3>
+      <p>Yes, the same reducing-balance formula is used for many car, home and personal loans. Enter the financed amount, the annual rate from your offer letter and the tenure. The rates in our examples are illustrative only and are not current bank rates.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seo"><div class="card"><h2>Important note</h2><p>This calculator gives an estimate only, based on a fixed reducing-balance rate and equal monthly installments. Your bank's repayment schedule is final. Actual rates, fees, insurance, taxes and charges vary by bank, product and your profile, and floating rates can change during the loan. Please confirm all figures in your sanction letter before signing. This page is general information, not financial advice.</p></div></section>
+<section class="seo">
+  <div class="card">
+    <h2>Explore Other Free Calculators</h2>
+    <div class="links-grid">
+      <a href="index.html">🏠 All Calculators</a>
+      <a href="percentage-calculator.html">📊 Percentage Calculator</a>
+      <a href="compound-interest-calculator.html">📈 Compound Interest Calculator</a>
+      <a href="profit-loss-calculator.html">💹 Profit & Loss Calculator</a>
+      <a href="zakat-calculator.html">☪️ Zakat Calculator</a>
+      <a href="salary-tax-calculator.html">💼 Salary Tax Calculator</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
+</footer>
+<script>
+  function computeEmi(principal, annualRate, months){
+    if(!Number.isFinite(principal) || !Number.isFinite(annualRate) || !Number.isFinite(months)) return null;
+    if(principal <= 0 || annualRate < 0 || months <= 0) return null;
+    var r = annualRate / 1200;
+    var emi;
+    if(r === 0){
+      emi = principal / months;
+    } else {
+      var factor = Math.pow(1 + r, months);
+      if(!Number.isFinite(factor)) return null;
+      emi = principal * r * factor / (factor - 1);
+    }
+    var totalPayable = emi * months;
+    var totalInterest = totalPayable - principal;
+    if(!Number.isFinite(emi) || !Number.isFinite(totalPayable) || !Number.isFinite(totalInterest)) return null;
+    return { emi: emi, totalInterest: totalInterest, totalPayable: totalPayable };
+  }
+
+  function amortisationYears(principal, annualRate, months, emi){
+    var r = annualRate / 1200;
+    var balance = principal;
+    var years = [];
+    var principalPaid = 0, interestPaid = 0;
+    for(var m = 1; m <= months; m++){
+      var interest = balance * r;
+      var principalPart = emi - interest;
+      if(m === months || principalPart > balance){ principalPart = balance; }
+      balance -= principalPart;
+      if(balance < 0) balance = 0;
+      principalPaid += principalPart;
+      interestPaid += interest;
+      if(m % 12 === 0 || m === months){
+        years.push({ year: Math.ceil(m / 12), principalPaid: principalPaid, interestPaid: interestPaid, balance: balance });
+        principalPaid = 0; interestPaid = 0;
+      }
+    }
+    return years;
+  }
+
+  function calcEmi(){
+    var principal = parseFloat(document.getElementById('loanAmount').value);
+    var annualRate = parseFloat(document.getElementById('annualRate').value);
+    var years = parseFloat(document.getElementById('tenureYears').value);
+    var extraMonths = parseFloat(document.getElementById('tenureMonths').value);
+    var feeText = document.getElementById('processingFee').value;
+    var fee = feeText === '' ? 0 : parseFloat(feeText);
+    var result = document.getElementById('emiResult');
+
+    if(!Number.isFinite(years)) years = 0;
+    if(!Number.isFinite(extraMonths)) extraMonths = 0;
+    var months = years * 12 + extraMonths;
+
+    if(!Number.isFinite(principal) || principal <= 0){
+      result.innerHTML = 'Please enter a valid loan amount greater than 0 PKR.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isFinite(annualRate) || annualRate < 0 || annualRate > 100){
+      result.innerHTML = 'Please enter a valid annual interest rate between 0% and 100%.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isInteger(years) || !Number.isInteger(extraMonths) || years < 0 || extraMonths < 0 || extraMonths > 11 || months < 1 || months > 600){
+      result.innerHTML = 'Please enter a valid tenure: years from 0 to 50 and extra months from 0 to 11, with at least 1 month in total.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isFinite(fee) || fee < 0){
+      result.innerHTML = 'Please enter a valid fee of 0 PKR or more, or leave the fee box empty.';
+      result.classList.add('show'); return;
+    }
+    if(principal > 1000000000000 || fee > 1000000000000){
+      result.innerHTML = 'That amount is too large to calculate. Please enter a smaller amount.';
+      result.classList.add('show'); return;
+    }
+
+    var calc = computeEmi(principal, annualRate, months);
+    if(!calc){
+      result.innerHTML = 'That loan is too large to calculate. Please enter smaller values.';
+      result.classList.add('show'); return;
+    }
+    var totalCost = calc.totalPayable + fee;
+    if(!Number.isFinite(totalCost)){
+      result.innerHTML = 'That loan is too large to calculate. Please enter smaller values.';
+      result.classList.add('show'); return;
+    }
+
+    var rows = amortisationYears(principal, annualRate, months, calc.emi).map(function(y){
+      return '<tr><td style="border:1px solid #e2e8f0;padding:8px">' + y.year + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.principalPaid) + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.interestPaid) + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.balance) + '</td></tr>';
+    }).join('');
+
+    result.innerHTML =
+      '<span class="result-main">Monthly EMI: Rs' + formatNumber(calc.emi) + '</span>' +
+      '<div class="result-meta">' +
+        'Loan amount: <b>Rs' + formatNumber(principal) + '</b> at ' + formatNumber(annualRate) + '% for ' + months + ' months<br>' +
+        'Total interest: <b>Rs' + formatNumber(calc.totalInterest) + '</b><br>' +
+        'Total payable (installments): <b>Rs' + formatNumber(calc.totalPayable) + '</b><br>' +
+        (fee > 0 ? 'One-time fee: <b>Rs' + formatNumber(fee) + '</b><br>Total cost including fee: <b>Rs' + formatNumber(totalCost) + '</b><br>' : '') +
+        '<span style="color:var(--success);font-weight:bold;">Estimate only — your bank schedule is final</span>' +
+      '</div>' +
+      '<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">' +
+      '<tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Year</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Principal paid</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Interest paid</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Remaining balance</th></tr>' +
+      rows + '</table></div>';
+    result.classList.add('show');
+  }
+
+  function formatNumber(value){
+    return Number(value).toLocaleString(undefined,{ maximumFractionDigits:2 });
+  }
+
+  function clearCalculator(){
+    document.getElementById('loanAmount').value = '';
+    document.getElementById('annualRate').value = '';
+    document.getElementById('tenureYears').value = '';
+    document.getElementById('tenureMonths').value = '';
+    document.getElementById('processingFee').value = '';
+    document.getElementById('emiResult').classList.remove('show');
+    document.getElementById('emiResult').innerHTML = '';
+  }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

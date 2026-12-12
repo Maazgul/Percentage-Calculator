@@ -6,15 +6,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Profit and Loss Calculator Pakistan – Profit % in PKR | MaazCalc</title>
-  <meta name="description" content="Free Profit and Loss Calculator Pakistan – Calculate profit, loss, profit % in PKR for shopkeepers, business, Daraz sellers. Cost Price & Selling Price.">
+  <meta name="description" content="Free profit and loss calculator in PKR. Compare cost and selling prices to find profit, loss, markup on cost and gross margin on selling price. With examples.">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   <meta name="author" content="Maaz Gul">
   <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/profit-loss-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:title" content="Profit and Loss Calculator Pakistan – Profit % in PKR">
-  <meta property="og:description" content="Calculate profit, loss, profit % in PKR for Pakistani shopkeepers & businesses. Free MaazCalc tool.">
+  <meta property="og:description" content="Free profit and loss calculator in PKR. Compare cost and selling prices to find profit, loss, markup on cost and gross margin on selling price. With examples.">
   <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/profit-loss-calculator.html">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
   <meta name="theme-color" content="#4f46e5">
   <script type="application/ld+json">
   {
@@ -29,12 +36,12 @@
       { "@type": "Question", "name": "How is loss calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Loss = Cost Price - Selling Price. If cost price 1000 PKR and selling price 800 PKR, loss = 1000-800 = 200 PKR loss. Common for Pakistani shopkeepers during sale." } },
       { "@type": "Question", "name": "How is profit percentage calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Profit % = (Profit / Cost Price) * 100. Example: Cost 1000 PKR, Sell 1250 PKR, Profit 250 PKR, Profit % = (250/1000)*100 = 25% profit margin." } },
       { "@type": "Question", "name": "How is loss percentage calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Loss % = (Loss / Cost Price) * 100. Example: Cost 1000 PKR, Sell 800 PKR, Loss 200 PKR, Loss % = (200/1000)*100 = 20% loss." } },
-      { "@type": "Question", "name": "What is good profit margin for small business in Pakistan?", "acceptedAnswer": { "@type": "Answer", "text": "For small businesses and shopkeepers in Pakistan (kirana, mobile shop, Daraz sellers), good profit margin is typically 15% to 40% depending on product. Grocery 10-20%, clothes 30-50%, mobile accessories 40-100%." } },
+      { "@type": "Question", "name": "What is a good gross margin for a small business?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on rent, staff, delivery, commission, wastage and product type. There is no safe universal range for every business; compare your own costs and similar products." } },
       { "@type": "Question", "name": "How to calculate profit for Daraz sellers?", "acceptedAnswer": { "@type": "Answer", "text": "Daraz sellers: Cost Price includes product cost + Daraz commission + delivery + packaging. Selling Price is what customer pays. Profit = Selling Price - Total Cost Price. Use our calculator to find profit % after all costs." } },
-      { "@type": "Question", "name": "How to calculate profit if there is discount?", "acceptedAnswer": { "@type": "Answer", "text": "First calculate selling price after discount using Discount Calculator, then use that as selling price in profit calculator. Example: Cost 2000 PKR, Original Sell 3000 PKR, but you give 10% discount (300 PKR), final sell = 2700 PKR, profit = 700 PKR (35%)." } },
-      { "@type": "Question", "name": "What is difference between profit and profit margin?", "acceptedAnswer": { "@type": "Answer", "text": "Profit is amount in PKR (e.g., 250 PKR). Profit margin or profit percentage is profit as % of cost price (e.g., 25%). Margin helps compare profitability of different products." } },
+      { "@type": "Question", "name": "How to calculate profit if there is discount?", "acceptedAnswer": { "@type": "Answer", "text": "First calculate selling price after discount using Discount Calculator, then use that as selling price in profit calculator. Example: Cost 2000 PKR, Original Sell 3000 PKR, but you give 10% discount (300 PKR), final sell = 2700 PKR, profit = 700 PKR. That is 35% markup on cost and about 25.93% gross margin on the Rs2,700 selling price." } },
+      { "@type": "Question", "name": "What is difference between profit and profit margin?", "acceptedAnswer": { "@type": "Answer", "text": "Profit is amount in PKR (e.g., 250 PKR). Markup compares profit with cost price; gross margin compares profit with selling price. Rs250 profit on Rs1,000 cost and Rs1,250 selling price is 25% markup and 20% gross margin." } },
       { "@type": "Question", "name": "How to avoid loss in business?", "acceptedAnswer": { "@type": "Answer", "text": "To avoid loss, always set selling price higher than total cost price including rent, electricity, delivery. Calculate profit % before selling. Keep margin at least 15% for Pakistani small businesses to cover expenses." } },
-      { "@type": "Question", "name": "Is MaazCalc profit loss calculator free for Pakistani shopkeepers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, MaazCalc Profit and Loss Calculator is 100% free, accurate in PKR, created by Maaz Gul for Pakistani shopkeepers, students, and small businesses. Works in browser, no data stored." } }
+      { "@type": "Question", "name": "Is MaazCalc profit loss calculator free for Pakistani shopkeepers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, MaazCalc Profit and Loss Calculator is free to use in PKR, created by Maaz Gul for Pakistani shopkeepers, students, and small businesses. Works in browser, no data stored." } }
     ]
   }
   </script>
@@ -57,14 +64,13 @@
     .footer{ text-align:center; color:var(--muted); font-size:13px; padding:10px 16px 30px; } .footer a{ color:var(--primary); text-decoration:none; }
     @media(max-width:600px){ .card{ padding:20px; } .hero{ margin-top:40px; } .hero p{ font-size:15px; } .actions{ flex-direction:column; } }
   </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7969615532750036" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="header">
   <nav class="nav"><div class="brand"><div class="logo">💼</div><span>MaazCalc</span></div><div style="font-size:13px;opacity:.9">Profit & Loss Calculator Pakistan</div></nav>
   <div class="hero">
     <h1>Profit and Loss Calculator Pakistan</h1>
-    <p>Free Profit & Loss Calculator Pakistan – Calculate profit (Nafa), loss (Nuqsan), and profit % in PKR for shopkeepers, kirana stores, Daraz sellers & small businesses in Lahore, Karachi, Islamabad.</p>
+    <p>Free Profit & Loss Calculator Pakistan – Calculate profit, loss, markup and gross margin in PKR for shopkeepers, kirana stores, Daraz sellers & small businesses in Lahore, Karachi, Islamabad.</p>
   </div>
 </header>
 <main class="container">
@@ -73,12 +79,12 @@
       <h2>Calculate Profit or Loss in PKR</h2>
       <p class="desc">For Pakistani shopkeepers, Daraz sellers, small businesses & students. Enter cost price and selling price to see profit/loss instantly.</p>
       <div class="field">
-        <label for="costPrice">Cost Price (Kharid Price) in PKR</label>
-        <input type="number" id="costPrice" placeholder="e.g. 1000 - Kitne me kharida?" min="0" step="any">
+        <label for="costPrice">Cost Price (PKR)</label>
+        <input type="number" id="costPrice" placeholder="e.g. 1000" min="0" step="any">
       </div>
       <div class="field">
-        <label for="sellPrice">Selling Price (Frokht Price) in PKR</label>
-        <input type="number" id="sellPrice" placeholder="e.g. 1250 - Kitne me becha?" min="0" step="any">
+        <label for="sellPrice">Selling Price (PKR)</label>
+        <input type="number" id="sellPrice" placeholder="e.g. 1250" min="0" step="any">
       </div>
       <div class="actions">
         <button class="btn primary" onclick="calculateProfitLoss()">Calculate Profit / Loss</button>
@@ -87,39 +93,58 @@
       <div id="result" class="result"></div>
     </div>
   </section>
+<section class="seo"><div class="card"><h2>Important note</h2><p>This is a pricing estimate, not financial or accounting advice. Include all direct costs, and remember that rent, salaries, tax and other overheads may not be included.</p></div></section>
 </main>
 <section class="seo-content">
   <div class="card">
     <h2>What is Profit and Loss? – Guide for Pakistan</h2>
-    <p>Profit and loss (Nafa aur Nuqsan) are the most important concepts for every shopkeeper, small business owner, Daraz seller, and student in Pakistan. When your selling price (Frokht Keemat) is higher than cost price (Kharid Keemat), you make profit (Nafa). When selling price is lower than cost price, you face loss (Nuqsan). Understanding profit percentage helps you set correct prices for your shop in Lahore, Karachi, Islamabad, or online business.</p>
+    <p>Profit and loss are basic pricing concepts for shopkeepers, small business owners, online sellers and students in Pakistan. When the selling price is higher than the total cost price, there is a profit. When it is lower, there is a loss. Two percentages are often confused: markup compares profit with cost, while gross margin compares profit with selling price.</p>
     <h2>Profit Formulas in PKR</h2>
-    <p class="formula">Profit (Nafa) = Selling Price − Cost Price</p>
-    <p class="formula">Profit % = (Profit ÷ Cost Price) × 100</p>
-    <p><strong>Example for Pakistani Shopkeeper:</strong> You buy a shirt for 1000 PKR from Shah Alam Market Lahore (cost price) and sell it for 1250 PKR in your shop (selling price). Profit = 1250 - 1000 = 250 PKR. Profit % = (250 ÷ 1000) × 100 = 25% profit margin. This is good profit for clothes business.</p>
+    <p class="formula">Profit = Selling Price − Cost Price</p>
+    <p class="formula">Markup % = (Profit ÷ Cost Price) × 100<br>Gross Margin % = (Profit ÷ Selling Price) × 100</p>
+    <p><strong>Example for Pakistani Shopkeeper:</strong> You buy a shirt for 1000 PKR from Shah Alam Market Lahore (cost price) and sell it for 1250 PKR in your shop (selling price). Profit = 1250 - 1000 = 250 PKR. Markup = (250 ÷ 1000) × 100 = 25%. Gross margin = (250 ÷ 1250) × 100 = 20%. The same Rs250 profit is therefore a 25% markup and a 20% gross margin.</p>
     <h2>Loss Formulas in PKR</h2>
-    <p class="formula">Loss (Nuqsan) = Cost Price − Selling Price</p>
+    <p class="formula">Loss = Cost Price − Selling Price</p>
     <p class="formula">Loss % = (Loss ÷ Cost Price) × 100</p>
     <p><strong>Example:</strong> You bought mobile covers for 1000 PKR stock, but due to low demand you sell for 800 PKR. Loss = 1000 - 800 = 200 PKR. Loss % = (200 ÷ 1000) × 100 = 20% loss.</p>
     <h2>How to Use Profit and Loss Calculator – Step by Step</h2>
     <ol>
-      <li>Enter <strong>Cost Price in PKR</strong> – Kitne me kharida including all expenses (e.g., 1000).</li>
-      <li>Enter <strong>Selling Price in PKR</strong> – Kitne me becha (e.g., 1250).</li>
+      <li>Enter <strong>Cost Price in PKR</strong> including product cost and the expenses you want to include (for example, 1000).</li>
+      <li>Enter <strong>Selling Price in PKR</strong> the amount the customer pays before any separate charges (for example, 1250).</li>
       <li>Click <strong>Calculate</strong> button.</li>
-      <li>Our calculator instantly shows if you made Profit or Loss, amount in PKR, and Profit/Loss Percentage %.</li>
-      <li>For Daraz sellers, add Daraz commission (e.g., 15%), delivery cost in cost price for accurate profit.</li>
+      <li>The calculator shows the profit or loss in PKR. For a profit, it also shows markup on cost and gross margin on selling price.</li>
+      <li>For online sellers, include marketplace commission, delivery, packaging and other direct costs in the cost price. Commission rates vary, so use the rate that applies to your own account and category.</li>
     </ol>
-    <h2>Good Profit Margin for Small Business in Pakistan</h2>
-    <p>For small businesses in Pakistan, good profit margin depends on product type:</p>
-    <ul>
-      <li><strong>Kirana / Grocery Store:</strong> 10% – 20% margin</li>
-      <li><strong>Clothes / Garments:</strong> 30% – 60% margin</li>
-      <li><strong>Mobile Accessories:</strong> 40% – 100% margin</li>
-      <li><strong>Daraz / Online Selling:</strong> 15% – 35% after Daraz fees</li>
-      <li><strong>Food / Restaurant:</strong> 50% – 80% margin</li>
-    </ul>
-    <p>Always calculate profit % before deciding selling price. Use our <a href="discount-calculator.html">Discount Calculator</a> if you want to give discount and still make profit.</p>
-    <h2>Why Use MaazCalc Profit Calculator?</h2>
-    <p>MaazCalc Profit and Loss Calculator is specially designed for Pakistani shopkeepers, business owners, and students. 100% free, fast, works in browser, no data stored, accurate in PKR. Created by Maaz Gul from Pakistan. Also try our other tools like <a href="percentage-calculator.html">Percentage Calculator</a>, <a href="marks-percentage-calculator.html">Marks Percentage Calculator</a>, <a href="gpa-cgpa-calculator.html">GPA CGPA Calculator</a>, and <a href="bmi-calculator.html">BMI Calculator</a>.</p>
+    <h2>Markup and Gross Margin: What Is the Difference?</h2>
+<p><strong>Markup</strong> is profit divided by cost price. <strong>Gross margin</strong> is profit divided by selling price. They describe the same profit from two different bases, so the percentages are not equal.</p>
+<ul>
+<li>Buy for Rs1,000 and sell for Rs1,250: profit is Rs250.</li>
+<li>Markup: 250 ÷ 1,000 × 100 = <strong>25%</strong>.</li>
+<li>Gross margin: 250 ÷ 1,250 × 100 = <strong>20%</strong>.</li>
+</ul>
+<p>There is no single “good” margin for every small business in Pakistan. Grocery, clothing, mobile accessories, online selling and food businesses have different rent, wastage, delivery, commission and staff costs. A percentage that works for one shop may lose money in another. Compare your result with your own monthly expenses and with similar products in your market, rather than relying on a general benchmark range.</p>
+<p>Before fixing a selling price, include the product cost and direct costs such as packaging, delivery and marketplace commission. Then check whether the remaining gross profit also helps cover rent, electricity, salaries and other overheads.</p>
+<h2>Break-Even Price: The Lowest Price Without a Loss</h2>
+<p>Your break-even price is where profit is exactly zero. It must cover every direct cost, not only the purchase price. If an item costs Rs800, packaging Rs50, delivery Rs150 and a fixed order fee Rs100, total cost is <strong>Rs1,100</strong>. Selling at Rs1,050 loses Rs50 per order, even though the price is above the Rs800 product cost. Rent, salaries, electricity and tax still need money from profit above break-even.</p>
+<h2>Setting a Target Selling Price</h2>
+<p>Decide whether your target is markup on cost or gross margin on selling price. With total cost of Rs1,600, a 25% markup gives 1,600 × 1.25 = <strong>Rs2,000</strong>; profit of Rs400 is a 20% gross margin. For a 25% gross margin, divide by (1 − 0.25): 1,600 ÷ 0.75 = <strong>Rs2,133.33</strong>, so you might price at Rs2,135 or Rs2,150 and check again. Writing “25% profit” is not enough; note which base you mean.</p>
+<h2>Quantity, Batch Profit and Unsold Stock</h2>
+<p>Compare revenue from units actually sold with the cost of the whole batch. Forty phone cases costing Rs450 each and selling at Rs600 give Rs150 profit per case, or Rs6,000 if all sell. If only 35 sell and the rest have no value, revenue is Rs21,000 against Rs18,000 batch cost, so profit falls to <strong>Rs3,000</strong>. Similarly, 100 kurtis bought at Rs1,800 cost Rs180,000. Selling 80 at Rs2,400 and clearing 20 at Rs1,500 brings Rs192,000 + Rs30,000 = Rs222,000, leaving Rs42,000 gross profit before overheads.</p>
+<h2>Delivery, Platform Fees and Discounts</h2>
+<p>Percentage fees are charged on the selling price. On a Rs2,000 online order, a 10% platform fee is Rs200. With product cost Rs1,200, packaging Rs100 and delivery Rs200, total cost is Rs1,700 and profit is Rs300: a 15% gross margin and about 17.65% markup on total cost. A 20% discount on a Rs2,500 list price also leaves Rs2,000. Use the <a href="discount-calculator.html">Discount Calculator</a> first, then enter the final amount here. “Free delivery” for the customer still costs the seller unless it is included in the price.</p>
+<h2>Recovering From a Loss</h2>
+<p>The rise needed to recover a fall is larger than the fall. A drop from Rs1,000 to Rs800 is 20%, but returning to Rs1,000 needs Rs200 on the new Rs800 base, which is <strong>25%</strong>. When clearing stock, calculate the rupee loss on the whole quantity before deciding; a lower price may still be worthwhile to free cash and shelf space.</p>
+<h2>Common Pricing Mistakes</h2>
+<ul>
+<li>Forgetting packaging, delivery, returns or payment fees.</li>
+<li>Treating a 25% markup as a 25% gross margin.</li>
+<li>Discounting the list price but keeping the old profit figure.</li>
+<li>Counting profit on stock bought instead of stock sold.</li>
+<li>Copying a competitor's price without checking your own costs.</li>
+</ul>
+<p>For percentage changes alone, use the <a href="percentage-calculator.html">Percentage Calculator</a>. Keep stock purchase records separately for accounts and the <a href="zakat-calculator.html">Zakat Calculator</a>.</p>
+<h2>Why Use MaazCalc Profit Calculator?</h2>
+    <p>This calculator is made for pricing checks in PKR. It separates markup on cost from gross margin on selling price, which helps when comparing products with different costs. Also try our other tools like <a href="percentage-calculator.html">Percentage Calculator</a>, <a href="marks-percentage-calculator.html">Marks Percentage Calculator</a>, <a href="gpa-cgpa-calculator.html">GPA CGPA Calculator</a>, and <a href="bmi-calculator.html">BMI Calculator</a>.</p>
   </div>
 </section>
 <section class="faq-section">
@@ -127,14 +152,14 @@
     <h2>Frequently Asked Questions – Profit & Loss Pakistan</h2>
     <div class="faq-item"><h3>How is profit calculated in Pakistan?</h3><p>Profit = Selling Price - Cost Price in PKR. Example: Buy for 1000 PKR, Sell for 1250 PKR, Profit = 250 PKR.</p></div>
     <div class="faq-item"><h3>How is loss calculated?</h3><p>Loss = Cost Price - Selling Price. If cost 1000 PKR and sell 800 PKR, loss = 200 PKR. Common during sale season.</p></div>
-    <div class="faq-item"><h3>How is profit percentage calculated?</h3><p>Profit % = (Profit / Cost Price) * 100. Example: Cost 1000, Sell 1250, Profit 250, Profit % = 25% margin.</p></div>
+    <div class="faq-item"><h3>How are markup and gross margin calculated?</h3><p>Markup = (Profit ÷ Cost Price) × 100. Gross margin = (Profit ÷ Selling Price) × 100. If cost is Rs1,000, selling price is Rs1,250 and profit is Rs250, markup is 25% and gross margin is 20%.</p></div>
     <div class="faq-item"><h3>How is loss percentage calculated?</h3><p>Loss % = (Loss / Cost Price) * 100. Example: Cost 1000, Sell 800, Loss 200, Loss % = 20%.</p></div>
-    <div class="faq-item"><h3>What is good profit margin for small business in Pakistan?</h3><p>Good margin is 15% to 40% for small businesses. Grocery 10-20%, clothes 30-50%, mobile accessories 40-100% as per Pakistani bazaar trends.</p></div>
-    <div class="faq-item"><h3>How to calculate profit for Daraz sellers?</h3><p>Daraz sellers: Total Cost = Product Cost + Daraz Commission + Delivery + Packaging. Profit = Customer Payment - Total Cost. Calculate profit % after all costs using our tool.</p></div>
-    <div class="faq-item"><h3>How to calculate profit if there is discount?</h3><p>First calculate selling price after discount using our <a href="discount-calculator.html">Discount Calculator</a>, then use that as selling price in profit calculator. Example: Cost 2000, Sell 3000, 10% discount = 2700 final sell, profit = 700 PKR (35%).</p></div>
-    <div class="faq-item"><h3>What is difference between profit and profit margin?</h3><p>Profit is amount in PKR (250 PKR). Profit margin is % (25%). Margin helps compare different products profitability.</p></div>
-    <div class="faq-item"><h3>How to avoid loss in business?</h3><p>Always set selling price higher than total cost including rent, electricity, delivery. Keep margin at least 15% for Pakistani businesses to cover expenses and make profit.</p></div>
-    <div class="faq-item"><h3>Is MaazCalc profit loss calculator free for Pakistani shopkeepers?</h3><p>Yes, 100% free, accurate in PKR, created by Maaz Gul for Pakistani shopkeepers and businesses. Works in browser, no data stored as per our <a href="privacy-policy.html">Privacy Policy</a>.</p></div>
+    <div class="faq-item"><h3>What is a good gross margin for a small business?</h3><p>It depends on rent, staff, delivery, commission, wastage and product type. Use your own costs and compare similar products; there is no safe universal range for every business.</p></div>
+    <div class="faq-item"><h3>How to calculate profit for Daraz sellers?</h3><p>Daraz sellers: Total Cost = Product Cost + Daraz Commission + Delivery + Packaging. Profit = Customer Payment - Total Cost. Then compare the result with cost for markup and with selling price for gross margin.</p></div>
+    <div class="faq-item"><h3>How to calculate profit if there is discount?</h3><p>First calculate selling price after discount using our <a href="discount-calculator.html">Discount Calculator</a>, then use that as selling price in profit calculator. Example: Cost 2000, Sell 3000, 10% discount = 2700 final sell, profit = 700 PKR. That is 35% markup on cost and about 25.93% gross margin on the Rs2,700 selling price.</p></div>
+    <div class="faq-item"><h3>What is the difference between profit, markup and gross margin?</h3><p>Profit is the amount in PKR. Markup compares profit with cost price. Gross margin compares profit with selling price. For Rs250 profit on Rs1,000 cost and Rs1,250 selling price, markup is 25% and gross margin is 20%.</p></div>
+    <div class="faq-item"><h3>How to avoid loss in business?</h3><p>Always set selling price higher than total cost including rent, electricity, delivery. Check that gross profit is enough to help cover rent, electricity, delivery, salaries and other overheads.</p></div>
+    <div class="faq-item"><h3>Is MaazCalc profit loss calculator free for Pakistani shopkeepers?</h3><p>Yes, free to use in PKR, created by Maaz Gul for Pakistani shopkeepers and businesses. Works in browser, no data stored as per our <a href="privacy-policy.html">Privacy Policy</a>.</p></div>
   </div>
 </section>
   <div class="card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid #4f46e5; border-radius: 12px; padding: 20px; margin-top: 30px; text-align: left;">
@@ -144,25 +169,13 @@
     <a href="age-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">🎂 Age Calculator</a>
     <a href="zakat-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">☪️ Zakat Calculator</a>
     <a href="bmi-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">🧮 BMI Calculator</a>
+    <a href="gst-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">🏷️ GST Calculator</a>
+    <a href="emi-loan-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">🏦 EMI Loan Calculator</a>
+    <a href="compound-interest-calculator.html" style="padding: 10px; background: white; border: 1px solid #cbd5e1; border-radius: 8px; text-decoration: none; color: #4f46e5; font-weight: 600; text-align: center; font-size: 14px;">📈 Compound Interest Calculator</a>
   </div>
 </div>
 <footer class="footer">
-  © <span id="year"></span> MaazCalc · Made for Shopkeepers & Businesses in Pakistan by Maaz Gul<br><br>
-  <a href="index.html">Home</a> | 
-  <a href="percentage-calculator.html">Percentage Calculator</a> | 
-  <a href="marks-percentage-calculator.html">Marks Percentage Calculator</a> | 
-  <a href="discount-calculator.html">Discount Calculator</a> | 
-  <a href="profit-loss-calculator.html">Profit Loss Calculator</a> | 
-  <a href="gpa-cgpa-calculator.html">GPA CGPA Calculator</a> | 
-  <a href="bmi-calculator.html">BMI Calculator</a> | 
-  <a href="zakat-calculator.html">Zakat Calculator</a> | 
-  <a href="age-calculator.html">Age Calculator</a> | 
-  <a href="about.html">About Us</a> | 
-  <a href="terms.html">Terms & Conditions</a> | 
-  <a href="contact.html">Contact Us</a> | 
-  <a href="privacy-policy.html">Privacy Policy</a> | 
-  <a href="sitemap.html">Sitemap</a> | 
-  <a href="sitemap.xml">XML Sitemap</a>
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
 </footer>
 <script>
 function calculateProfitLoss() {
@@ -175,10 +188,15 @@ function calculateProfitLoss() {
   }
   const difference = sell - cost;
   const percentage = Math.abs(difference) / cost * 100;
+  const grossMargin = difference > 0 && sell > 0 ? difference / sell * 100 : 0;
+  if (!Number.isFinite(difference) || !Number.isFinite(percentage) || !Number.isFinite(grossMargin)) {
+    result.innerHTML = 'Those values are too large to calculate. Please enter smaller prices.';
+    result.classList.add('show'); return;
+  }
   if (difference > 0) {
-    result.innerHTML = '<span class="profit">✓ Profit: ' + difference.toLocaleString(undefined, { maximumFractionDigits: 2 }) + ' PKR</span><p>Profit Percentage: ' + percentage.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '% Margin</p><p style="font-size:13px;color:#059669;">You made profit! Good for business in Pakistan.</p>';
+    result.innerHTML = '<span class="profit">✓ Profit: ' + difference.toLocaleString(undefined, { maximumFractionDigits: 2 }) + ' PKR</span><p>Markup on Cost: ' + percentage.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '%</p><p>Gross Margin on Selling Price: ' + grossMargin.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '%</p><p style="font-size:13px;color:#059669;">Check that this gross profit also helps cover overheads.</p>';
   } else if (difference < 0) {
-    result.innerHTML = '<span class="loss">✗ Loss: ' + Math.abs(difference).toLocaleString(undefined, { maximumFractionDigits: 2 }) + ' PKR</span><p>Loss Percentage: ' + percentage.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '%</p><p style="font-size:13px;color:#dc2626;">You made loss. Increase selling price.</p>';
+    result.innerHTML = '<span class="loss">✗ Loss: ' + Math.abs(difference).toLocaleString(undefined, { maximumFractionDigits: 2 }) + ' PKR</span><p>Loss Percentage: ' + percentage.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '%</p><p style="font-size:13px;color:#dc2626;">Review the selling price and all direct costs.</p>';
   } else {
     result.innerHTML = '<div style="font-weight:800;font-size:24px;color:#4f46e5;display:block;margin-bottom:6px;">No Profit, No Loss (0 PKR)</div><p>Break-even point. Cost = Selling Price.</p>';
   }

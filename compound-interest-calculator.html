@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO title and description -->
+  <title>Compound Interest Calculator Pakistan – Savings Growth in PKR | MaazCalc</title>
+  <meta name="description" content="Free compound interest calculator for Pakistan in PKR. See how savings grow with monthly deposits, yearly or monthly compounding, and a year-by-year table.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazgul.github.io/Percentage-Calculator/compound-interest-calculator.html">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Compound Interest Calculator Pakistan – Savings Growth in PKR">
+  <meta property="og:description" content="Free compound interest calculator for Pakistan in PKR. See how savings grow with monthly deposits, yearly or monthly compounding, and a year-by-year table.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazgul.github.io/Percentage-Calculator/compound-interest-calculator.html">
+  <meta property="og:image" content="https://maazgul.github.io/Percentage-Calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MaazCalc – Free Calculators for Pakistan">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Google Tag Manager / Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MaazCalc Compound Interest Calculator Pakistan",
+  "url": "https://maazgul.github.io/Percentage-Calculator/compound-interest-calculator.html",
+  "description": "Free online compound interest calculator for Pakistan to calculate maturity amount, total interest earned and savings growth in PKR with monthly contributions.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Maaz Gul"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is compound interest in simple words?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compound interest means you earn interest on your original money and also on the interest already earned. Because the balance keeps growing, the interest earned each year also grows. This is different from simple interest, which is calculated only on the original amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much will Rs100,000 become at 10% compound interest in 5 years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With yearly compounding at an illustrative 10% annual rate, Rs100,000 becomes Rs161,051 in 5 years. You deposit Rs100,000 and earn Rs61,051 in interest. Actual bank rates and taxes may change the real result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is monthly compounding better than yearly compounding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At the same annual rate, more frequent compounding gives a slightly higher result because interest is added sooner. For example, Rs100,000 at an illustrative 12% for 5 years becomes about Rs176,234 with yearly compounding and about Rs181,670 with monthly compounding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the rule of 72?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The rule of 72 is a quick estimate of how long money takes to double. Divide 72 by the annual rate. At 12%, money doubles in about 72 divided by 12, which is about 6 years. It is an estimate, not an exact answer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I start with no lump sum and only save monthly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Enter 0 as the starting amount and add a monthly contribution. For example, saving Rs1,000 at the end of every month for 1 year at an illustrative 12% with monthly compounding grows to about Rs12,682.50, of which Rs12,000 is your own deposits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator include tax, inflation or zakat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The result is before tax and does not adjust for inflation, which reduces the buying power of money over time. If your savings reach the nisab and other conditions apply, zakat may also be due. Use our Zakat Calculator and check your own situation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the rates in the examples current bank rates in Pakistan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All rates in the examples are illustrative numbers chosen to explain the maths. They are not current bank, prize bond or investment rates. Always confirm the actual rate, charges and conditions with the bank or institution before you deposit money."
+      }
+    }
+  ]
+}
+  </script>
+<style>
+    :root{
+      --primary:#4f46e5; --primary-dark:#4338ca; --primary-light:#eef2ff;
+      --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b;
+      --border:#e2e8f0; --success:#059669; --danger:#dc2626;
+      --shadow:0 14px 40px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    button,input{font:inherit;}
+    a{color:var(--primary);text-decoration:none;}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:24px 18px 80px;}
+    .nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;}
+    .logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;}
+    .nav-tag{font-size:13px;opacity:.9;}
+    .hero{max-width:900px;margin:50px auto 0;text-align:center;}
+    .hero h1{font-size:clamp(28px,5vw,48px);margin-bottom:12px;letter-spacing:-1px;}
+    .hero p{max-width:680px;margin:0 auto;color:#e9e7ff;font-size:17px;}
+
+    /* Layout */
+    .container{max-width:900px;margin:-40px auto 40px;padding:0 16px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px;}
+
+    /* Calculator */
+    .calc-title{font-size:24px;margin-bottom:8px;}
+    .calc-desc{color:var(--muted);margin-bottom:24px;font-size:15px;}
+
+    .field { margin-bottom: 18px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--text); }
+    
+    input[type="number"]{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size: 16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    input:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    input::placeholder{color:#94a3b8;}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+    .btn{border:0;border-radius:11px;padding:14px 18px;cursor:pointer;font-weight:800;transition:background .15s;font-size: 16px;}
+    .btn-primary{background:var(--primary);color:#fff;flex:1;}
+    .btn-primary:hover{background:var(--primary-dark);}
+    .btn-secondary{background:#eef2f7;color:#334155;}
+    .btn-secondary:hover{background:#e2e8f0;}
+
+    .result{
+      margin-top:22px;padding:22px;border-radius:14px;
+      background:var(--primary-light);border:1px solid #c7d2fe;
+      border-left:4px solid var(--primary);display:none;
+    }
+    .result.show{display:block;}
+    .result-main{font-size:26px;font-weight:800;color:#3730a3;display:block;margin-bottom:8px;}
+    .result-meta{color:var(--muted);font-size:15px;line-height:1.8;}
+    .result-meta b{color:var(--text);}
+
+    /* SEO content */
+    .seo{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .seo h2{font-size:22px;margin:22px 0 10px;}
+    .seo h2:first-child{margin-top:0;}
+    .seo p{margin-bottom:12px;color:#334155;}
+    .formula{
+      background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;
+      padding:12px;font-weight:700;margin:12px 0;color:#1e293b;
+      font-family:ui-monospace,monospace;
+    }
+    
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto 30px;padding:0 16px;}
+    .faq-item{padding:16px 0;border-bottom:1px solid var(--border);}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{font-size:17px;margin-bottom:6px;}
+    .faq-item p{color:var(--muted);font-size:15px;}
+
+    /* Links grid */
+    .links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+    .links-grid a{
+      padding:11px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;
+      text-align:center;font-weight:600;font-size:14px;color:var(--primary);
+    }
+    .links-grid a:hover{background:var(--primary-light);}
+
+    /* Footer */
+    .footer{
+      text-align:center;color:var(--muted);font-size:13px;
+      padding:20px 16px 40px;max-width:900px;margin:0 auto;
+    }
+    .footer a{margin:0 2px;}
+    .footer .sep{color:#cbd5e1;}
+
+    @media(max-width:650px){
+      .card{padding:20px;}
+      .actions .btn{width:100%;}
+      .links-grid{grid-template-columns:1fr;}
+    }
+  
+    /* Page-specific: selects, two-column fields and data tables */
+    button,input,select{font:inherit;}
+    select{
+      width:100%;border:1px solid var(--border);border-radius:11px;
+      padding:14px;outline:none;background:#fff;color:var(--text);font-size:16px;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    select:focus{border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.12);}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    .table-wrap{overflow-x:auto;margin:12px 0;}
+    .data-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;}
+    .data-table th,.data-table td{border:1px solid var(--border);padding:8px;text-align:left;}
+    .data-table th{background:var(--primary-light);}
+    .result .table-wrap{margin-top:14px;}
+    .seo ul,.seo ol{margin:0 0 12px 20px;color:#334155;}
+    .seo li{margin-bottom:6px;}
+    @media(max-width:650px){ .row{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <div class="brand"><div class="logo">📈</div><span>MaazCalc</span></div>
+    <div class="nav-tag">Compound Interest Calculator Pakistan</div>
+  </nav>
+  <div class="hero">
+    <h1>Compound Interest Calculator Pakistan</h1>
+    <p>See how your savings in PKR can grow over time with compound interest and monthly deposits. Compare yearly, monthly and daily compounding with a year-by-year table.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2 class="calc-title">Calculate Compound Interest in PKR</h2>
+    <p class="calc-desc">Enter your starting amount, annual rate, time period and compounding frequency. You can also add a fixed monthly contribution.</p>
+
+    <div class="field">
+      <label for="principal">Starting Amount / Principal (PKR)</label>
+      <input id="principal" type="number" step="any" min="0" placeholder="e.g. 100000">
+    </div>
+
+    <div class="field">
+      <label for="ciRate">Annual Interest Rate (%)</label>
+      <input id="ciRate" type="number" step="any" min="0" max="100" placeholder="e.g. 10">
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="ciYears">Time Period (Years)</label>
+        <input id="ciYears" type="number" step="1" min="0" max="100" placeholder="e.g. 5">
+      </div>
+      <div class="field">
+        <label for="ciFrequency">Compounding Frequency</label>
+        <select id="ciFrequency">
+          <option value="1">Yearly</option>
+          <option value="2">Half-yearly</option>
+          <option value="4">Quarterly</option>
+          <option value="12" selected>Monthly</option>
+          <option value="365">Daily</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="monthlyContribution">Monthly Contribution (PKR, optional)</label>
+      <input id="monthlyContribution" type="number" step="any" min="0" placeholder="e.g. 10000">
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="calcCompound()">Calculate Growth</button>
+      <button class="btn btn-secondary" onclick="clearCalculator()">Clear</button>
+    </div>
+
+    <div id="ciResult" class="result"></div>
+  </section>
+</main>
+
+<section class="seo">
+  <div class="card">
+    <h2>Free Compound Interest Calculator for Pakistan (PKR)</h2>
+    <p>MaazCalc provides a free online <strong>Compound Interest Calculator</strong> for savers in Pakistan. Whether you are keeping money in a savings account, saving monthly from your salary for a home, education or Hajj, or simply learning how money grows, this tool shows the <strong>maturity amount</strong>, the <strong>total interest earned</strong> and how much of the final amount is your own deposits. It also builds a year-by-year table so you can see the growth step by step.</p>
+    <p>Compound interest is sometimes called “interest on interest”. With simple interest, you earn interest only on your original amount. With compound interest, the interest you earn is added to your balance, and next time you earn interest on the bigger balance. Given enough time, this snowball effect makes a large difference — which is why starting early matters so much.</p>
+
+    <h2>How to Use This Calculator</h2>
+    <ol>
+      <li>Enter your <strong>starting amount</strong> in rupees. If you are starting from zero and only saving monthly, enter 0.</li>
+      <li>Enter the <strong>annual interest rate</strong> you expect. The rates in our examples are illustrative only, not current bank rates.</li>
+      <li>Enter the <strong>time period</strong> in whole years, up to 100 years.</li>
+      <li>Choose how often interest is compounded: yearly, half-yearly, quarterly, monthly or daily.</li>
+      <li>Add an optional <strong>monthly contribution</strong> if you will deposit a fixed amount every month.</li>
+      <li>Press <strong>Calculate Growth</strong> to see the maturity amount and the year-by-year table.</li>
+    </ol>
+
+    <h2>Compound Interest Formula and Our Method</h2>
+    <p>For a single deposit with no monthly contribution, the standard formula is:</p>
+    <div class="formula">A = P × (1 + r ÷ n)^(n × t)</div>
+    <p>Here <strong>A</strong> is the final amount, <strong>P</strong> is the starting amount, <strong>r</strong> is the annual rate as a decimal, <strong>n</strong> is the number of times interest is compounded per year, and <strong>t</strong> is the number of years. So Rs100,000 at 10% compounded yearly for 5 years is 100,000 × 1.10^5 = <strong>Rs161,051</strong>.</p>
+    <p>When you add a monthly contribution, this calculator uses a clear <strong>month-by-month simulation</strong>. First it converts your annual rate and compounding frequency into an effective monthly rate:</p>
+    <div class="formula">Effective monthly rate = (1 + r ÷ n)^(n ÷ 12) − 1</div>
+    <p>Then, for each month, interest is added to the balance, and your monthly contribution is added at the <strong>end of the month</strong>. This method matches the standard formula when there is no contribution, and it handles monthly deposits in a fair, easy-to-understand way. To check a simple percentage of an amount, you can also use our <a href="percentage-calculator.html">Percentage Calculator</a>.</p>
+
+    <h2>Worked Example: Rs100,000 at 10% for 5 Years</h2>
+    <p>Suppose you deposit <strong>Rs100,000</strong> at an illustrative <strong>10%</strong> annual rate, compounded yearly, and leave it for <strong>5 years</strong> with no extra deposits. The balance grows like this:</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Year</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Interest earned that year</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Balance at year end</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">1</td><td style="border:1px solid #e2e8f0;padding:8px">Rs10,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs110,000</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">2</td><td style="border:1px solid #e2e8f0;padding:8px">Rs11,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs121,000</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">3</td><td style="border:1px solid #e2e8f0;padding:8px">Rs12,100</td><td style="border:1px solid #e2e8f0;padding:8px">Rs133,100</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">4</td><td style="border:1px solid #e2e8f0;padding:8px">Rs13,310</td><td style="border:1px solid #e2e8f0;padding:8px">Rs146,410</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">5</td><td style="border:1px solid #e2e8f0;padding:8px">Rs14,641</td><td style="border:1px solid #e2e8f0;padding:8px">Rs161,051</td></tr>
+      </table></div>
+    <p>You deposited Rs100,000 and earned <strong>Rs61,051</strong> in interest. Notice that the interest itself grows every year — Rs10,000 in year 1, but Rs14,641 in year 5 — because it is calculated on a growing balance. That growing interest is the heart of compounding.</p>
+
+    <h2>Example with Monthly Saving</h2>
+    <p>Most people in Pakistan save a fixed amount from monthly income rather than one large deposit. Suppose you save <strong>Rs10,000 at the end of every month</strong> at an illustrative <strong>10%</strong> annual rate with monthly compounding. After <strong>10 years</strong>, you have deposited Rs1,200,000 and the balance is about <strong>Rs2,048,450</strong>, so interest adds about Rs848,450. If you continue for <strong>20 years</strong>, deposits total Rs2,400,000 and the balance grows to about <strong>Rs7,593,688</strong>. The second ten years add far more than the first, again because interest is earned on a much bigger balance. Regular saving plus time is a powerful combination.</p>
+    <p>A smaller example shows the same idea: saving Rs1,000 at the end of every month for 1 year at an illustrative 12% with monthly compounding gives about <strong>Rs12,682.50</strong>. Your deposits are Rs12,000 and interest adds about Rs682.50. The interest looks small in the first year, but it grows as the balance grows.</p>
+
+    <h2>Savings Account and Prize Bond Style Examples (Illustrative)</h2>
+    <p>If Rs500,000 were kept for 5 years at an illustrative 12% annual rate with monthly compounding, it would grow to about <strong>Rs908,348</strong>, earning about Rs408,348 in interest. This is only an arithmetic example to show the effect of monthly compounding; it is not a claim about any bank's current savings rate, and real accounts may have taxes, charges and changing rates.</p>
+    <p>Prize bonds need a special note: <strong>prize bonds do not pay fixed interest</strong>. Their return depends on prize draws, so a compound interest calculator cannot promise a prize bond result. The calculator is still useful for comparing “money kept aside” with an interest-earning option. For example, Rs200,000 growing at an illustrative 10% compounded yearly for 3 years becomes Rs266,200, earning Rs66,200. You can compare that certain arithmetic with the uncertain chance of a prize, and then decide what suits you. If you are saving for a purchase and comparing cash discounts, our <a href="discount-calculator.html">Discount Calculator</a> helps, and business owners can check margins with the <a href="profit-loss-calculator.html">Profit and Loss Calculator</a>.</p>
+
+    <h2>Compound Interest vs Simple Interest</h2>
+    <p>The table below compares Rs100,000 at an illustrative 10% annual rate under simple interest and yearly compound interest. In year 1 they are equal. After that, compounding pulls ahead, and the gap becomes very large over long periods.</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Time</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Simple interest balance</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Compound interest balance</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Extra from compounding</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">1 year</td><td style="border:1px solid #e2e8f0;padding:8px">Rs110,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs110,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs0</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">5 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs150,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs161,051</td><td style="border:1px solid #e2e8f0;padding:8px">Rs11,051</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">10 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs200,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs259,374</td><td style="border:1px solid #e2e8f0;padding:8px">Rs59,374</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">20 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs300,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs672,750</td><td style="border:1px solid #e2e8f0;padding:8px">Rs372,750</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">30 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs400,000</td><td style="border:1px solid #e2e8f0;padding:8px">Rs1,744,940</td><td style="border:1px solid #e2e8f0;padding:8px">Rs1,344,940</td></tr>
+      </table></div>
+    <h2>Does Compounding Frequency Matter?</h2>
+    <p>Yes, but the difference is smaller than many people expect. At the same annual rate, more frequent compounding adds interest sooner, so the result is a little higher. For Rs100,000 at an illustrative 12% for 5 years:</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Compounding frequency</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Final amount</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Interest earned</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Yearly</td><td style="border:1px solid #e2e8f0;padding:8px">Rs176,234</td><td style="border:1px solid #e2e8f0;padding:8px">Rs76,234</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Half-yearly</td><td style="border:1px solid #e2e8f0;padding:8px">Rs179,085</td><td style="border:1px solid #e2e8f0;padding:8px">Rs79,085</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Quarterly</td><td style="border:1px solid #e2e8f0;padding:8px">Rs180,611</td><td style="border:1px solid #e2e8f0;padding:8px">Rs80,611</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Monthly</td><td style="border:1px solid #e2e8f0;padding:8px">Rs181,670</td><td style="border:1px solid #e2e8f0;padding:8px">Rs81,670</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">Daily</td><td style="border:1px solid #e2e8f0;padding:8px">Rs182,194</td><td style="border:1px solid #e2e8f0;padding:8px">Rs82,194</td></tr>
+      </table></div>
+    <p>The rate itself and the number of years usually matter much more than the frequency. A slightly higher rate over a long period beats daily compounding at a lower rate.</p>
+
+    <h2>The Rule of 72: How Long to Double Your Money?</h2>
+    <p>The <strong>rule of 72</strong> gives a quick estimate: divide 72 by the annual rate to get the approximate number of years for money to double.</p>
+<div class="formula">Years to double ≈ 72 ÷ annual interest rate (%)</div>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Annual rate</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Rule of 72 estimate</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">More exact doubling time</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">6%</td><td style="border:1px solid #e2e8f0;padding:8px">12 years</td><td style="border:1px solid #e2e8f0;padding:8px">about 11.9 years</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">8%</td><td style="border:1px solid #e2e8f0;padding:8px">9 years</td><td style="border:1px solid #e2e8f0;padding:8px">about 9.0 years</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">10%</td><td style="border:1px solid #e2e8f0;padding:8px">7.2 years</td><td style="border:1px solid #e2e8f0;padding:8px">about 7.3 years</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">12%</td><td style="border:1px solid #e2e8f0;padding:8px">6 years</td><td style="border:1px solid #e2e8f0;padding:8px">about 6.1 years</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">15%</td><td style="border:1px solid #e2e8f0;padding:8px">4.8 years</td><td style="border:1px solid #e2e8f0;padding:8px">about 5.0 years</td></tr>
+      </table></div>
+    <p>So at an illustrative 12%, Rs100,000 roughly doubles to Rs200,000 in about 6 years, and could double again in the next 6 years if the rate stayed the same. In real life rates change, so treat this as a planning estimate.</p>
+
+    <h2>Why Starting Early Matters</h2>
+    <p>Time is the strongest part of compounding. Suppose three people each save Rs5,000 at the end of every month at an illustrative 10% annual rate with monthly compounding, and all stop at the same age. One saves for 35 years, one for 25 years and one for 15 years.</p>
+<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">
+      <tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Saving period</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Total deposited</th><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Approximate final amount</th></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">35 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs2,100,000</td><td style="border:1px solid #e2e8f0;padding:8px">about Rs18,983,190</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">25 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs1,500,000</td><td style="border:1px solid #e2e8f0;padding:8px">about Rs6,634,167</td></tr>
+      <tr><td style="border:1px solid #e2e8f0;padding:8px">15 years</td><td style="border:1px solid #e2e8f0;padding:8px">Rs900,000</td><td style="border:1px solid #e2e8f0;padding:8px">about Rs2,072,352</td></tr>
+      </table></div>
+    <p>The person who saves for 35 years deposits only Rs600,000 more than the person who saves for 25 years, yet ends with roughly Rs12.3 million more in this illustration, because the early deposits earn interest for many extra years. Starting with a small amount today is usually better than waiting to start with a big amount later. If you are also paying a loan, compare the loan rate with your savings rate using our <a href="emi-loan-calculator.html">EMI / Loan Calculator</a> — paying off an expensive loan can be worth more than saving at a lower rate.</p>
+
+    <h2>Common Mistakes to Avoid</h2>
+    <ul>
+      <li><strong>Ignoring inflation.</strong> If prices rise faster than your interest rate, your money buys less over time even though the balance grows. Compare your rate with inflation, not only with zero.</li>
+      <li><strong>Forgetting tax.</strong> Profit on savings may be taxed, and the tax treatment can depend on your filer status and the type of account. This calculator shows the amount before tax. For salary tax, see the <a href="salary-tax-calculator.html">Salary Tax Calculator</a>.</li>
+      <li><strong>Forgetting zakat on savings.</strong> If your savings reach the nisab and the other conditions of zakat apply, zakat may be due each year. Check your position with our <a href="zakat-calculator.html">Zakat Calculator</a>.</li>
+      <li><strong>Assuming the rate never changes.</strong> Savings rates can go up or down. A result over 20 or 30 years at one fixed rate is an illustration, not a promise.</li>
+      <li><strong>Stopping contributions early.</strong> Missing monthly deposits, especially in the early years, removes money that would have compounded the longest.</li>
+      <li><strong>Confusing prize bonds with interest.</strong> Prize bonds do not pay fixed compound interest; prizes depend on draws.</li>
+      <li><strong>Not checking charges.</strong> Account fees, early-withdrawal penalties and taxes on purchases (see the <a href="gst-calculator.html">GST Calculator</a>) can reduce the real benefit.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>What is compound interest in simple words?</h3>
+      <p>Compound interest means you earn interest on your original money and also on the interest already earned. Because the balance keeps growing, the interest earned each year also grows. This is different from simple interest, which is calculated only on the original amount.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How much will Rs100,000 become at 10% compound interest in 5 years?</h3>
+      <p>With yearly compounding at an illustrative 10% annual rate, Rs100,000 becomes Rs161,051 in 5 years. You deposit Rs100,000 and earn Rs61,051 in interest. Actual bank rates and taxes may change the real result.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is monthly compounding better than yearly compounding?</h3>
+      <p>At the same annual rate, more frequent compounding gives a slightly higher result because interest is added sooner. For example, Rs100,000 at an illustrative 12% for 5 years becomes about Rs176,234 with yearly compounding and about Rs181,670 with monthly compounding.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the rule of 72?</h3>
+      <p>The rule of 72 is a quick estimate of how long money takes to double. Divide 72 by the annual rate. At 12%, money doubles in about 72 divided by 12, which is about 6 years. It is an estimate, not an exact answer.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I start with no lump sum and only save monthly?</h3>
+      <p>Yes. Enter 0 as the starting amount and add a monthly contribution. For example, saving Rs1,000 at the end of every month for 1 year at an illustrative 12% with monthly compounding grows to about Rs12,682.50, of which Rs12,000 is your own deposits.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does this calculator include tax, inflation or zakat?</h3>
+      <p>No. The result is before tax and does not adjust for inflation, which reduces the buying power of money over time. If your savings reach the nisab and other conditions apply, zakat may also be due. Use our Zakat Calculator and check your own situation.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Are the rates in the examples current bank rates in Pakistan?</h3>
+      <p>No. All rates in the examples are illustrative numbers chosen to explain the maths. They are not current bank, prize bond or investment rates. Always confirm the actual rate, charges and conditions with the bank or institution before you deposit money.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seo"><div class="card"><h2>Important note</h2><p>This calculator gives an estimate only, assuming a fixed rate for the whole period and monthly contributions added at the end of each month. Actual returns vary with changing rates, taxes, charges and the terms of your account or investment. Prize bonds do not pay fixed interest. This page is general educational information, not financial advice. Please confirm current rates and conditions with your bank or institution before making a decision.</p></div></section>
+<section class="seo">
+  <div class="card">
+    <h2>Explore Other Free Calculators</h2>
+    <div class="links-grid">
+      <a href="index.html">🏠 All Calculators</a>
+      <a href="percentage-calculator.html">📊 Percentage Calculator</a>
+      <a href="emi-loan-calculator.html">🏦 EMI / Loan Calculator</a>
+      <a href="zakat-calculator.html">☪️ Zakat Calculator</a>
+      <a href="profit-loss-calculator.html">💹 Profit & Loss Calculator</a>
+      <a href="salary-tax-calculator.html">💼 Salary Tax Calculator</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="year"></span> MaazCalc · Made in Pakistan by Maaz Gul<br>By Maaz · Last updated: December 2026<br><br><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a> | <a href="sitemap.html">Sitemap</a>
+</footer>
+<script>
+  function computeCompound(principal, annualRate, years, compoundsPerYear, monthlyContribution){
+    if(!Number.isFinite(principal) || !Number.isFinite(annualRate) || !Number.isFinite(years) ||
+       !Number.isFinite(compoundsPerYear) || !Number.isFinite(monthlyContribution)) return null;
+    if(principal < 0 || annualRate < 0 || years < 0 || compoundsPerYear <= 0 || monthlyContribution < 0) return null;
+    var r = annualRate / 100;
+    var monthlyRate = Math.pow(1 + r / compoundsPerYear, compoundsPerYear / 12) - 1;
+    if(!Number.isFinite(monthlyRate)) return null;
+    var balance = principal;
+    var totalDeposited = principal;
+    var yearRows = [];
+    var totalMonths = Math.round(years * 12);
+    for(var m = 1; m <= totalMonths; m++){
+      balance = balance * (1 + monthlyRate) + monthlyContribution;
+      totalDeposited += monthlyContribution;
+      if(!Number.isFinite(balance) || !Number.isFinite(totalDeposited)) return null;
+      if(m % 12 === 0){
+        yearRows.push({
+          year: m / 12,
+          deposited: totalDeposited,
+          interest: balance - totalDeposited,
+          balance: balance
+        });
+      }
+    }
+    var totalInterest = balance - totalDeposited;
+    if(!Number.isFinite(balance) || !Number.isFinite(totalInterest)) return null;
+    return { maturity: balance, totalDeposited: totalDeposited, totalInterest: totalInterest, years: yearRows };
+  }
+
+  function calcCompound(){
+    var principal = parseFloat(document.getElementById('principal').value);
+    var annualRate = parseFloat(document.getElementById('ciRate').value);
+    var years = parseFloat(document.getElementById('ciYears').value);
+    var frequency = parseFloat(document.getElementById('ciFrequency').value);
+    var contributionText = document.getElementById('monthlyContribution').value;
+    var contribution = contributionText === '' ? 0 : parseFloat(contributionText);
+    var result = document.getElementById('ciResult');
+    var validFrequencies = [1, 2, 4, 12, 365];
+
+    if(!Number.isFinite(principal) || principal < 0){
+      result.innerHTML = 'Please enter a valid starting amount of 0 PKR or more.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isFinite(annualRate) || annualRate < 0 || annualRate > 100){
+      result.innerHTML = 'Please enter a valid annual interest rate between 0% and 100%.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isFinite(years) || !Number.isInteger(years) || years < 0 || years > 100){
+      result.innerHTML = 'Please enter a valid time period in whole years, from 0 to 100.';
+      result.classList.add('show'); return;
+    }
+    if(validFrequencies.indexOf(frequency) === -1){
+      result.innerHTML = 'Please choose a valid compounding frequency.';
+      result.classList.add('show'); return;
+    }
+    if(!Number.isFinite(contribution) || contribution < 0){
+      result.innerHTML = 'Please enter a valid monthly contribution of 0 PKR or more, or leave it empty.';
+      result.classList.add('show'); return;
+    }
+    if(principal === 0 && contribution === 0){
+      result.innerHTML = 'Please enter a starting amount, a monthly contribution, or both.';
+      result.classList.add('show'); return;
+    }
+    if(principal > 1000000000000 || contribution > 1000000000000){
+      result.innerHTML = 'That amount is too large to calculate. Please enter a smaller amount.';
+      result.classList.add('show'); return;
+    }
+
+    var calc = computeCompound(principal, annualRate, years, frequency, contribution);
+    if(!calc){
+      result.innerHTML = 'That amount grows too large to calculate. Please enter smaller values.';
+      result.classList.add('show'); return;
+    }
+
+    var rows = calc.years.map(function(y){
+      return '<tr><td style="border:1px solid #e2e8f0;padding:8px">' + y.year + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.deposited) + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.interest) + '</td>' +
+        '<td style="border:1px solid #e2e8f0;padding:8px">Rs' + formatNumber(y.balance) + '</td></tr>';
+    }).join('');
+
+    result.innerHTML =
+      '<span class="result-main">Maturity Amount: Rs' + formatNumber(calc.maturity) + '</span>' +
+      '<div class="result-meta">' +
+        'Total deposited: <b>Rs' + formatNumber(calc.totalDeposited) + '</b><br>' +
+        'Total interest earned: <b>Rs' + formatNumber(calc.totalInterest) + '</b><br>' +
+        'Rate: ' + formatNumber(annualRate) + '% per year for ' + years + ' year(s)' +
+        (contribution > 0 ? ', with Rs' + formatNumber(contribution) + ' added at the end of every month' : '') + '<br>' +
+        '<span style="color:var(--success);font-weight:bold;">Estimate only — before tax, charges and inflation</span>' +
+      '</div>' +
+      (rows ? '<div class="table-wrap"><table style="width:100%;border-collapse:collapse;margin:12px 0">' +
+      '<tr><th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Year</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Total deposited</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Interest earned</th>' +
+      '<th style="border:1px solid #e2e8f0;padding:8px;text-align:left">Balance</th></tr>' +
+      rows + '</table></div>' : '');
+    result.classList.add('show');
+  }
+
+  function formatNumber(value){
+    return Number(value).toLocaleString(undefined,{ maximumFractionDigits:2 });
+  }
+
+  function clearCalculator(){
+    document.getElementById('principal').value = '';
+    document.getElementById('ciRate').value = '';
+    document.getElementById('ciYears').value = '';
+    document.getElementById('ciFrequency').value = '12';
+    document.getElementById('monthlyContribution').value = '';
+    document.getElementById('ciResult').classList.remove('show');
+    document.getElementById('ciResult').innerHTML = '';
+  }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

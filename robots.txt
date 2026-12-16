@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://maazgul.github.io/Percentage-Calculator/sitemap.xml
+Sitemap: https://maazcalc.com/sitemap.xml

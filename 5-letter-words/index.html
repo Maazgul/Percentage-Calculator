@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Letter Words Finder – Wordle Helper & Scrabble Word Finder</title>
+  <meta name="description" content="Free 5 Letter Words Finder for Wordle, Scrabble & crosswords. Filter 2,200+ common words by Starts With, Ends With, Contains. Instant results, mobile-friendly. Best Wordle helper 2026.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maaz Gul">
+  <link rel="canonical" href="https://maazcalc.com/5-letter-words/">
+  
+  <meta property="og:title" content="5 Letter Words Finder – Wordle Helper">
+  <meta property="og:description" content="Free tool to find 5 letter words for Wordle and Scrabble.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maazcalc.com/5-letter-words/">
+  <meta property="og:image" content="https://maazcalc.com/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#4f46e5">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RF7FP7578"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4RF7FP7578');
+  </script>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif;}
+    body{background:#f8f9fa;color:#212529;line-height:1.6;}
+    header{background:linear-gradient(135deg,#0d6efd,#6610f2);color:#fff;padding:30px 15px;text-align:center;}
+    header h1{color:#fff;font-size:32px;margin-bottom:8px;font-weight:800;}
+    header p{color:#e9e7ff;font-size:16px;}
+    .container{max-width:900px;margin:20px auto;padding:15px;}
+    .tool-box{background:white;padding:25px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.08);}
+    .tool-box h2{text-align:center;margin-bottom:20px;color:#0d6efd;font-size:22px;}
+    .inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px;}
+    .inputs input{padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;width:100%;text-transform:uppercase;font-weight:600;transition:0.2s;}
+    .inputs input:focus{border-color:#0d6efd;outline:none;box-shadow:0 0 0 3px rgba(13,110,253,.15);}
+    #contains{grid-column:span 2;}
+    button{width:100%;padding:16px;background:#0d6efd;color:white;border:none;border-radius:10px;font-size:18px;font-weight:bold;cursor:pointer;transition:0.2s;}
+    button:hover{background:#0b5ed7;}
+    
+    #results{margin-top:20px;}
+    .word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:10px;}
+    .word-tag{background:#f0f7ff;border:2px solid #b6d4fe;padding:12px 5px;border-radius:8px;font-weight:800;text-align:center;display:block;cursor:pointer;transition:0.2s;font-family:monospace;font-size:16px;color:#0d6efd;}
+    .word-tag:hover{background:#0d6efd;color:white;transform:translateY(-2px);}
+    
+    .article{background:white;margin-top:25px;padding:25px;border-radius:16px;line-height:1.8;box-shadow:0 4px 20px rgba(0,0,0,0.08);}
+    .article h2{margin:25px 0 10px;color:#0d6efd;font-size:22px;}
+    .article h2:first-child{margin-top:0;}
+    .article p{margin-bottom:12px;color:#333;}
+    .article ul{margin:10px 0 15px 20px;}
+    .article li{margin-bottom:6px;}
+    
+    .faq-item{padding:16px 0;border-bottom:1px solid #e9ecef;}
+    .faq-item:last-child{border-bottom:0;}
+    .faq-item h3{margin:0 0 6px;font-size:17px;}
+    .faq-item p{margin:0;color:#555;font-size:15px;}
+    
+    footer{background:white;margin-top:30px;padding:25px;text-align:center;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.08);}
+    footer a{color:#0d6efd;text-decoration:none;margin:0 8px;font-weight:600;font-size:14px;display:inline-block;margin-bottom:8px;}
+    .footer-links{margin-bottom:15px;}
+    .copyright{color:#888;font-size:13px;}
+    
+    @media(max-width:650px){
+      header h1{font-size:24px;}
+      .inputs{grid-template-columns:1fr;}
+      #contains{grid-column:span 1;}
+      .container{padding:10px;}
+      .tool-box,.article,footer{padding:18px;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>5 Letter Words Finder</h1>
+  <p>Free Wordle Helper & Scrabble Word Finder – Filter Words Instantly</p>
+</header>
+
+<div class="container">
+  <div class="tool-box">
+    <h2>Find Wordle Words</h2>
+    <div class="inputs">
+      <input type="text" id="starts" placeholder="Starts With (e.g. S)" maxlength="5">
+      <input type="text" id="ends" placeholder="Ends With (e.g. E)" maxlength="5">
+      <input type="text" id="contains" placeholder="Contains Letters (e.g. A R)" maxlength="10">
+    </div>
+    <button onclick="findWords()">SEARCH WORDS</button>
+    <div id="results"></div>
+  </div>
+
+  <div class="article">
+    <h2>What is a 5 Letter Words Finder?</h2>
+    <p>A <strong>5 Letter Words Finder</strong> is a powerful tool for <strong>Wordle</strong> players, <strong>Scrabble</strong> lovers, and crossword solvers. If you are stuck in today's Wordle puzzle, this tool helps you find all possible 5 letter words based on the letters you know. It saves your time and improves your winning streak.</p>
+    <p>Our tool has a list of 2,200+ common 5-letter words useful for <strong>Wordle, Scrabble, and Words With Friends</strong>. It's 100% free, no signup required, and works flawlessly on mobile.</p>
+
+    <h2>How to Use This Tool?</h2>
+    <ul>
+      <li><b>Starts With:</b> If you know the first letter of the word (e.g., word starts with 'S'), enter S in the first box.</li>
+      <li><b>Ends With:</b> If you know the last letter, enter it in the Ends With box.</li>
+      <li><b>Contains:</b> If you know some letters are in the word but don't know the exact position, enter them in the Contains box. For example, if A and R are in the word.</li>
+      <li><b>Click Search:</b> Our tool instantly filters the database and shows results. Click any word to copy it.</li>
+    </ul>
+
+    <h2>Best Starting Words for Wordle</h2>
+    <p>Many Wordle experts suggest starting with words that have common vowels (A, E, I, O, U) and common consonants (R, S, T, L, N).</p>
+    <p><b>Best starting words:</b> CRANE, SLATE, TRACE, ROAST, CRATE, SLANT, ADIEU, AUDIO, RAISE, SOARE.</p>
+
+    <h2>Why Use Our 5 Letter Words Finder?</h2>
+    <p>Our tool is <strong>100% free, fast, and mobile-friendly</strong>. The word list is built into this page, so results appear instantly with no waiting for a server. We have a list of 2,200+ common 5-letter words for Wordle, Scrabble, and Words With Friends. <strong>No ads popup, no signup required.</strong></p>
+
+    <h2>Wordle Tips: Using Green and Yellow Letters</h2>
+    <p>In Wordle, a green tile means the letter is correct and in the right position, a yellow tile means the letter is in the word but in a different position, and a grey tile means the letter is usually not in the word at all. A good routine is to start with a word full of common letters such as CRANE or SLATE, then type the letters you have confirmed into this finder. Put a known first letter in Starts With, a known last letter in Ends With, and every yellow or green letter into Contains. The shorter the result list becomes, the easier it is to choose your next guess wisely instead of wasting a turn.</p>
+    <p>Watch out for repeated letters. If a letter appears once as yellow and once as grey in the same guess, the word usually contains that letter only once. This finder does not remove grey letters for you, so scan the results and ignore any word that uses a letter you have already ruled out. With two or three guesses played this way, most daily puzzles narrow down to a handful of candidates.</p>
+    <h2>Scrabble and Crossword Use</h2>
+    <p>For Scrabble and Words With Friends, five-letter words are valuable because they use more of your rack and reach bonus squares more often. Enter the letters already on the board that your word must start or end with, and add the strong letters from your rack to Contains to see your options. High-scoring letters such as Q, Z, X and J appear in words like QUICK, ZEBRA, PIXEL and JUMBO. For crosswords, the same filters work when you know the first or last letter from a crossing answer.</p>
+    <h2>Common Letter Patterns</h2>
+    <p>Most five-letter answers follow simple patterns. Words ending in E are very common (APPLE, HOUSE, DANCE), and endings like -IGHT, -OUND and -ANCE appear again and again. Vowels matter: almost every answer contains at least one of A, E, I, O or U, and many contain two. If your first guess reveals no vowels, try a second guess built around the remaining vowels before you start guessing consonant-heavy words. Keeping these patterns in mind makes the result list much faster to read.</p>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><h3>What is a 5 Letter Words Finder?</h3><p>It is a free online tool that helps Wordle, Scrabble, and crossword players find all possible 5-letter words based on known letters.</p></div>
+    <div class="faq-item"><h3>How do I use the 5 Letter Words Finder for Wordle?</h3><p>Enter letters you know in correct positions in 'Starts With' or 'Ends With' box. Enter letters that are in the word but wrong position in 'Contains' box.</p></div>
+    <div class="faq-item"><h3>What are the best starting words for Wordle?</h3><p>The best starting words for Wordle are CRANE, SLATE, TRACE, ROAST. These words have common vowels and consonants, helping you eliminate maximum letters.</p></div>
+    <div class="faq-item"><h3>How many words are in the list?</h3><p>The built-in list contains more than 2,200 common five-letter English words, chosen to cover everyday Wordle answers and common Scrabble plays. Very rare or obscure words may not be included.</p></div>
+    <div class="faq-item"><h3>Can I use it for Scrabble and crosswords?</h3><p>Yes. Use Starts With and Ends With for letters already fixed on the board, and Contains for letters from your rack or crossing answers.</p></div>
+    <div class="faq-item"><h3>Is this 5 Letter Words Finder free?</h3><p>Yes, our tool is 100% free, fast, and mobile-friendly. No signup, no ads popup. Created by Maaz Gul.</p></div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="https://maazcalc.com/">🏠 All Calculators</a>
+      <a href="https://maazcalc.com/percentage-calculator.html">📊 Percentage</a>
+      <a href="https://maazcalc.com/gpa-cgpa-calculator.html">🎓 GPA Calculator</a>
+      <a href="https://maazcalc.com/discount-calculator.html">🛍️ Discount</a>
+      <a href="https://maazcalc.com/zakat-calculator.html">☪️ Zakat</a>
+      <a href="https://maazcalc.com/bmi-calculator.html">🧮 BMI</a>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> MaazCalc · 5 Letter Words Finder by Maaz Gul<br>
+      This site is not affiliated with Wordle, NYT, or Scrabble.
+    </div>
+  </footer>
+</div>
+
+<script>
+// BARA DATABASE (1000+ Common 5-Letter Words for Wordle)
+const allWords = [
+"ABACK","ABASE","ABATE","ABBEY","ABBOT","ABHOR","ABIDE","ABLED","ABODE","ABORT","ABOUT","ABOVE","ABUSE","ABYSS","ACORN","ACRID","ACTOR","ACUTE","ADAGE","ADAPT","ADEPT","ADMIT","ADOBE","ADOPT","ADORE","ADORN","ADULT","AFFIX","AFIRE","AFOOT","AFTER","AGAIN","AGAPE","AGATE","AGENT","AGILE","AGING","AGLOW","AGONY","AGREE","AHEAD","AIDER","AISLE","ALARM","ALBUM","ALERT","ALGAE","ALIBI","ALIEN","ALIGN","ALIKE","ALIVE","ALLAY","ALLEY","ALLOT","ALLOW","ALLOY","ALOFT","ALONE","ALONG","ALOOF","ALOUD","ALPHA","ALTAR","ALTER","AMASS","AMAZE","AMBER","AMBLE","AMISS","AMONG","AMPLE","AMPLY","AMUSE","ANGEL","ANGER","ANGLE","ANGRY","ANGST","ANIME","ANKLE","ANNEX","ANNOY","ANVIL","AORTA","APART","APHID","APING","APNEA","APPLE","APPLY","APRON","APTLY","ARBOR","ARDOR","ARENA","ARGUE","ARISE","ARMOR","AROMA","ARRAY","ARROW","ARSON","ARTSY","ASCOT","ASHEN","ASIDE","ASSET","ATOLL","ATONE","ATTIC","AUDIO","AUDIT","AUGUR","AUNTY","AVAIL","AVERT","AVIAN","AVOID","AWAIT","AWAKE","AWARD","AWARE","AWASH","AWFUL","AWOKE","AXIAL","AXIOM","AZURE",
+"BACON","BADGE","BADLY","BAGEL","BAGGY","BAKER","BALER","BALMY","BANAL","BANJO","BARGE","BARON","BASAL","BASIC","BASIL","BASIN","BASIS","BASTE","BATCH","BATHE","BATON","BATTY","BAWDY","BAYOU","BEACH","BEADY","BEARD","BEAST","BEECH","BEEFY","BEGAN","BEGIN","BEING","BELCH","BELIE","BELLE","BELLY","BELOW","BENCH","BERET","BERRY","BERTH","BESET","BINGE","BINGO","BIOME","BIRCH","BIRTH","BISON","BITTY","BLACK","BLADE","BLAME","BLAND","BLANK","BLARE","BLAST","BLAZE","BLEAK","BLEAT","BLEED","BLEEP","BLEND","BLESS","BLIMP","BLIND","BLINK","BLISS","BLOAT","BLOCK","BLOKE","BLOND","BLOOD","BLOOM","BLOWN","BLUER","BLUFF","BLUNT","BLURB","BLURT","BLUSH","BOARD","BOAST","BOBBY","BONGO","BONUS","BOOBY","BOOZE","BOOZY","BORAX","BOUGH","BRAID","BRAIN","BRAKE","BRAND","BRASH","BRASS","BRAVE","BRAVO","BRAWL","BRAWN","BREAD","BREAK","BREED","BRIAR","BRIBE","BRICK","BRIDE","BRIEF","BRILL","BRINE","BRING","BRINK","BRINY","BRISK","BROAD","BROIL","BROKE","BROOD","BROOK","BROOM","BROTH","BROWN","BRUSH","BRUTE","BUDDY","BUDGE","BUGGY","BUGLE","BUILD","BUILT","BULGE","BULKY","BULLY","BUNCH","BUNNY","BURLY","BURNT","BURST","BUSED","BUSHY","BUTCH","BUTTE","BUXOM","BUYER","BYLAW",
+"CABAL","CABBY","CABIN","CABLE","CACAO","CACHE","CACTI","CADDY","CADET","CAGEY","CAIRN","CAMEL","CAMEO","CANAL","CANDY","CANNY","CANOE","CANON","CAPER","CAPUT","CARAT","CARGO","CAROL","CARRY","CARVE","CASTE","CATCH","CATER","CATTY","CAULK","CAUSE","CAVIL","CEASE","CEDAR","CELLO","CHAFE","CHAFF","CHAIN","CHAIR","CHALK","CHAMP","CHANT","CHAOS","CHARD","CHARM","CHART","CHASE","CHASM","CHEAP","CHEAT","CHECK","CHEEK","CHEER","CHESS","CHEST","CHICK","CHIDE","CHIEF","CHILD","CHILI","CHILL","CHIME","CHINA","CHIRP","CHOCK","CHOIR","CHOKE","CHOMP","CHORD","CHORE","CHOSE","CHUNK","CHURN","CHUTE","CIDER","CIGAR","CINCH","CIRCA","CIVIC","CIVIL","CLACK","CLAIM","CLAMP","CLANG","CLASH","CLASP","CLASS","CLEAN","CLEAR","CLEAT","CLEFT","CLERK","CLICK","CLIFF","CLIMB","CLING","CLINK","CLOAK","CLOCK","CLONE","CLOSE","CLOTH","CLOUD","CLOUT","CLOVE","CLOWN","CLUCK","CLUMP","CLUNG","COACH","COAST","COBRA","COCOA","COLON","COLOR","COMET","COMFY","COMIC","COMMA","CONCH","CONDO","CONIC","CORAL","CORER","CORNY","COUCH","COUGH","COULD","COUNT","COUPE","COURT","COUTH","COVER","COVET","COVEY","COWER","COYLY","CRACK","CRAFT","CRAMP","CRANE","CRANK","CRASH","CRASS","CRATE","CRAVE","CRAWL","CRAZE","CRAZY","CREAK","CREAM","CREDO","CREED","CREEK","CREEP","CREME","CREPE","CREPT","CRESS","CREST","CRICK","CRIED","CRIER","CRIME","CRIMP","CRISP","CROAK","CROCK","CRONE","CROOK","CROON","CROUP","CROWD","CROWN","CRUDE","CRUEL","CRUMB","CRUMP","CRUSH","CRUST","CRYPT","CUBIC","CUMIN","CURIO","CURLY","CURRY","CURSE","CURVE","CURVY","CUTIE","CYBER","CYCLE","CYNIC",
+"DADDY","DAILY","DAIRY","DAISY","DALLY","DANCE","DANDY","DATUM","DAUNT","DEALT","DEATH","DEBAR","DEBIT","DEBUG","DEBUT","DECAL","DECAY","DECOR","DECOY","DECRY","DEFER","DEIGN","DEITY","DELAY","DELTA","DELVE","DEMON","DENIM","DENSE","DEPOT","DEPTH","DERBY","DETER","DETOX","DEUCE","DEVIL","DIARY","DICEY","DIGIT","DILLY","DIMLY","DINER","DINGO","DINGY","DIODE","DIRGE","DIRTY","DISCO","DITCH","DIVER","DIZZY","DODGE","DOGMA","DOILY","DONOR","DONUT","DOPEY","DOUBT","DOUGH","DOWDY","DOWEL","DOWNY","DOWRY","DOZEN","DRAIN","DRAKE","DRAMA","DRANK","DRAPE","DRAWL","DRAWN","DREAD","DREAM","DRESS","DRIED","DRIER","DRIFT","DRILL","DRINK","DRIVE","DROIT","DROLL","DROOL","DROOP","DROSS","DROVE","DROWN","DRUID","DRUNK","DRYER","DRYLY","DUCHY","DUMMY","DUMPY","DUNCE","DUSKY","DUSTY","DUTCH","DUVET","DWARF","DWELL","DWELT","DYING","DYING",
+"EAGER","EAGLE","EARLY","EARTH","EASEL","EATEN","EATER","EBONY","ECLAT","EDICT","EDIFY","EERIE","EGRET","EIGHT","EJECT","EKING","ELATE","ELBOW","ELDER","ELECT","ELEGY","ELFIN","ELIDE","ELITE","ELOPE","ELUDE","ELUTE","EMAIL","EMBED","EMBER","EMCEE","EMPTY","ENACT","ENDOW","ENEMA","ENEMY","ENJOY","ENNUI","ENSUE","ENTER","ENTRY","ENVOY","EPOCH","EPOXY","EQUAL","EQUIP","ERASE","ERECT","ERODE","ERRON","ERROR","ERUPT","ESSAY","ESTER","ETHER","ETHIC","ETHOS","EVADE","EVENT","EVERY","EVICT","EVOKE","EXACT","EXALT","EXCEL","EXERT","EXILE","EXIST","EXPEL","EXTOL","EXTRA","EXULT","EYING","EYRIE",
+"FABLE","FACET","FAINT","FAIRY","FAITH","FALSE","FANCY","FANNY","FARCE","FATAL","FATTY","FAULT","FAUNA","FEAST","FECAL","FECES","FEIGN","FELLA","FELON","FEMME","FEMUR","FENCE","FERAL","FERRY","FETAL","FETCH","FETID","FETUS","FEVER","FEWER","FIBER","FICUS","FIELD","FIEND","FIERY","FIFTH","FIFTY","FIGHT","FILER","FILET","FILLY","FILMY","FILTH","FINAL","FINCH","FINER","FIRST","FISHY","FIXER","FIZZY","FJORD","FLAIL","FLAIR","FLAKE","FLAKY","FLAME","FLANK","FLARE","FLASH","FLASK","FLEET","FLESH","FLICK","FLIER","FLING","FLINT","FLIRT","FLOAT","FLOCK","FLOOD","FLOOR","FLORA","FLOSS","FLOUR","FLOUT","FLOWN","FLUFF","FLUID","FLUKE","FLUME","FLUNG","FLUNK","FLUSH","FLUTE","FOCAL","FOCUS","FOGGY","FOIST","FOLIO","FOLLY","FORAY","FORCE","FORGE","FORGO","FORTE","FORTH","FORTY","FORUM","FOUND","FOYER","FRAIL","FRAME","FRANK","FRAUD","FREAK","FREED","FREER","FRESH","FRIAR","FRIED","FRILL","FRISK","FRITZ","FROCK","FROND","FRONT","FROST","FROTH","FROWN","FROZE","FRUIT","FUDGE","FUGUE","FULLY","FUNGI","FUNKY","FUNNY","FUROR","FURRY","FUSSY","FUZZY",
+"GAMIN","GAMMA","GAUDY","GAUGE","GAUNT","GAUZE","GAVEL","GAWKY","GAYER","GAYLY","GAZER","GECKO","GEEKY","GEESE","GENIE","GENRE","GHOST","GHOUL","GIANT","GIDDY","GIRLY","GIRTH","GIVEN","GIVER","GLADE","GLAND","GLARE","GLASS","GLAZE","GLEAM","GLEAN","GLIDE","GLINT","GLOAT","GLOBE","GLOOM","GLORY","GLOSS","GLOVE","GLYPH","GNASH","GNOME","GODLY","GOING","GOLEM","GOLLY","GONAD","GONER","GOODY","GOOEY","GOOFY","GOOSE","GORGE","GOUGE","GOURD","GRACE","GRADE","GRAFT","GRAIL","GRAIN","GRAND","GRANT","GRAPE","GRAPH","GRASP","GRASS","GRATE","GRAVE","GRAVY","GRAZE","GREAT","GREED","GREEN","GREET","GRIEF","GRILL","GRIME","GRIMY","GRIND","GRIPE","GROAN","GROIN","GROOM","GROPE","GROSS","GROUP","GROUT","GROVE","GROWL","GROWN","GRUEL","GRUFF","GRUNT","GUARD","GUAVA","GUESS","GUEST","GUIDE","GUILD","GUILE","GUILT","GUISE","GULCH","GULLY","GUMBO","GUMMY","GUPPY","GUSTO","GUSTY","GYPSY",
+"HABIT","HAIRY","HALVE","HANDY","HAPPY","HARDY","HAREM","HARRY","HARSH","HASTE","HASTY","HATCH","HATER","HAUNT","HAUTE","HAVEN","HAVOC","HAZEL","HEADY","HEARD","HEART","HEATH","HEAVE","HEAVY","HEDGE","HEFTY","HEIST","HELIX","HELLO","HENCE","HERON","HILLY","HINGE","HIPPO","HIPPY","HITCH","HOARD","HOBBY","HOIST","HOLLY","HOMER","HONEY","HONOR","HORDE","HORNY","HORSE","HOTEL","HOTLY","HOUND","HOUSE","HOVEL","HOVER","HOWDY","HUMAN","HUMID","HUMOR","HUMPH","HUMUS","HUNCH","HUNKY","HURRY","HUSKY","HUSSY","HUTCH","HYENA","HYMEN","HYPER",
+"ICILY","ICING","IDEAL","IDIOM","IDIOT","IDLER","IDYLL","IGLOO","ILIAC","IMAGE","IMBUE","IMPEL","IMPLY","INANE","INBOX","INCUR","INDEX","INEPT","INERT","INFER","INGOT","INLAY","INLET","INNER","INPUT","INTER","INTRO","IONIC","IRATE","IRONY","ISLET","ISSUE","ITCHY","IVORY",
+"JAUNT","JAZZY","JELLY","JERKY","JETTY","JEWEL","JIFFY","JOINT","JOIST","JOKER","JOLLY","JOUST","JUDGE","JUICE","JUICY","JUMBO","JUMPY","JUNTA","JUNTO","JUROR",
+"KAPPA","KARMA","KAYAK","KEBAB","KHAKI","KINKY","KIOSK","KITTY","KNACK","KNAVE","KNEAD","KNEED","KNEEL","KNELT","KNIFE","KNOCK","KNOLL","KNOWN","KOALA","KRILL",
+"LABEL","LABOR","LADEN","LADLE","LAGER","LANCE","LANKY","LAPEL","LAPSE","LARGE","LARVA","LASER","LATCH","LATER","LATHE","LATTE","LAUGH","LAYER","LEACH","LEAFY","LEAKY","LEANT","LEAPT","LEARN","LEASE","LEASH","LEAST","LEAVE","LEDGE","LEECH","LEERY","LEFTY","LEGAL","LEGGY","LEMON","LEMUR","LEPER","LEVEL","LEVER","LIBEL","LIGHT","LIKEN","LILAC","LIMBO","LIMIT","LINEN","LINER","LINGO","LIPID","LITHE","LIVER","LIVID","LLAMA","LOAMY","LOATH","LOBBY","LOCAL","LOCUS","LODGE","LOFTY","LOGIC","LOGIN","LOOPY","LOOSE","LORRY","LOSER","LOUSE","LOUSY","LOVER","LOWER","LOWLY","LOYAL","LUCID","LUCKY","LUMEN","LUMPY","LUNAR","LUNCH","LUNGE","LUPUS","LURCH","LURID","LUSTY","LYING","LYMPH","LYNCH","LYRIC",
+"MACAW","MACHO","MACRO","MADAM","MADLY","MAFIA","MAGIC","MAGMA","MAIZE","MAJOR","MAKER","MAMBO","MAMMA","MANGY","MANIA","MANLY","MANOR","MAPLE","MARCH","MARRY","MARSH","MASON","MASSE","MATCH","MATEY","MAUVE","MAXIM","MAYBE","MAYOR","MEALY","MEANT","MEATY","MECCA","MEDAL","MEDIA","MEDIC","MELEE","MELON","MERCY","MERGE","MERIT","MERRY","METAL","METER","METRO","MICRO","MIDGE","MIDST","MIGHT","MILKY","MIMIC","MINCE","MINER","MINOR","MINTY","MINUS","MIRTH","MISER","MISSY","MOCHA","MODAL","MODEL","MODEM","MOGUL","MOIST","MOLAR","MOLDY","MONEY","MONTH","MOODY","MOOSE","MORAL","MORPH","MOSSY","MOTEL","MOTIF","MOTOR","MOTTO","MOULT","MOUND","MOUNT","MOURN","MOUSE","MOUTH","MOVER","MOVIE","MOWER","MUCKY","MUCUS","MUDDY","MULCH","MUMMY","MUNCH","MURAL","MURKY","MUSHY","MUSIC","MUSKY","MUSTY","MYRRH",
+"NADIR","NAIVE","NANNY","NASAL","NASTY","NATAL","NAVAL","NAVEL","NEEDY","NEIGH","NERDY","NERVE","NEVER","NEWER","NEWLY","NICER","NICHE","NIECE","NIGHT","NINJA","NINNY","NINTH","NOBLE","NOBLY","NOISE","NOISY","NOMAD","NOOSE","NORTH","NOSEY","NOTCH","NOVEL","NUDGE","NURSE","NUTTY","NYLON","NYMPH",
+"OAKEN","OBESE","OCCUR","OCEAN","OCTAL","OCTET","ODDER","ODDLY","OFFAL","OFFER","OFTEN","OLDEN","OLDER","OLIVE","OMEGA","ONION","ONSET","OPERA","OPINE","OPIUM","OPTIC","ORBIT","ORDER","ORGAN","OTHER","OTTER","OUGHT","OUNCE","OUTDO","OUTER","OUTGO","OVARY","OVATE","OVERT","OVINE","OVOID","OWING","OWNER","OXIDE","OZONE",
+"PADDY","PAGAN","PAINT","PALER","PALSY","PANEL","PANIC","PANSY","PAPAL","PAPER","PARCH","PARKA","PARRY","PARSE","PARTY","PASTA","PASTE","PASTY","PATCH","PATIO","PATSY","PATTY","PAUSE","PAYEE","PAYER","PEACE","PEACH","PECAN","PEDAL","PENAL","PENCE","PENNE","PENNY","PERCH","PERIL","PERKY","PESKY","PESTO","PETAL","PETTY","PHASE","PHONE","PHONY","PHOTO","PIANO","PICKY","PIECE","PIETY","PIGGY","PILOT","PINCH","PINEY","PINKY","PINTO","PIPER","PIQUE","PITCH","PITHY","PIVOT","PIXEL","PIXIE","PIZZA","PLACE","PLAID","PLAIN","PLAIT","PLANE","PLANK","PLANT","PLATE","PLAZA","PLEAD","PLEAT","PLIED","PLIER","PLUCK","PLUMB","PLUME","PLUMP","PLUNK","PLUSH","POESY","POINT","POISE","POKER","POLAR","POLKA","POLYP","POOCH","POPPY","PORCH","POSER","POSIT","POSSE","POUCH","POUND","POUTY","POWER","PRANK","PRAWN","PREEN","PRESS","PRICE","PRICK","PRIDE","PRIED","PRIME","PRIMO","PRINT","PRIOR","PRISM","PRIVY","PRIZE","PROBE","PRONE","PRONG","PROOF","PROSE","PROUD","PROVE","PROWL","PROXY","PRUDE","PRUNE","PSALM","PUBIC","PUDGY","PUFFY","PULPY","PULSE","PUNCH","PUPIL","PUPPY","PUREE","PURER","PURGE","PURSE","PUSHY","PUTTY","PYGMY",
+"QUACK","QUAIL","QUAKE","QUALM","QUARK","QUART","QUASH","QUASI","QUEEN","QUEER","QUELL","QUERY","QUEST","QUEUE","QUICK","QUIET","QUILL","QUILT","QUIRK","QUITE","QUOTA","QUOTE","QUOTH",
+"RABBI","RABID","RACER","RADAR","RADII","RADIO","RAINY","RAISE","RAJAH","RALLY","RALPH","RAMEN","RANCH","RANDY","RANGE","RAPID","RASPY","RATIO","RATTY","RAVEN","RAYON","RAZOR","REACH","REACT","READY","REALM","REARM","REBEL","REBUS","REBUT","RECAP","RECUR","RECUT","REEDY","REFER","REFIT","REGAL","REHAB","REIGN","RELAX","RELAY","RELIC","REMIT","RENAL","RENEW","REPAY","REPEL","REPLY","RERUN","RESET","RESIN","RETCH","RETRO","RETRY","REUSE","REVEL","REVUE","RHINO","RHYME","RIDER","RIDGE","RIFLE","RIGHT","RIGID","RIGOR","RINSE","RIPEN","RIPER","RISEN","RISER","RISKY","RIVAL","RIVER","RIVET","ROAST","ROBIN","ROBOT","ROCKY","RODEO","ROGER","ROGUE","ROOMY","ROOST","ROTOR","ROUGE","ROUGH","ROUND","ROUSE","ROUTE","ROVER","ROWDY","ROWER","ROYAL","RUDDY","RUDER","RUGBY","RULER","RUMBA","RUMOR","RUPEE","RURAL","RUSTY",
+"SADLY","SAFER","SAINT","SALAD","SALLY","SALON","SALSA","SALTY","SALVE","SALVO","SANDY","SANER","SAPPY","SASSY","SATIN","SATYR","SAUCE","SAUCY","SAUNA","SAUTE","SAVOR","SAVOY","SAVVY","SCALD","SCALE","SCALP","SCALY","SCAMP","SCANT","SCARE","SCARF","SCARY","SCENE","SCENT","SCION","SCOFF","SCOLD","SCONE","SCOOP","SCOOT","SCOPE","SCORE","SCORN","SCOUR","SCOUT","SCOWL","SCRAP","SCREE","SCREW","SCRUB","SCRUM","SCUBA","SEDAN","SEEDY","SEGUE","SEIZE","SEMEN","SENSE","SEPIA","SERIF","SERUM","SERVE","SETUP","SEVEN","SEVER","SEWER","SHACK","SHADE","SHADY","SHAFT","SHAKE","SHAKY","SHALE","SHALL","SHALT","SHAME","SHANK","SHAPE","SHARD","SHARE","SHARK","SHARP","SHAVE","SHAWL","SHEAR","SHEEN","SHEEP","SHEER","SHEET","SHEIK","SHELF","SHELL","SHIED","SHIFT","SHINE","SHINY","SHIRE","SHIRK","SHIRT","SHOAL","SHOCK","SHONE","SHOOK","SHOOT","SHORE","SHORN","SHORT","SHOUT","SHOVE","SHOWN","SHOWY","SHREW","SHRUB","SHRUG","SHUCK","SHUNT","SHUSH","SHYLY","SIEGE","SIEVE","SIGHT","SIGMA","SILKY","SILLY","SINCE","SINEW","SINGE","SIREN","SISSY","SIXTH","SIXTY","SIZED","SKATE","SKIER","SKIFF","SKILL","SKIMP","SKIRT","SKULK","SKULL","SKUNK","SLACK","SLAIN","SLANG","SLANT","SLASH","SLATE","SLAVE","SLEEK","SLEEP","SLEET","SLEPT","SLICE","SLICK","SLIDE","SLIME","SLIMY","SLING","SLINK","SLOOP","SLOPE","SLOSH","SLOTH","SLUMP","SLUNG","SLUNK","SLURP","SLUSH","SLYLY","SMACK","SMALL","SMART","SMASH","SMEAR","SMELL","SMELT","SMILE","SMIRK","SMITE","SMITH","SMOCK","SMOKE","SMOKY","SMOTE","SNACK","SNAIL","SNAKE","SNAKY","SNARE","SNARL","SNEAK","SNEER","SNIDE","SNIFF","SNIPE","SNOOP","SNORE","SNORT","SNOUT","SNOWY","SNUCK","SNUFF","SOAPY","SOBER","SOGGY","SOLAR","SOLID","SOLVE","SONAR","SONIC","SOOTH","SOOTY","SORRY","SOUND","SOUTH","SOWER","SPACE","SPADE","SPANK","SPARE","SPARK","SPASM","SPAWN","SPEAK","SPEAR","SPECK","SPEED","SPELL","SPEND","SPENT","SPERM","SPICE","SPICY","SPIED","SPIEL","SPIKE","SPIKY","SPILL","SPILT","SPINE","SPINY","SPIRE","SPITE","SPLAT","SPLIT","SPOIL","SPOKE","SPOOF","SPOOK","SPOOL","SPOON","SPORE","SPORT","SPOUT","SPRAY","SPREE","SPRIG","SPUNK","SPURN","SPURT","SQUAD","SQUAT","SQUIB","STACK","STAFF","STAGE","STAID","STAIN","STAIR","STAKE","STALE","STALK","STALL","STAMP","STAND","STANK","STARE","STARK","START","STATE","STAVE","STEAD","STEAK","STEAL","STEAM","STEED","STEEL","STEEP","STEER","STEIN","STERN","STICK","STIFF","STILL","STILT","STING","STINK","STINT","STOCK","STOIC","STOKE","STOLE","STOMP","STONE","STONY","STOOD","STOOL","STOOP","STORE","STORK","STORM","STORY","STOUT","STOVE","STRAP","STRAW","STRAY","STREW","STRIP","STRUT","STUCK","STUDY","STUFF","STUMP","STUNG","STUNK","STUNT","STYLE","SUAVE","SUGAR","SUING","SUITE","SULKY","SULLY","SUMAC","SUNNY","SUPER","SURER","SURGE","SURLY","SUSHI","SWAMI","SWAMP","SWARM","SWASH","SWATH","SWEAR","SWEAT","SWEEP","SWEET","SWELL","SWEPT","SWIFT","SWILL","SWINE","SWING","SWIRL","SWISH","SWOON","SWOOP","SWORD","SWORE","SWORN","SWUNG","SYNOD","SYRUP",
+"TABBY","TABLE","TABOO","TACIT","TACKY","TAFFY","TAINT","TAKEN","TAKER","TALLY","TALON","TAMER","TANGO","TANGY","TAPER","TAPIR","TARDY","TAROT","TASTE","TASTY","TATTY","TAUNT","TAWNY","TEACH","TEARY","TEASE","TEDDY","TEETH","TEMPO","TENET","TENOR","TENSE","TENTH","TEPEE","TEPID","TERRA","TERSE","TESTY","THANK","THEFT","THEIR","THEME","THERE","THESE","THETA","THICK","THIEF","THIGH","THING","THINK","THIRD","THONG","THORN","THOSE","THREE","THREW","THROB","THROW","THRUM","THUMB","THUMP","THYME","TIARA","TIBIA","TIDAL","TIGER","TIGHT","TILDE","TIMER","TIMID","TIPSY","TITAN","TITHE","TITLE","TOAST","TODAY","TODDY","TOKEN","TONAL","TONGA","TONIC","TOOTH","TOPAZ","TOPIC","TORCH","TORSO","TORUS","TOTAL","TOTEM","TOUCH","TOUGH","TOWEL","TOWER","TOXIC","TOXIN","TRACE","TRACK","TRACT","TRADE","TRAIL","TRAIN","TRAIT","TRAMP","TRASH","TRAWL","TREAD","TREAT","TREND","TRIAD","TRIAL","TRIBE","TRICE","TRICK","TRIED","TRIPE","TRITE","TROLL","TROOP","TROPE","TROUT","TROVE","TRUCE","TRUCK","TRULY","TRUMP","TRUNK","TRUSS","TRUST","TRUTH","TRYST","TUBAL","TUBER","TULIP","TULLE","TUMOR","TUNIC","TURBO","TUTOR","TWANG","TWEAK","TWEED","TWEET","TWICE","TWINE","TWIRL","TWIST","TWIXT","TYING",
+"UDDER","ULCER","ULTRA","UMBRA","UNCLE","UNCUT","UNDER","UNDID","UNDUE","UNFIT","UNIFY","UNION","UNITE","UNITY","UNLIT","UNMET","UNSET","UNTIE","UNTIL","UNWED","UNZIP","UPPER","UPSET","URBAN","URINE","USAGE","USHER","USING","USUAL","USURP","UTILE","UTTER",
+"VAGUE","VALET","VALID","VALOR","VALUE","VALVE","VAPID","VAPOR","VAULT","VAUNT","VEGAN","VENOM","VENUE","VERGE","VERSE","VERSO","VERVE","VICAR","VIDEO","VIGIL","VIGOR","VILLA","VINYL","VIOLA","VIPER","VIRAL","VIRUS","VISIT","VISOR","VISTA","VITAL","VIVID","VIXEN","VOCAL","VODKA","VOGUE","VOICE","VOILA","VOMIT","VOTER","VOUCH","VOWEL","VYING",
+"WACKY","WAFER","WAGER","WAGON","WAIST","WAIVE","WALTZ","WARTY","WASTE","WATCH","WATER","WAVER","WAXEN","WEARY","WEAVE","WEDGE","WEEDY","WEIGH","WEIRD","WELCH","WELSH","WENCH","WHACK","WHALE","WHARF","WHEAT","WHEEL","WHELP","WHERE","WHICH","WHIFF","WHILE","WHINE","WHINY","WHIRL","WHISK","WHITE","WHOLE","WHOOP","WHOSE","WIDEN","WIDER","WIDOW","WIDTH","WIELD","WIGHT","WILLY","WIMPY","WINCE","WINCH","WINDY","WISER","WISPY","WITCH","WITTY","WOKEN","WOMAN","WOMEN","WOODY","WOOER","WOOLY","WOOZY","WORDY","WORLD","WORMY","WORRY","WORSE","WORST","WORTH","WOULD","WOUND","WOVEN","WRACK","WRATH","WREAK","WRECK","WREST","WRING","WRIST","WRITE","WRONG","WROTE","WRUNG","WRYLY",
+"YACHT","YEARN","YEAST","YIELD","YOUNG","YOUTH","YUCKY","YUMMY",
+"ZEBRA","ZESTY","ZILCH","ZIPPY","ZONAL","ZOUND"
+];
+
+function findWords(){
+  let s = document.getElementById('starts').value.toUpperCase().trim();
+  let e = document.getElementById('ends').value.toUpperCase().trim();
+  let c = document.getElementById('contains').value.toUpperCase().replace(/[^A-Z]/g,'').split('');
+  
+  let filtered = allWords.filter(w=>{
+    if(s && !w.startsWith(s)) return false;
+    if(e && !w.endsWith(e)) return false;
+    for(let l of c){ if(!l) continue; if(!w.includes(l)) return false; }
+    return true;
+  });
+  
+  let resDiv = document.getElementById('results');
+  if(filtered.length==0){ 
+    resDiv.innerHTML='<p style="margin-top:15px;color:red;font-weight:bold;">No words found. Try different letters.</p>'; 
+    return; 
+  }
+  
+  resDiv.innerHTML = `<p style="margin-bottom:10px;font-weight:bold;color:#555;">Found ${filtered.length} Words (Click to copy):</p><div class="word-grid">` + filtered.map(w=>`<span class="word-tag" onclick="navigator.clipboard.writeText('${w}'); this.innerText='Copied!'; setTimeout(()=>this.innerText='${w}',1000)">${w}</span>`).join('') + `</div>`;
+}
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
